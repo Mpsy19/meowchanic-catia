@@ -23,6 +23,7 @@ $root = 'C:\Users\Lenovo\Desktop\meowchanic-catia\work'
 $tools = Join-Path $root 'tools'
 $shots = Join-Path $root 'shots'
 $analysis = Join-Path $root 'analysis'
+if (-not (Test-Path -LiteralPath $analysis)) { New-Item -ItemType Directory -Path $analysis -Force | Out-Null }
 $exe = Join-Path $root 'dev\meowchanic-catia\bin\meowchanic-catia.exe'
 $cnextExe = 'C:\Program Files\Dassault Systemes\B28\win_b64\code\bin\CNEXT.exe'
 $cnextDir = Split-Path $cnextExe

@@ -128,6 +128,25 @@ namespace SPCATIAV4
         }
 
         /// <summary>
+        /// Ensures row heights, units, and Mold Spring colors/load-class are applied after lazy loading.
+        /// </summary>
+        public static void ApplyLoadedRowsFormatting(DataGridView dgv, bool isMoldSpring)
+        {
+            if (dgv == null) return;
+            if (isMoldSpring)
+            {
+                EnsureMoldLoadClassColumn(dgv);
+                ApplyRowColorsToMoldGrid(dgv);
+            }
+            foreach (DataGridViewRow row in dgv.Rows)
+            {
+                if (!row.IsNewRow && row.Height != 30) row.Height = 30;
+            }
+            Action refresh = dgv.Tag as Action;
+            if (refresh != null) refresh();
+        }
+
+        /// <summary>
         /// Wraps an existing DataGridView inside a reusable searchable/sortable catalog panel
         /// with selection summary bar and Enter-to-generate keyboard support.
         /// Returns the wrapper Panel to be placed inside the tab's layout.
@@ -497,6 +516,25 @@ namespace SPCATIAV4
             wrapper.Controls.Add(dgv);
             wrapper.Controls.Add(searchBar);
             wrapper.Controls.Add(lblSummary);
+
+            Action onRowsLoaded = delegate
+            {
+                updateCount();
+                updateSummary();
+            };
+            // Store refresh hook safely without clobbering the Mold Spring marker Tag
+            if (!isMoldSpring)
+            {
+                dgv.Tag = onRowsLoaded;
+            }
+            dgv.RowsAdded += delegate
+            {
+                if (dgv.Visible) { updateCount(); }
+            };
+            wrapper.VisibleChanged += delegate
+            {
+                if (wrapper.Visible) { updateCount(); updateSummary(); }
+            };
 
             updateCount();
             updateSummary();

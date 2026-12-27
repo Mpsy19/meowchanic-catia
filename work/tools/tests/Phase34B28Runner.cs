@@ -347,7 +347,7 @@ internal static class Phase34B28Runner
 
         Get(Get(catia, "Documents"), "Add", "Product");
         try { CallStatic("ModuleThreadOnPart", "ThreadOnPart"); Record("TOP Guard: Product view", false, "Did not throw"); }
-        catch (Exception ex) { string m = Unwrap(ex); Record("TOP Guard: Product view", m.Contains("Product view"), m); }
+        catch (Exception ex) { string m = Unwrap(ex); Record("TOP Guard: Product view", m.Contains("Product view") && m.Contains("New -> Part"), m); }
         CloseAllDocs(catia);
 
         Get(Get(catia, "Documents"), "Add", "Part");

@@ -10070,11 +10070,13 @@ namespace SPCATIAV4
 		[DebuggerNonUserCode]
 		public SPF1()
 		{
+			base.FormClosing += SPF1_FormClosing;
 			base.FormClosed += SPF1_FormClosed;
 			base.Load += SPF1_Load;
 			__ENCAddToList(this);
 			InitializeComponent();
 			MeowTheme.Apply(this);
+			MeowLayout.ApplySpf1Layout(this);
 		}
 
 		[DebuggerNonUserCode]
@@ -15708,16 +15710,40 @@ namespace SPCATIAV4
 			this.PerformLayout();
 		}
 
+		private void SPF1_FormClosing(object sender, FormClosingEventArgs e)
+		{
+			// Reuse SPF1 in memory across opens to eliminate the ~2s recreate lag and paint flicker.
+			if (e.CloseReason == CloseReason.UserClosing && MyProject.Forms.SPF2 != null && !MyProject.Forms.SPF2.IsDisposed)
+			{
+				e.Cancel = true;
+				MeowFoundations.SaveFormInputs(this);
+				Hide();
+				MyProject.Forms.SPF2.Show();
+				MyProject.Forms.SPF2.BringToFront();
+			}
+		}
+
 		private void SPF1_FormClosed(object sender, FormClosedEventArgs e)
 		{
-			MyProject.Forms.SPF2.Show();
+			if (MyProject.Forms.SPF2 != null && !MyProject.Forms.SPF2.IsDisposed)
+			{
+				MyProject.Forms.SPF2.Show();
+			}
 		}
 
 		private void SPF1_Load(object sender, EventArgs e)
 		{
-			callDB.calldatabase();
-			MeowLayout.ApplySpf1Layout(this);
-			MeowFoundations.RestoreFormInputs(this);
+			MeowLayout.SetRedraw(this, false);
+			try
+			{
+				MeowLayout.DockToRightHalf(this);
+				MeowLayout.ApplySpf1Layout(this);
+				MeowFoundations.RestoreFormInputs(this);
+			}
+			finally
+			{
+				MeowLayout.SetRedraw(this, true);
+			}
 		}
 
 		private void TabControl2_DrawItem(object sender, DrawItemEventArgs e)

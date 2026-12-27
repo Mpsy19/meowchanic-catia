@@ -52,7 +52,13 @@ namespace SPCATIAV4
 			{
 				ProjectData.SetProjectError(ex3);
 				ProjectData.ClearProjectError();
-				throw new InvalidOperationException("This operation is not possible in Product view. Please open the Part in a new window.");
+				throw new InvalidOperationException(
+					"This operation is not possible in Product view. Fresh CATIA starts in Product1 (an assembly).\r\n\r\n" +
+					"To thread a shaft or hole:\r\n" +
+					"1. Click File -> New -> Part (or open an existing .CATPart in its own window).\r\n" +
+					"2. Model a cylinder or hole with a circular edge.\r\n" +
+					"3. Click Preview and select that circular edge.\r\n\r\n" +
+					"Tip: To create a brand-new bolt & nut from scratch, use the Bolt & Nut tab.");
 			}
 			double pitchVal;
 			double depthVal;

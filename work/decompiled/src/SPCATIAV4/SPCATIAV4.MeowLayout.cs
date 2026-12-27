@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using SPCATIAV4.My;
 
@@ -11,15 +13,51 @@ namespace SPCATIAV4
     /// - Docks SPF1 to the right half of the active screen working area, full height, resizable &amp; maximizable.
     /// - Outer TableLayoutPanel shell (Header / TabControlSPV2 / Footer).
     /// - Catalog tabs (10 bearings, Sprocket Type A, Compression Spring, Mold Spring) use MeowCatalogTable
-    ///   with a responsive preview diagram card and fixed bottom Generate bar.
+    ///   with lazy per-tab DB loading, responsive preview diagram card, and fixed bottom Generate bar.
     /// - Form tabs (7 Gear tabs, Chain Mechanism, Bolt &amp; Nut, Thread on Part, Text to Sketch) use a
-    ///   scrollable container with Geometry/Angles/Options-friendly layout, narrow (stacked) vs wide (2-col)
-    ///   preview switching, units on labels, and a fixed bottom Generate action bar.
+    ///   scrollable container with narrow (stacked) vs wide (2-col) preview switching, units on labels,
+    ///   and a fixed bottom Generate action bar.
+    /// - Mode-cached split layout + double buffering + WM_SETREDRAW eliminate open lag and flicker.
     /// - Enables DPI scaling (AutoScaleMode.Dpi).
     /// </summary>
     internal static class MeowLayout
     {
+        private const int WM_SETREDRAW = 0x000B;
+
+        [DllImport("user32.dll")]
+        private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
+
+        private static readonly PropertyInfo DoubleBufferedProp =
+            typeof(Control).GetProperty("DoubleBuffered", BindingFlags.Instance | BindingFlags.NonPublic);
         private static readonly HashSet<Form> AppliedForms = new HashSet<Form>();
+
+        private static void EnableDoubleBuffer(Control c)
+        {
+            if (c == null || DoubleBufferedProp == null) return;
+            try { DoubleBufferedProp.SetValue(c, true, null); } catch { }
+        }
+
+        public static void SetRedraw(Control c, bool allow)
+        {
+            if (c == null || !c.IsHandleCreated) return;
+            try
+            {
+                SendMessage(c.Handle, WM_SETREDRAW, allow ? (IntPtr)1 : IntPtr.Zero, IntPtr.Zero);
+                if (allow) c.Invalidate(true);
+            }
+            catch { }
+        }
+
+        public static void DockToRightHalf(Form form)
+        {
+            if (form == null) return;
+            Rectangle wa = Screen.FromControl(form).WorkingArea;
+            int halfW = Math.Max(560, wa.Width / 2);
+            int targetW = Math.Min(halfW, wa.Width);
+            int targetH = wa.Height;
+            form.MinimumSize = new Size(Math.Min(560, wa.Width), Math.Min(520, wa.Height));
+            form.Bounds = new Rectangle(wa.Right - targetW, wa.Top, targetW, targetH);
+        }
 
         public static void ApplySpf1Layout(SPF1 form)
         {
@@ -35,13 +73,8 @@ namespace SPCATIAV4
                 form.MaximizeBox = true;
                 form.MinimizeBox = true;
                 form.StartPosition = FormStartPosition.Manual;
-
-                Rectangle wa = Screen.FromControl(form).WorkingArea;
-                int halfW = Math.Max(560, wa.Width / 2);
-                int targetW = Math.Min(halfW, wa.Width);
-                int targetH = wa.Height;
-                form.MinimumSize = new Size(Math.Min(560, wa.Width), Math.Min(520, wa.Height));
-                form.Bounds = new Rectangle(wa.Right - targetW, wa.Top, targetW, targetH);
+                EnableDoubleBuffer(form);
+                DockToRightHalf(form);
 
                 // 2. Outer shell: Header / Main Tabs / Footer
                 Control header = form.Controls["MeowHeaderBar"];
@@ -57,6 +90,7 @@ namespace SPCATIAV4
                 shell.BackColor = MeowTheme.BgBase;
                 shell.Margin = new Padding(0);
                 shell.Padding = new Padding(0);
+                EnableDoubleBuffer(shell);
                 shell.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
                 shell.RowStyles.Add(new RowStyle(SizeType.Absolute, 42f));
                 shell.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
@@ -121,20 +155,20 @@ namespace SPCATIAV4
                 FillControl(form.TabControl1);
                 FillControl(form.TabControl3);
 
-                // 4. Phase 6: Wrap all 10 bearing families + Sprocket + 2 springs in MeowCatalogTable
-                LayoutCatalogTab(form.TabPageDGBB, form.DataGridViewDeepGrooveBallBearing, form.ButtonDGBB, form.PictureBox11, false, null);
-                LayoutCatalogTab(form.TabPageACBB, form.DataGridViewACBB, form.ButtonACBB, form.PictureBox12, false, null);
-                LayoutCatalogTab(form.TabPageThBB, form.DataGridViewThBB, form.ButtonThBB, form.PictureBox13, false, null);
-                LayoutCatalogTab(form.TabPageDDTBB, form.DataGridViewDDTBB, form.ButtonDDTBB, form.PictureBox14, false, null);
-                LayoutCatalogTab(form.TabPageDRACBB, form.DataGridViewDRACBB, form.ButtonDRACBB, form.PictureBox15, false, null);
-                LayoutCatalogTab(form.TabPageSABB, form.DataGridViewSABB, form.ButtonSABB, form.PictureBox16, false, null);
-                LayoutCatalogTab(form.TabPageCRB, form.DataGridViewCRB, form.ButtonCRB, form.PictureBox1, false, null);
-                LayoutCatalogTab(form.TabPageCRTB, form.DataGridViewCRTB, form.ButtonCRTB, form.PictureBox8, false, null);
-                LayoutCatalogTab(form.TabPageTRB, form.DataGridViewTRB, form.ButtonTRB, form.PictureBox9, false, null);
-                LayoutCatalogTab(form.TabPageSTRB, form.DataGridViewSTRB, form.ButtonSTRB, form.PictureBox10, false, null);
-                LayoutCatalogTab(form.TabPageSprocket, form.DataGridViewSprocketTypeA, form.ButtonSprocketTypeA, form.PictureBox19, false, null);
-                LayoutCatalogTab(form.CompressionSpring, form.DataGridViewcompressionspring, form.ButtoncompressionSpring, form.PictureBox20, false, new Control[] { form.Button4 });
-                LayoutCatalogTab(form.MoldSpring, form.DataGridViewMoldSpring, form.Buttonmoldspring, form.PictureBox21, true, new Control[] { form.ButtonRS });
+                // 4. Phase 6: Wrap all 10 bearing families + Sprocket + 2 springs in MeowCatalogTable (lazy-loaded per tab)
+                LayoutCatalogTab(form.TabPageDGBB, form.DataGridViewDeepGrooveBallBearing, form.ButtonDGBB, form.PictureBox11, false, null, "DGBB");
+                LayoutCatalogTab(form.TabPageACBB, form.DataGridViewACBB, form.ButtonACBB, form.PictureBox12, false, null, "ACBB");
+                LayoutCatalogTab(form.TabPageThBB, form.DataGridViewThBB, form.ButtonThBB, form.PictureBox13, false, null, "ThBB");
+                LayoutCatalogTab(form.TabPageDDTBB, form.DataGridViewDDTBB, form.ButtonDDTBB, form.PictureBox14, false, null, "DDTBB");
+                LayoutCatalogTab(form.TabPageDRACBB, form.DataGridViewDRACBB, form.ButtonDRACBB, form.PictureBox15, false, null, "DRACBB");
+                LayoutCatalogTab(form.TabPageSABB, form.DataGridViewSABB, form.ButtonSABB, form.PictureBox16, false, null, "SABB");
+                LayoutCatalogTab(form.TabPageCRB, form.DataGridViewCRB, form.ButtonCRB, form.PictureBox1, false, null, "CRB");
+                LayoutCatalogTab(form.TabPageCRTB, form.DataGridViewCRTB, form.ButtonCRTB, form.PictureBox8, false, null, "CRTB");
+                LayoutCatalogTab(form.TabPageTRB, form.DataGridViewTRB, form.ButtonTRB, form.PictureBox9, false, null, "TRB");
+                LayoutCatalogTab(form.TabPageSTRB, form.DataGridViewSTRB, form.ButtonSTRB, form.PictureBox10, false, null, "STRB");
+                LayoutCatalogTab(form.TabPageSprocket, form.DataGridViewSprocketTypeA, form.ButtonSprocketTypeA, form.PictureBox19, false, null, "Sprocket");
+                LayoutCatalogTab(form.CompressionSpring, form.DataGridViewcompressionspring, form.ButtoncompressionSpring, form.PictureBox20, false, new Control[] { form.Button4 }, "CompressionSpring");
+                LayoutCatalogTab(form.MoldSpring, form.DataGridViewMoldSpring, form.Buttonmoldspring, form.PictureBox21, true, new Control[] { form.ButtonRS }, "MoldSpring");
 
                 // 5. Phase 5: Responsive scrollable layout + fixed bottom Generate bar for all form tabs
                 LayoutFormTab(form.TabSpureGear,
@@ -217,7 +251,7 @@ namespace SPCATIAV4
             }
         }
 
-        private static void LayoutCatalogTab(TabPage page, DataGridView dgv, Button generateBtn, PictureBox preview, bool isMoldSpring, Control[] extraButtons)
+        private static void LayoutCatalogTab(TabPage page, DataGridView dgv, Button generateBtn, PictureBox preview, bool isMoldSpring, Control[] extraButtons, string dbKey)
         {
             if (page == null || dgv == null) return;
             page.SuspendLayout();
@@ -345,16 +379,28 @@ namespace SPCATIAV4
                 split.BackColor = MeowTheme.BgSurface;
                 split.Margin = new Padding(0);
                 split.Padding = new Padding(0);
+                EnableDoubleBuffer(split);
+                EnableDoubleBuffer(sidePanel);
 
+                int lastMode = -1; // 0=noSide, 1=wide, 2=narrow
+                int lastSideW = -1;
                 Action applySplitMode = delegate
                 {
                     bool hasSide = (preview != null || sideInputs.Count > 0);
-                    bool wide = hasSide && (split.ClientSize.Width >= 700 || sideInputs.Count > 0 && split.ClientSize.Width >= 560);
+                    bool wide = hasSide && (split.ClientSize.Width >= 700 || (sideInputs.Count > 0 && split.ClientSize.Width >= 560));
+                    int mode = !hasSide ? 0 : (wide ? 1 : 2);
+                    int sideW = mode == 1
+                        ? (sideInputs.Count > 0 ? Math.Min(330, Math.Max(240, split.ClientSize.Width / 3)) : 190)
+                        : 0;
+                    if (mode == lastMode && (mode != 1 || Math.Abs(sideW - lastSideW) < 24)) return;
+                    lastMode = mode;
+                    lastSideW = sideW;
+
                     split.SuspendLayout();
                     split.Controls.Clear();
                     split.ColumnStyles.Clear();
                     split.RowStyles.Clear();
-                    if (!hasSide)
+                    if (mode == 0)
                     {
                         split.ColumnCount = 1;
                         split.RowCount = 1;
@@ -362,9 +408,8 @@ namespace SPCATIAV4
                         split.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
                         split.Controls.Add(catalogPanel, 0, 0);
                     }
-                    else if (wide)
+                    else if (mode == 1)
                     {
-                        int sideW = sideInputs.Count > 0 ? Math.Min(330, Math.Max(240, split.ClientSize.Width / 3)) : 190;
                         split.ColumnCount = 2;
                         split.RowCount = 1;
                         split.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
@@ -387,11 +432,29 @@ namespace SPCATIAV4
                     split.ResumeLayout(true);
                 };
 
+                Action ensureLoaded = delegate
+                {
+                    SPF1 owner = page.FindForm() as SPF1;
+                    if (owner == null || !owner.Visible) return;
+                    if (!string.IsNullOrEmpty(dbKey) && !callDB.IsLoaded(dbKey, owner))
+                    {
+                        callDB.EnsureLoaded(dbKey, owner);
+                    }
+                };
+
                 page.Controls.Add(split);
                 page.Controls.Add(bottomBar);
                 split.BringToFront();
                 page.Resize += delegate { applySplitMode(); };
-                page.VisibleChanged += delegate { if (page.Visible) applySplitMode(); };
+                page.Enter += delegate { ensureLoaded(); };
+                page.VisibleChanged += delegate
+                {
+                    if (page.Visible)
+                    {
+                        ensureLoaded();
+                        applySplitMode();
+                    }
+                };
                 applySplitMode();
             }
             finally
@@ -488,15 +551,24 @@ namespace SPCATIAV4
                 split.BackColor = MeowTheme.BgSurface;
                 split.Margin = new Padding(0);
                 split.Padding = new Padding(0);
+                EnableDoubleBuffer(split);
+                EnableDoubleBuffer(inputScroll);
+                EnableDoubleBuffer(inner);
+                if (previewHost != null) EnableDoubleBuffer(previewHost);
 
+                int lastMode = -1; // 0=noPreview, 1=wide, 2=narrow
                 Action applySplitMode = delegate
                 {
                     bool wide = previewHost != null && split.ClientSize.Width >= 680;
+                    int mode = previewHost == null ? 0 : (wide ? 1 : 2);
+                    if (mode == lastMode) return;
+                    lastMode = mode;
+
                     split.SuspendLayout();
                     split.Controls.Clear();
                     split.ColumnStyles.Clear();
                     split.RowStyles.Clear();
-                    if (previewHost == null)
+                    if (mode == 0)
                     {
                         split.ColumnCount = 1;
                         split.RowCount = 1;
@@ -504,7 +576,7 @@ namespace SPCATIAV4
                         split.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
                         split.Controls.Add(inputScroll, 0, 0);
                     }
-                    else if (wide)
+                    else if (mode == 1)
                     {
                         split.ColumnCount = 2;
                         split.RowCount = 1;

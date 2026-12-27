@@ -332,17 +332,40 @@ namespace SPCATIAV4
 			this.ResumeLayout(false);
 		}
 
+		private void OpenModuleTab(TabPage target)
+		{
+			SPF1 spf1 = MyProject.Forms.SPF1;
+			TabControl tc = spf1.TabControlSPV2;
+			MeowLayout.SetRedraw(spf1, false);
+			tc.SuspendLayout();
+			try
+			{
+				bool alreadyOnlyTarget = (tc.TabPages.Count == 1 && tc.TabPages[0] == target);
+				if (!alreadyOnlyTarget)
+				{
+					tc.TabPages.Clear();
+					tc.TabPages.Add(target);
+				}
+				tc.SelectedTab = target;
+			}
+			finally
+			{
+				tc.ResumeLayout(true);
+			}
+			if (!spf1.Visible)
+			{
+				MeowLayout.DockToRightHalf(spf1);
+				spf1.Show();
+			}
+			spf1.BringToFront();
+			MeowLayout.SetRedraw(spf1, true);
+			spf1.Refresh();
+			Hide();
+		}
+
 		private void Button1_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageGear);
 		}
 
 		private void Meowchanic_ToolBar_Load(object sender, EventArgs e)
@@ -352,67 +375,27 @@ namespace SPCATIAV4
 
 		private void Button2_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageChain);
 		}
 
 		private void Button3_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageBearing);
 		}
 
 		private void Button5_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageThreadTap);
 		}
 
 		private void Button6_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageSpring);
 		}
 
 		private void Button7_Click(object sender, EventArgs e)
 		{
-			Hide();
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageGear);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageBearing);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageChain);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageThreadTap);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageSpring);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Remove(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.TabControlSPV2.TabPages.Add(MyProject.Forms.SPF1.TabPageTexttoSketch);
-			MyProject.Forms.SPF1.Show();
+			OpenModuleTab(MyProject.Forms.SPF1.TabPageTexttoSketch);
 		}
 	}
 }

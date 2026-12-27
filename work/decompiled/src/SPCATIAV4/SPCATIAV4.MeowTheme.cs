@@ -854,7 +854,7 @@ namespace SPCATIAV4
 
                 base.WndProc(ref m);
 
-                if (m.Msg == WM_PAINT && _tc.IsHandleCreated && !_tc.IsDisposed)
+                if (m.Msg == WM_PAINT && _tc.IsHandleCreated && !_tc.IsDisposed && _tc.Visible)
                 {
                     using (Graphics g = Graphics.FromHwnd(_tc.Handle))
                     {
