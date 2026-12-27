@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SPCATIAV4</RootNamespace>
+    <AssemblyName>meowchanic-catia</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <ApplicationIcon>assets\meowchanic\meowchanic.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <OutputPath>dev\meowchanic-catia\bin\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>default</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <Optimize>false</Optimize>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="decompiled\src\_AssemblyInfo.cs" />
+    <Compile Include="decompiled\src\CATAssemblyTypeLib\CATAssemblyTypeLib.AssemblyFeature.cs" />
+    <Compile Include="decompiled\src\DRAFTINGITF\DRAFTINGITF.DrawingText.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeAssemble.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeBlend.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeBoundary.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCircle.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCircle2PointsRad.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCircleBitangentRadius.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCircleCtrPt.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCircleCtrRad.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeCorner.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeDirection.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeExtract.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeExtrapol.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeExtremum.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeExtrude.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeFactory.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeFill.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeHelix.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeIntersection.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLineAngle.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLineBiTangent.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLinePtDir.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLinePtPt.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLineTangency.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeLoft.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeNear.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlane1Curve.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlane1Line1Pt.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlane2Lines.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlaneAngle.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlaneExplicit.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlaneNormal.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlaneOffset.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePlaneOffsetPt.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePointCenter.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePointCoord.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePointOnCurve.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapePointOnPlane.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeProject.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeRevol.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeRotate.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeScaling.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeSpline.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeSplit.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeSweep.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeSweepExplicit.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeSymmetry.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeTranslate.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.HybridShapeTrim.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.Line.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.Plane.cs" />
+    <Compile Include="decompiled\src\HybridShapeTypeLib\HybridShapeTypeLib.Point.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.AnyObject.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Application.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.CATBaseDispatch.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.CATBaseUnknown.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.CatVisPropertyShow.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Collection.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Document.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Documents.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Move.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Reference.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.SelectedElement.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Selection.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.SystemConfiguration.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.VisPropertySet.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Window.cs" />
+    <Compile Include="decompiled\src\INFITF\INFITF.Workbench.cs" />
+    <Compile Include="decompiled\src\KinTypeLib\KinTypeLib.Joint.cs" />
+    <Compile Include="decompiled\src\KinTypeLib\KinTypeLib.Mechanism.cs" />
+    <Compile Include="decompiled\src\KinTypeLib\KinTypeLib.MechanismCommand.cs" />
+    <Compile Include="decompiled\src\KinTypeLib\KinTypeLib.Mechanisms.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Angle.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Dimension.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Formula.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.IntParam.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.KnowledgeActivateObject.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.KnowledgeObject.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Law.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Length.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Parameter.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Parameters.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.RealParam.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Relation.cs" />
+    <Compile Include="decompiled\src\KnowledgewareTypeLib\KnowledgewareTypeLib.Relations.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Axis2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Bodies.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Body.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.CatConstraintMode.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.CatConstraintType.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Constraint.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Constraints.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Curve2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Factory.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Factory2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.GeometricElement.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.GeometricElements.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Geometry2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.HybridBodies.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.HybridBody.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.HybridShape.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.HybridShapes.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Line2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.OriginElements.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Part.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.PartDocument.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Point2D.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Shape.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Shapes.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Sketch.cs" />
+    <Compile Include="decompiled\src\MECMOD\MECMOD.Sketches.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.AngularRepartition.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatCircularPatternParameters.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatFilletEdgePropagation.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatLimitMode.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatPrismOrientation.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatRectangularPatternParameters.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CatSplitSide.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CircPattern.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.CloseSurface.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.ConstRadEdgeFillet.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.DressUpShape.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.EdgeFillet.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Fillet.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Groove.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Limit.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.LinearRepartition.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Mirror.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Pad.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Pattern.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Pocket.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Prism.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.RectPattern.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Repartition.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Revolution.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Rib.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Rotate.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Shaft.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.ShapeFactory.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.SketchBasedShape.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Slot.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Split.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.SurfaceBasedShape.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.Sweep.cs" />
+    <Compile Include="decompiled\src\PARTITF\PARTITF.TransformationShape.cs" />
+    <Compile Include="decompiled\src\ProductStructureTypeLib\ProductStructureTypeLib.CatWorkModeType.cs" />
+    <Compile Include="decompiled\src\ProductStructureTypeLib\ProductStructureTypeLib.Product.cs" />
+    <Compile Include="decompiled\src\ProductStructureTypeLib\ProductStructureTypeLib.ProductDocument.cs" />
+    <Compile Include="decompiled\src\ProductStructureTypeLib\ProductStructureTypeLib.Products.cs" />
+    <Compile Include="decompiled\src\ProductStructureTypeLib\ProductStructureTypeLib.Publications.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My.Resources\SPCATIAV4.My.Resources.Resources.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My\SPCATIAV4.My.MyApplication.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My\SPCATIAV4.My.MyComputer.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My\SPCATIAV4.My.MyProject.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My\SPCATIAV4.My.MySettings.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4.My\SPCATIAV4.My.MySettingsProperty.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ACBBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ACBBDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ActiveCATIA.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.BevelGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.BevelGearPairRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.callDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.CatiaCompat.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.checkcatiarunning.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.compressionSpring.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.compresssionSpringDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.CRBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.CRTBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.CylindricalRollerBearingDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.CylindricalRollerThrustBearingDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DDTBBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DDTBBDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DGBBDin625DB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DGBBreadData.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DRACBBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.DRACBBDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.FilltexboxCompressionSpring.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.filltexboxmoldspring.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.font_windows.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.FormChainSelection.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.HelicalGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.HelicalGearPairCreationModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.HelicalGearpairRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.InProcess.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.InternalGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.InternalGearPairModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.InternalGearPairRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MechanicalMath.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MeowCatalogTable.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MeowFoundations.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MeowLayout.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MeowValidation.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MeowTheme.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleBevelGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleBevelGearPair.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleChainMechanismRoot.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleCopyLinkCreator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleCopyRollerCreator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleDMURoller.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleHelicalGearPair.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleHelicalGearSingle.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleInternalGearPair.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleLinkCreator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleRack.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleRackAndPinion.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleRollerCreator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSpiralBevelSingle.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSprialBevelGearPair.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSprocket1Creator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSprocket2Creator.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSprocketMechanismCalculate.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.moduleSpureGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSpureGearPair.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSpureInternalGearSingle.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleSpurGearSingle.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.moduleTextToSketch.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleThreadOnPart.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleThreadTap.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleWheelForWormGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ModuleWormGear.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.MoldSpringDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.Rack.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.RackAndPinionModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.RectangularSpring.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SABBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SABBDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SPF1.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SPF2.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SphericalRollerThrustbearingDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SpiralBevelGearPairRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.Spocket.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SprocketDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SpureGearPairCreationModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SpureGearPairRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.SpureGearSingleRadioModule.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.STRBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.TaperedRollerBearingDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ThBBdataRead.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.ThBBDB.cs" />
+    <Compile Include="decompiled\src\SPCATIAV4\SPCATIAV4.TrBdataRead.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="decompiled\res\catia_tokens_multilang.tsv"><LogicalName>catia_tokens_multilang.tsv</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="decompiled\res\SPCATIAV4.FormChainSelection.resources"><LogicalName>SPCATIAV4.FormChainSelection.resources</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="decompiled\res\SPCATIAV4.InProcess.resources"><LogicalName>SPCATIAV4.InProcess.resources</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="decompiled\res\SPCATIAV4.Resources.resources"><LogicalName>SPCATIAV4.Resources.resources</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="decompiled\res\SPCATIAV4.SPF1.resources"><LogicalName>SPCATIAV4.SPF1.resources</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="decompiled\res\SPCATIAV4.SPF2.resources"><LogicalName>SPCATIAV4.SPF2.resources</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

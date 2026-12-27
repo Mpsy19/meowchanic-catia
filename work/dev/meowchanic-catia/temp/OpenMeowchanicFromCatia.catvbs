@@ -1,0 +1,8 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+    ' Edit exePath to match where you extracted or installed meowchanic-catia.exe.
+    Dim exePath
+    exePath = "C:\Program Files\Meowchanic\meowchanic-catia.exe"
+    CATIA.SystemService.ExecuteBackgroundProcessus ("""" & exePath & """")
+End Sub

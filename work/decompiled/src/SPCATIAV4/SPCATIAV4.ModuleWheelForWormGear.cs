@@ -1,0 +1,1280 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using HybridShapeTypeLib;
+using INFITF;
+using KnowledgewareTypeLib;
+using MECMOD;
+using Microsoft.VisualBasic.CompilerServices;
+using PARTITF;
+using SPCATIAV4.My;
+
+namespace SPCATIAV4
+{
+	[StandardModule]
+	internal sealed class ModuleWheelForWormGear
+	{
+		public static void WheelForWormGear()
+		{
+			Application application;
+			try
+			{
+				application = (Application)Marshal.GetActiveObject("CATIA.Application");
+			}
+			catch (Exception ex)
+			{
+				ProjectData.SetProjectError(ex);
+				Exception ex2 = ex;
+				application = (Application)Marshal.GetActiveObject("CNEXT");
+				ProjectData.ClearProjectError();
+			}
+			Documents documents = application.Documents;
+			object iIndex = "Wheel.CATPart";
+			PartDocument partDocument = (PartDocument)documents.Item(ref iIndex);
+			Part part = partDocument.Part;
+			Parameters parameters = part.Parameters;
+			Parameters parameters2 = parameters;
+			string iName = "";
+			string iMagnitude = "LENGTH";
+			Length length = (Length)parameters2.CreateDimension(ref iName, ref iMagnitude, 0.0);
+			Length length2 = length;
+			iMagnitude = "m";
+			length2.Rename(ref iMagnitude);
+			length.Value = MeowFoundations.ParseDouble(MyProject.Forms.SPF1.TextBoxWormm.Text);
+			Parameters parameters3 = parameters;
+			iMagnitude = "";
+			iName = "LENGTH";
+			length = (Length)parameters3.CreateDimension(ref iMagnitude, ref iName, 0.0);
+			Length length3 = length;
+			iMagnitude = "D";
+			length3.Rename(ref iMagnitude);
+			length.Value = MeowFoundations.ParseDouble(MyProject.Forms.SPF1.TextBoxWormD.Text);
+			Parameters parameters4 = parameters;
+			iMagnitude = "";
+			iName = "LENGTH";
+			length = (Length)parameters4.CreateDimension(ref iMagnitude, ref iName, 0.0);
+			Length length4 = length;
+			iMagnitude = "WheelThickness";
+			length4.Rename(ref iMagnitude);
+			length.Value = MeowFoundations.ParseDouble(MyProject.Forms.SPF1.TextBoxWheelThick.Text);
+			Parameters parameters5 = part.Parameters;
+			Parameters parameters6 = parameters5;
+			iMagnitude = "";
+			iName = "ANGLE";
+			Angle angle = (Angle)parameters6.CreateDimension(ref iMagnitude, ref iName, 0.0);
+			Angle angle2 = angle;
+			iMagnitude = "a";
+			angle2.Rename(ref iMagnitude);
+			angle.Value = 20.0;
+			Parameters parameters7 = parameters;
+			iMagnitude = "";
+			RealParam realParam = parameters7.CreateReal(ref iMagnitude, 0.0);
+			iMagnitude = "N";
+			realParam.Rename(ref iMagnitude);
+			realParam.Value = MeowFoundations.ParseDouble(MyProject.Forms.SPF1.TextBoxWormN.Text);
+			Parameters parameters8 = part.Parameters;
+			Parameters parameters9 = parameters8;
+			iMagnitude = "";
+			IntParam intParam = parameters9.CreateInteger(ref iMagnitude, 0);
+			IntParam intParam2 = intParam;
+			iMagnitude = "WheelZ";
+			intParam2.Rename(ref iMagnitude);
+			intParam.Value = MeowFoundations.ParseInt(MyProject.Forms.SPF1.TextBoxWheelZ.Text);
+			Parameters parameters10 = parameters;
+			iMagnitude = "";
+			iName = "LENGTH";
+			length = (Length)parameters10.CreateDimension(ref iMagnitude, ref iName, 0.0);
+			Length length5 = length;
+			iMagnitude = "P";
+			length5.Rename(ref iMagnitude);
+			Relations relations = part.Relations;
+			Relations relations2 = relations;
+			iMagnitude = "Formula.1";
+			iName = "";
+			Length iOutputParameter = length;
+			string iFormulaBody = "m * PI ";
+			Formula formula = CatiaCompat.CreateFormula(relations2, ref iMagnitude, ref iName, iOutputParameter, ref iFormulaBody);
+			Formula formula2 = formula;
+			iFormulaBody = "Formula.1";
+			formula2.Rename(ref iFormulaBody);
+			Parameters parameters11 = part.Parameters;
+			Parameters parameters12 = parameters11;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			Length length6 = (Length)parameters12.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length7 = length6;
+			iFormulaBody = "rp";
+			length7.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations3 = relations;
+			iFormulaBody = "Formula.1";
+			iMagnitude = "";
+			Length iOutputParameter2 = length6;
+			iName = "m*WheelZ /2";
+			formula = CatiaCompat.CreateFormula(relations3, ref iFormulaBody, ref iMagnitude, iOutputParameter2, ref iName);
+			Formula formula3 = formula;
+			iFormulaBody = "Formula.1";
+			formula3.Rename(ref iFormulaBody);
+			parameters11 = part.Parameters;
+			Parameters parameters13 = parameters11;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length6 = (Length)parameters13.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length8 = length6;
+			iFormulaBody = "rf";
+			length8.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations4 = relations;
+			iFormulaBody = "Formula.1";
+			iMagnitude = "";
+			Length iOutputParameter3 = length6;
+			iName = "rp+1.25*m";
+			formula = CatiaCompat.CreateFormula(relations4, ref iFormulaBody, ref iMagnitude, iOutputParameter3, ref iName);
+			Formula formula4 = formula;
+			iFormulaBody = "Formula.1";
+			formula4.Rename(ref iFormulaBody);
+			parameters5 = part.Parameters;
+			Parameters parameters14 = parameters5;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length6 = (Length)parameters14.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length9 = length6;
+			iFormulaBody = "ha";
+			length9.Rename(ref iFormulaBody);
+			Relations relations5 = part.Relations;
+			Relations relations6 = relations5;
+			iFormulaBody = "Formula.2";
+			iMagnitude = "";
+			Length iOutputParameter4 = length6;
+			iName = "m ";
+			Formula formula5 = CatiaCompat.CreateFormula(relations6, ref iFormulaBody, ref iMagnitude, iOutputParameter4, ref iName);
+			Formula formula6 = formula5;
+			iFormulaBody = "Formula.2";
+			formula6.Rename(ref iFormulaBody);
+			Parameters parameters15 = parameters;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length = (Length)parameters15.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length10 = length;
+			iFormulaBody = "hf";
+			length10.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations7 = relations;
+			iFormulaBody = "Formula.3";
+			iMagnitude = "";
+			Length iOutputParameter5 = length;
+			iName = "m * 1.25";
+			formula = CatiaCompat.CreateFormula(relations7, ref iFormulaBody, ref iMagnitude, iOutputParameter5, ref iName);
+			Formula formula7 = formula;
+			iFormulaBody = "Formula.3";
+			formula7.Rename(ref iFormulaBody);
+			Parameters parameters16 = parameters;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length = (Length)parameters16.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length11 = length;
+			iFormulaBody = "L";
+			length11.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations8 = relations;
+			iFormulaBody = "Formula.4";
+			iMagnitude = "";
+			Length iOutputParameter6 = length;
+			iName = "P * (N+1)";
+			formula = CatiaCompat.CreateFormula(relations8, ref iFormulaBody, ref iMagnitude, iOutputParameter6, ref iName);
+			Formula formula8 = formula;
+			iFormulaBody = "Formula.4";
+			formula8.Rename(ref iFormulaBody);
+			Parameters parameters17 = parameters;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length = (Length)parameters17.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length12 = length;
+			iFormulaBody = "dZ";
+			length12.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations9 = relations;
+			iFormulaBody = "Formula.5";
+			iMagnitude = "";
+			Length iOutputParameter7 = length;
+			iName = "-L/2";
+			formula = CatiaCompat.CreateFormula(relations9, ref iFormulaBody, ref iMagnitude, iOutputParameter7, ref iName);
+			Formula formula9 = formula;
+			iFormulaBody = "Formula.5";
+			formula9.Rename(ref iFormulaBody);
+			Parameters parameters18 = parameters;
+			iFormulaBody = "";
+			iMagnitude = "ANGLE";
+			angle = (Angle)parameters18.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Angle angle3 = angle;
+			iFormulaBody = "delta";
+			angle3.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations10 = relations;
+			iFormulaBody = "Formula.6";
+			iMagnitude = "";
+			Angle iOutputParameter8 = angle;
+			iName = "atan( m / D )";
+			formula = CatiaCompat.CreateFormula(relations10, ref iFormulaBody, ref iMagnitude, iOutputParameter8, ref iName);
+			Formula formula10 = formula;
+			iFormulaBody = "Formula.6";
+			formula10.Rename(ref iFormulaBody);
+			Parameters parameters19 = parameters;
+			iFormulaBody = "";
+			iMagnitude = "LENGTH";
+			length = (Length)parameters19.CreateDimension(ref iFormulaBody, ref iMagnitude, 0.0);
+			Length length13 = length;
+			iFormulaBody = "Re";
+			length13.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			Relations relations11 = relations;
+			iFormulaBody = "Formula.7";
+			iMagnitude = "";
+			Length iOutputParameter9 = length;
+			iName = "D/2 + ha";
+			formula = CatiaCompat.CreateFormula(relations11, ref iFormulaBody, ref iMagnitude, iOutputParameter9, ref iName);
+			Formula formula11 = formula;
+			iFormulaBody = "Formula.7";
+			formula11.Rename(ref iFormulaBody);
+			HybridShapeFactory hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			HybridShapePointCoord hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(0.0, 0.0, 0.0);
+			Bodies bodies = part.Bodies;
+			iIndex = "PartBody";
+			Body body = CatiaCompat.GetBody(bodies, ref iIndex);
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters20 = parameters;
+			iIndex = "PartBody\\Point.1\\X";
+			length = (Length)CatiaCompat.GetParameter(parameters20, ref iIndex);
+			Relations relations12 = relations;
+			iFormulaBody = "Formula.9";
+			iMagnitude = "";
+			Length iOutputParameter10 = length;
+			iName = "D / 2";
+			formula = CatiaCompat.CreateFormula(relations12, ref iFormulaBody, ref iMagnitude, iOutputParameter10, ref iName);
+			Formula formula12 = formula;
+			iFormulaBody = "Formula.9";
+			formula12.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters21 = parameters;
+			iIndex = "PartBody\\Point.1\\Z";
+			length = (Length)CatiaCompat.GetParameter(parameters21, ref iIndex);
+			Relations relations13 = relations;
+			iFormulaBody = "Formula.11";
+			iMagnitude = "";
+			Length iOutputParameter11 = length;
+			iName = "P / 2 + dZ";
+			formula = CatiaCompat.CreateFormula(relations13, ref iFormulaBody, ref iMagnitude, iOutputParameter11, ref iName);
+			Formula formula13 = formula;
+			iFormulaBody = "Formula.11";
+			formula13.Rename(ref iFormulaBody);
+			hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(0.0, 0.0, 0.0);
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			HybridShapePointCoord hybridShapePointCoord2 = hybridShapeFactory.AddNewPointCoord(0.0, 0.0, 10.0);
+			body.InsertHybridShape(hybridShapePointCoord2);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord2, "Point");
+			part.InWorkObject = hybridShapePointCoord2;
+			Reference iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord);
+			Reference iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord2);
+			HybridShapeLinePtPt hybridShapeLinePtPt = hybridShapeFactory.AddNewLinePtPt(iPtOrigine, iPtExtremite);
+			body.InsertHybridShape(hybridShapeLinePtPt);
+			CatiaCompat.NormalizeFeature(hybridShapeLinePtPt, "Line");
+			part.InWorkObject = hybridShapeLinePtPt;
+			HybridShapes hybridShapes = body.HybridShapes;
+			iIndex = "Line.1";
+			hybridShapeLinePtPt = (HybridShapeLinePtPt)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeLinePtPt);
+			iIndex = "Point.1";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			HybridShapeHelix hybridShapeHelix = hybridShapeFactory.AddNewHelix(iPtOrigine, false, iPtExtremite, 1.0, 10.0, false, 0.0, 0.0, false);
+			hybridShapeHelix.PitchLawType = 0;
+			hybridShapeHelix.SetStartingAngle(0.0);
+			hybridShapeHelix.SetHeight(10.0);
+			body.InsertHybridShape(hybridShapeHelix);
+			CatiaCompat.NormalizeFeature(hybridShapeHelix, "Helix");
+			part.InWorkObject = hybridShapeHelix;
+			part.InWorkObject = hybridShapeHelix;
+			Parameters parameters22 = parameters;
+			iIndex = "PartBody\\Helix.1\\Pitch";
+			length = (Length)CatiaCompat.GetParameter(parameters22, ref iIndex);
+			Relations relations14 = relations;
+			iFormulaBody = "Formula.13";
+			iMagnitude = "";
+			Length iOutputParameter12 = length;
+			iName = "P";
+			formula = CatiaCompat.CreateFormula(relations14, ref iFormulaBody, ref iMagnitude, iOutputParameter12, ref iName);
+			Formula formula14 = formula;
+			iFormulaBody = "Formula.13";
+			formula14.Rename(ref iFormulaBody);
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			Parameters parameters23 = parameters5;
+			iIndex = "PartBody\\Helix.1\\Height";
+			length6 = (Length)CatiaCompat.GetParameter(parameters23, ref iIndex);
+			Relations relations15 = relations5;
+			iFormulaBody = "Formula.14";
+			iMagnitude = "";
+			Length iOutputParameter13 = length6;
+			iName = "P*N";
+			formula5 = CatiaCompat.CreateFormula(relations15, ref iFormulaBody, ref iMagnitude, iOutputParameter13, ref iName);
+			Formula formula15 = formula5;
+			iFormulaBody = "Formula.14";
+			formula15.Rename(ref iFormulaBody);
+			hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(0.0, 10.0, 0.0);
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			iIndex = "Point.2";
+			hybridShapePointCoord2 = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord2);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeLinePtPt = hybridShapeFactory.AddNewLinePtPt(iPtOrigine, iPtExtremite);
+			body.InsertHybridShape(hybridShapeLinePtPt);
+			CatiaCompat.NormalizeFeature(hybridShapeLinePtPt, "Line");
+			part.InWorkObject = hybridShapeLinePtPt;
+			iIndex = "Line.2";
+			hybridShapeLinePtPt = (HybridShapeLinePtPt)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeLinePtPt);
+			OriginElements originElements = part.OriginElements;
+			HybridShapePlaneExplicit iObject = (HybridShapePlaneExplicit)originElements.PlaneYZ;
+			iPtExtremite = part.CreateReferenceFromObject(iObject);
+			iIndex = "Point.1";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Reference iPoint = part.CreateReferenceFromObject(hybridShapePointCoord);
+			HybridShapeLineAngle hybridShapeLineAngle = hybridShapeFactory.AddNewLineAngle(iPtOrigine, iPtExtremite, iPoint, false, 0.0, 20.0, 4.0, true);
+			body.InsertHybridShape(hybridShapeLineAngle);
+			CatiaCompat.NormalizeFeature(hybridShapeLineAngle, "Line");
+			part.InWorkObject = hybridShapeLineAngle;
+			Parameters parameters24 = parameters;
+			iIndex = "PartBody\\Line.3\\End";
+			length = (Length)CatiaCompat.GetParameter(parameters24, ref iIndex);
+			Relations relations16 = relations;
+			iFormulaBody = "Formula.16";
+			iMagnitude = "";
+			Length iOutputParameter14 = length;
+			iName = "D";
+			formula = CatiaCompat.CreateFormula(relations16, ref iFormulaBody, ref iMagnitude, iOutputParameter14, ref iName);
+			Formula formula16 = formula;
+			iFormulaBody = "Formula.16";
+			formula16.Rename(ref iFormulaBody);
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			Parameters parameters25 = parameters5;
+			iIndex = "PartBody\\Line.3\\Angle";
+			angle = (Angle)CatiaCompat.GetParameter(parameters25, ref iIndex);
+			Relations relations17 = relations5;
+			iFormulaBody = "Formula.17";
+			iMagnitude = "";
+			Angle iOutputParameter15 = angle;
+			iName = "delta ";
+			formula5 = CatiaCompat.CreateFormula(relations17, ref iFormulaBody, ref iMagnitude, iOutputParameter15, ref iName);
+			Formula formula17 = formula5;
+			iFormulaBody = "Formula.17";
+			formula17.Rename(ref iFormulaBody);
+			iIndex = "Helix.1";
+			hybridShapeHelix = (HybridShapeHelix)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeHelix);
+			Part part2 = part;
+			iFormulaBody = "BorderFVertex:(BEdge:(Brp:(GSMHelix.1;2);None:(Limits1:();Limits2:();-1);Cf11:());WithPermanentBody;WithoutBuildError;WithSelectingFeatureSupport;MFBRepVersion_CXR15)";
+			iPtExtremite = part2.CreateReferenceFromBRepName(ref iFormulaBody, hybridShapeHelix);
+			HybridShapeLineTangency hybridShapeLineTangency = hybridShapeFactory.AddNewLineTangency(iPtOrigine, iPtExtremite, 0.0, 20.0, false);
+			body.InsertHybridShape(hybridShapeLineTangency);
+			CatiaCompat.NormalizeFeature(hybridShapeLineTangency, "Line");
+			part.InWorkObject = hybridShapeLineTangency;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters26 = parameters;
+			iIndex = "PartBody\\Line.4\\End";
+			length = (Length)CatiaCompat.GetParameter(parameters26, ref iIndex);
+			Relations relations18 = relations;
+			iFormulaBody = "Formula.19";
+			iMagnitude = "";
+			Length iOutputParameter16 = length;
+			iName = "D";
+			formula = CatiaCompat.CreateFormula(relations18, ref iFormulaBody, ref iMagnitude, iOutputParameter16, ref iName);
+			Formula formula18 = formula;
+			iFormulaBody = "Formula.19";
+			formula18.Rename(ref iFormulaBody);
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(-20.0, 0.0, 0.0);
+			iIndex = "Point.1";
+			hybridShapePointCoord2 = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord2);
+			hybridShapePointCoord.PtRef = iPtOrigine;
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters27 = parameters;
+			iIndex = "PartBody\\Point.5\\X";
+			length = (Length)CatiaCompat.GetParameter(parameters27, ref iIndex);
+			Relations relations19 = relations;
+			iFormulaBody = "Formula.21";
+			iMagnitude = "";
+			Length iOutputParameter17 = length;
+			iName = " - hf ";
+			formula = CatiaCompat.CreateFormula(relations19, ref iFormulaBody, ref iMagnitude, iOutputParameter17, ref iName);
+			Formula formula19 = formula;
+			iFormulaBody = "Formula.21";
+			formula19.Rename(ref iFormulaBody);
+			hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(0.0, 0.0, -5.0);
+			iIndex = "Point.1";
+			hybridShapePointCoord2 = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord2);
+			hybridShapePointCoord.PtRef = iPtOrigine;
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters28 = parameters;
+			iIndex = "PartBody\\Point.6\\Z";
+			length = (Length)CatiaCompat.GetParameter(parameters28, ref iIndex);
+			Relations relations20 = relations;
+			iFormulaBody = "Formula.23";
+			iMagnitude = "";
+			Length iOutputParameter18 = length;
+			iName = " - P/4";
+			formula = CatiaCompat.CreateFormula(relations20, ref iFormulaBody, ref iMagnitude, iOutputParameter18, ref iName);
+			Formula formula20 = formula;
+			iFormulaBody = "Formula.23";
+			formula20.Rename(ref iFormulaBody);
+			hybridShapePointCoord = hybridShapeFactory.AddNewPointCoord(5.0, 0.0, 0.0);
+			body.InsertHybridShape(hybridShapePointCoord);
+			CatiaCompat.NormalizeFeature(hybridShapePointCoord, "Point");
+			part.InWorkObject = hybridShapePointCoord;
+			iIndex = "Point.2";
+			hybridShapePointCoord2 = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord2);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeLinePtPt = hybridShapeFactory.AddNewLinePtPt(iPtOrigine, iPtExtremite);
+			body.InsertHybridShape(hybridShapeLinePtPt);
+			CatiaCompat.NormalizeFeature(hybridShapeLinePtPt, "Line");
+			part.InWorkObject = hybridShapeLinePtPt;
+			iPoint = part.CreateReferenceFromObject(hybridShapeLinePtPt);
+			iIndex = "Point.6";
+			HybridShapePointCoord iObject2 = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Reference iPoint2 = part.CreateReferenceFromObject(iObject2);
+			hybridShapeLineAngle = hybridShapeFactory.AddNewLineAngle(iPoint, null, iPoint2, false, 0.0, 10.0, 20.0, false);
+			body.InsertHybridShape(hybridShapeLineAngle);
+			CatiaCompat.NormalizeFeature(hybridShapeLineAngle, "Line");
+			part.InWorkObject = hybridShapeLineAngle;
+			part = partDocument.Part;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters29 = parameters;
+			iIndex = "PartBody\\Line.6\\Angle";
+			angle = (Angle)CatiaCompat.GetParameter(parameters29, ref iIndex);
+			Relations relations21 = relations;
+			iFormulaBody = "Formula.25";
+			iMagnitude = "";
+			Angle iOutputParameter19 = angle;
+			iName = "a ";
+			formula = CatiaCompat.CreateFormula(relations21, ref iFormulaBody, ref iMagnitude, iOutputParameter19, ref iName);
+			Formula formula21 = formula;
+			iFormulaBody = "Formula.25";
+			formula21.Rename(ref iFormulaBody);
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters30 = parameters;
+			iIndex = "PartBody\\Line.6\\End";
+			length = (Length)CatiaCompat.GetParameter(parameters30, ref iIndex);
+			Relations relations22 = relations;
+			iFormulaBody = "Formula.29";
+			iMagnitude = "";
+			Length iOutputParameter20 = length;
+			iName = "hf / cos (a)";
+			formula = CatiaCompat.CreateFormula(relations22, ref iFormulaBody, ref iMagnitude, iOutputParameter20, ref iName);
+			Formula formula22 = formula;
+			iFormulaBody = "Formula.29";
+			formula22.Rename(ref iFormulaBody);
+			iIndex = "Point.5";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			iIndex = "Line.1";
+			hybridShapeLinePtPt = (HybridShapeLinePtPt)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeLinePtPt);
+			HybridShapeDirection iDirection = hybridShapeFactory.AddNewDirection(iPtExtremite);
+			HybridShapeLinePtDir hybridShapeLinePtDir = hybridShapeFactory.AddNewLinePtDir(iPtOrigine, iDirection, 0.0, 10.0, true);
+			body.InsertHybridShape(hybridShapeLinePtDir);
+			CatiaCompat.NormalizeFeature(hybridShapeLinePtDir, "Line");
+			part.InWorkObject = hybridShapeLinePtDir;
+			iIndex = "Point.6";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord);
+			iIndex = "Line.6";
+			hybridShapeLineAngle = (HybridShapeLineAngle)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeLineAngle);
+			iIndex = "Line.7";
+			hybridShapeLinePtDir = (HybridShapeLinePtDir)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPoint = part.CreateReferenceFromObject(hybridShapeLinePtDir);
+			HybridShapeExtrapol hybridShapeExtrapol = hybridShapeFactory.AddNewExtrapolUntil(iPtOrigine, iPtExtremite, iPoint);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "ContinuityType", 0);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "BorderType", 1);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "LimitType", 1);
+			CatiaCompat.SetExtrapolAssemble(hybridShapeExtrapol, true);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "PropagationMode", 0);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "ExtendEdgesMode", false);
+			CatiaCompat.SafeLateSet(hybridShapeExtrapol, "ConstantLengthMode", false);
+			body.InsertHybridShape(hybridShapeExtrapol);
+			CatiaCompat.NormalizeFeature(hybridShapeExtrapol, "Extrapol");
+			iIndex = "Extrapol.1";
+			hybridShapeExtrapol = (HybridShapeExtrapol)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeExtrapol);
+			iIndex = "Line.7";
+			hybridShapeLinePtDir = (HybridShapeLinePtDir)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeLinePtDir);
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			HybridShapeCorner hybridShapeCorner = hybridShapeFactory.AddNewCorner(iPtOrigine, iPtExtremite, null, 0.57, 1, -1, true);
+			hybridShapeCorner.DiscriminationIndex = 1;
+			hybridShapeCorner.BeginOfCorner = 2;
+			hybridShapeCorner.FirstTangentOrientation = 1;
+			hybridShapeCorner.SecondTangentOrientation = -1;
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPtOrigine, 0);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPtExtremite, 0);
+			body.InsertHybridShape(hybridShapeCorner);
+			CatiaCompat.NormalizeFeature(hybridShapeCorner, "Corner");
+			part.InWorkObject = hybridShapeCorner;
+			part.InWorkObject = hybridShapeExtrapol;
+			relations = part.Relations;
+			iIndex = "Corner.1";
+			hybridShapeCorner = (HybridShapeCorner)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			length = hybridShapeCorner.Radius;
+			Relations relations23 = relations;
+			iFormulaBody = "Formula.27";
+			iMagnitude = "";
+			Length iOutputParameter21 = length;
+			iName = "m * 0.38";
+			formula = CatiaCompat.CreateFormula(relations23, ref iFormulaBody, ref iMagnitude, iOutputParameter21, ref iName);
+			Formula formula23 = formula;
+			iFormulaBody = "Formula.27";
+			formula23.Rename(ref iFormulaBody);
+			part = partDocument.Part;
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			iIndex = "Line.3";
+			hybridShapeLineAngle = (HybridShapeLineAngle)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeLineAngle);
+			iIndex = "Point.5";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord);
+			HybridShapePlane1Line1Pt hybridShapePlane1Line1Pt = hybridShapeFactory.AddNewPlane1Line1Pt(iPtOrigine, iPtExtremite);
+			body.InsertHybridShape(hybridShapePlane1Line1Pt);
+			CatiaCompat.NormalizeFeature(hybridShapePlane1Line1Pt, "Plane");
+			part.InWorkObject = hybridShapePlane1Line1Pt;
+			iIndex = "Corner.1";
+			hybridShapeCorner = (HybridShapeCorner)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPoint = part.CreateReferenceFromObject(hybridShapeCorner);
+			iPoint2 = part.CreateReferenceFromObject(hybridShapePlane1Line1Pt);
+			HybridShapeSymmetry hybridShapeSymmetry = hybridShapeFactory.AddNewSymmetry(iPoint, iPoint2);
+			hybridShapeSymmetry.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeSymmetry);
+			CatiaCompat.NormalizeFeature(hybridShapeSymmetry, "Symmetry");
+			part.InWorkObject = hybridShapeSymmetry;
+			part = partDocument.Part;
+			hybridShapeFactory = (HybridShapeFactory)part.HybridShapeFactory;
+			iIndex = "Corner.1";
+			hybridShapeCorner = (HybridShapeCorner)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeCorner);
+			iIndex = "Symmetry.1";
+			hybridShapeSymmetry = (HybridShapeSymmetry)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeSymmetry);
+			HybridShapeAssemble hybridShapeAssemble = hybridShapeFactory.AddNewJoin(iPtOrigine, iPtExtremite);
+			hybridShapeAssemble.SetConnex(true);
+			hybridShapeAssemble.SetManifold(true);
+			hybridShapeAssemble.SetSimplify(false);
+			hybridShapeAssemble.SetSuppressMode(false);
+			hybridShapeAssemble.SetDeviation(0.001);
+			hybridShapeAssemble.SetAngularToleranceMode(false);
+			hybridShapeAssemble.SetAngularTolerance(0.5);
+			hybridShapeAssemble.SetFederationPropagation(0);
+			body.InsertHybridShape(hybridShapeAssemble);
+			CatiaCompat.NormalizeFeature(hybridShapeAssemble, "Join");
+			part.InWorkObject = hybridShapeAssemble;
+			HybridShapeTranslate hybridShapeTranslate = hybridShapeFactory.AddNewEmptyTranslate();
+			iIndex = "Join.1";
+			hybridShapeAssemble = (HybridShapeAssemble)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeAssemble);
+			hybridShapeTranslate.ElemToTranslate = iPtOrigine;
+			hybridShapeTranslate.VectorType = 2;
+			hybridShapeTranslate.CoordXValue = 0.0;
+			hybridShapeTranslate.CoordYValue = 0.0;
+			hybridShapeTranslate.CoordZValue = 0.01;
+			hybridShapeTranslate.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeTranslate);
+			CatiaCompat.NormalizeFeature(hybridShapeTranslate, "Translate");
+			part.InWorkObject = hybridShapeTranslate;
+			relations = part.Relations;
+			parameters = part.Parameters;
+			try
+			{
+				Parameters parameters31 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.1\\Z";
+				length = (Length)CatiaCompat.GetParameter(parameters31, ref iIndex);
+			}
+			catch (Exception ex3)
+			{
+				ProjectData.SetProjectError(ex3);
+				Exception ex4 = ex3;
+				Parameters parameters32 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.1\\CoordZ";
+				length = (Length)CatiaCompat.GetParameter(parameters32, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations24 = relations;
+			iFormulaBody = "Formula.29";
+			iMagnitude = "";
+			Length iOutputParameter22 = length;
+			iName = "L /2 + P/4-P";
+			formula = CatiaCompat.CreateFormula(relations24, ref iFormulaBody, ref iMagnitude, iOutputParameter22, ref iName);
+			Formula formula24 = formula;
+			iFormulaBody = "Formula.29";
+			formula24.Rename(ref iFormulaBody);
+			HybridShapeTranslate hybridShapeTranslate2 = hybridShapeFactory.AddNewEmptyTranslate();
+			iIndex = "Point.1";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeTranslate2.ElemToTranslate = iPtExtremite;
+			hybridShapeTranslate2.VectorType = 2;
+			hybridShapeTranslate2.CoordXValue = 0.0;
+			hybridShapeTranslate2.CoordYValue = 0.0;
+			hybridShapeTranslate2.CoordZValue = 0.01;
+			hybridShapeTranslate2.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeTranslate2);
+			CatiaCompat.NormalizeFeature(hybridShapeTranslate2, "Translate");
+			part.InWorkObject = hybridShapeTranslate2;
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			try
+			{
+				Parameters parameters33 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.2\\Z";
+				length6 = (Length)CatiaCompat.GetParameter(parameters33, ref iIndex);
+			}
+			catch (Exception ex5)
+			{
+				ProjectData.SetProjectError(ex5);
+				Exception ex6 = ex5;
+				Parameters parameters34 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.2\\CoordZ";
+				length6 = (Length)CatiaCompat.GetParameter(parameters34, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations25 = relations5;
+			iFormulaBody = "Formula.30";
+			iMagnitude = "";
+			Length iOutputParameter23 = length6;
+			iName = "L /2+ P/4-P";
+			formula5 = CatiaCompat.CreateFormula(relations25, ref iFormulaBody, ref iMagnitude, iOutputParameter23, ref iName);
+			Formula formula25 = formula5;
+			iFormulaBody = "Formula.30";
+			formula25.Rename(ref iFormulaBody);
+			hybridShapeTranslate = hybridShapeFactory.AddNewEmptyTranslate();
+			iIndex = "Point.1";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeTranslate.ElemToTranslate = iPtOrigine;
+			hybridShapeTranslate.VectorType = 2;
+			hybridShapeTranslate.CoordXValue = 0.0;
+			hybridShapeTranslate.CoordYValue = 0.0;
+			hybridShapeTranslate.CoordZValue = 0.0;
+			hybridShapeTranslate.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeTranslate);
+			CatiaCompat.NormalizeFeature(hybridShapeTranslate, "Translate");
+			part.InWorkObject = hybridShapeTranslate;
+			part.Update();
+			relations = part.Relations;
+			parameters = part.Parameters;
+			try
+			{
+				Parameters parameters35 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.3\\X";
+				length = (Length)CatiaCompat.GetParameter(parameters35, ref iIndex);
+			}
+			catch (Exception ex7)
+			{
+				ProjectData.SetProjectError(ex7);
+				Exception ex8 = ex7;
+				Parameters parameters36 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.3\\CoordX";
+				length = (Length)CatiaCompat.GetParameter(parameters36, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations26 = relations;
+			iFormulaBody = "Formula.33";
+			iMagnitude = "";
+			Length iOutputParameter24 = length;
+			iName = "rp ";
+			formula = CatiaCompat.CreateFormula(relations26, ref iFormulaBody, ref iMagnitude, iOutputParameter24, ref iName);
+			Formula formula26 = formula;
+			iFormulaBody = "Formula.33";
+			formula26.Rename(ref iFormulaBody);
+			part.Update();
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			try
+			{
+				Parameters parameters37 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.3\\Z";
+				length6 = (Length)CatiaCompat.GetParameter(parameters37, ref iIndex);
+			}
+			catch (Exception ex9)
+			{
+				ProjectData.SetProjectError(ex9);
+				Exception ex10 = ex9;
+				Parameters parameters38 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.3\\CoordZ";
+				length6 = (Length)CatiaCompat.GetParameter(parameters38, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations27 = relations5;
+			iFormulaBody = "Formula.34";
+			iMagnitude = "";
+			Length iOutputParameter25 = length6;
+			iName = "L /2+ P/4-P";
+			formula5 = CatiaCompat.CreateFormula(relations27, ref iFormulaBody, ref iMagnitude, iOutputParameter25, ref iName);
+			Formula formula27 = formula5;
+			iFormulaBody = "Formula.34";
+			formula27.Rename(ref iFormulaBody);
+			part.Update();
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeTranslate);
+			iPoint = part.CreateReferenceFromObject(hybridShapeTranslate2);
+			originElements = part.OriginElements;
+			iObject = (HybridShapePlaneExplicit)originElements.PlaneZX;
+			iPoint2 = part.CreateReferenceFromObject(iObject);
+			HybridShapeCircleCtrPt hybridShapeCircleCtrPt = hybridShapeFactory.AddNewCircleCtrPt(iPtExtremite, iPoint, iPoint2, false);
+			CatiaCompat.SetLimitation(hybridShapeCircleCtrPt, 1);
+			body.InsertHybridShape(hybridShapeCircleCtrPt);
+			CatiaCompat.NormalizeFeature(hybridShapeCircleCtrPt, "Circle");
+			part.InWorkObject = hybridShapeCircleCtrPt;
+			Reference iPt = part.CreateReferenceFromObject(hybridShapeTranslate);
+			Reference iElement = part.CreateReferenceFromObject(iObject);
+			iDirection = hybridShapeFactory.AddNewDirection(iElement);
+			hybridShapeLinePtDir = hybridShapeFactory.AddNewLinePtDir(iPt, iDirection, 0.0, 20.0, false);
+			body.InsertHybridShape(hybridShapeLinePtDir);
+			CatiaCompat.NormalizeFeature(hybridShapeLinePtDir, "Line");
+			part.InWorkObject = hybridShapeLinePtDir;
+			iIndex = "Line.1";
+			hybridShapeLinePtPt = (HybridShapeLinePtPt)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Reference iAxis = part.CreateReferenceFromObject(hybridShapeLinePtPt);
+			Reference iStartingPoint = part.CreateReferenceFromObject(hybridShapeTranslate2);
+			hybridShapeHelix = hybridShapeFactory.AddNewHelix(iAxis, false, iStartingPoint, 1.0, 10.0, false, 0.0, 0.0, false);
+			hybridShapeHelix.PitchLawType = 0;
+			hybridShapeHelix.SetStartingAngle(0.0);
+			hybridShapeHelix.SetHeight(10.0);
+			body.InsertHybridShape(hybridShapeHelix);
+			CatiaCompat.NormalizeFeature(hybridShapeHelix, "Helix");
+			part.InWorkObject = hybridShapeHelix;
+			Parameters parameters39 = parameters;
+			iIndex = "Wheel\\PartBody\\Helix.2\\Pitch";
+			length = (Length)CatiaCompat.GetParameter(parameters39, ref iIndex);
+			Relations relations28 = relations;
+			iFormulaBody = "Formula.34";
+			iMagnitude = "";
+			Length iOutputParameter26 = length;
+			iName = "P ";
+			formula = CatiaCompat.CreateFormula(relations28, ref iFormulaBody, ref iMagnitude, iOutputParameter26, ref iName);
+			Formula formula28 = formula;
+			iFormulaBody = "Formula.34";
+			formula28.Rename(ref iFormulaBody);
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			Parameters parameters40 = parameters5;
+			iIndex = "Wheel\\PartBody\\Helix.2\\Height";
+			length6 = (Length)CatiaCompat.GetParameter(parameters40, ref iIndex);
+			Relations relations29 = relations5;
+			iFormulaBody = "Formula.35";
+			iMagnitude = "";
+			Length iOutputParameter27 = length6;
+			iName = "P /4";
+			formula5 = CatiaCompat.CreateFormula(relations29, ref iFormulaBody, ref iMagnitude, iOutputParameter27, ref iName);
+			Formula formula29 = formula5;
+			iFormulaBody = "Formula.35";
+			formula29.Rename(ref iFormulaBody);
+			parameters8 = part.Parameters;
+			try
+			{
+				Parameters parameters41 = parameters8;
+				iIndex = "Wheel\\PartBody\\Helix.2\\Starting Angle";
+				angle = (Angle)CatiaCompat.GetParameter(parameters41, ref iIndex);
+			}
+			catch (Exception ex11)
+			{
+				ProjectData.SetProjectError(ex11);
+				Exception ex12 = ex11;
+				Parameters parameters42 = parameters8;
+				iIndex = "Wheel\\PartBody\\Helix.2\\StartingAngle";
+				angle = (Angle)CatiaCompat.GetParameter(parameters42, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			angle.Value = -90.0;
+			iObject = (HybridShapePlaneExplicit)originElements.PlaneZX;
+			iPtOrigine = part.CreateReferenceFromObject(iObject);
+			HybridShapePlaneOffset hybridShapePlaneOffset = hybridShapeFactory.AddNewPlaneOffset(iPtOrigine, 20.0, false);
+			body.InsertHybridShape(hybridShapePlaneOffset);
+			CatiaCompat.NormalizeFeature(hybridShapePlaneOffset, "Plane");
+			part.InWorkObject = hybridShapePlaneOffset;
+			part.Update();
+			relations = part.Relations;
+			parameters = part.Parameters;
+			Parameters parameters43 = parameters;
+			iIndex = "Wheel\\PartBody\\Plane.2\\Offset";
+			length = (Length)CatiaCompat.GetParameter(parameters43, ref iIndex);
+			Relations relations30 = relations;
+			iFormulaBody = "Formula.37";
+			iMagnitude = "";
+			Length iOutputParameter28 = length;
+			iName = "WheelThickness /2";
+			formula = CatiaCompat.CreateFormula(relations30, ref iFormulaBody, ref iMagnitude, iOutputParameter28, ref iName);
+			Formula formula30 = formula;
+			iFormulaBody = "Formula.37";
+			formula30.Rename(ref iFormulaBody);
+			part.Update();
+			iPtExtremite = part.CreateReferenceFromObject(iObject);
+			HybridShapePlaneOffset hybridShapePlaneOffset2 = hybridShapeFactory.AddNewPlaneOffset(iPtExtremite, 20.0, true);
+			body.InsertHybridShape(hybridShapePlaneOffset2);
+			CatiaCompat.NormalizeFeature(hybridShapePlaneOffset2, "Plane");
+			part.InWorkObject = hybridShapePlaneOffset2;
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			Parameters parameters44 = parameters5;
+			iIndex = "Wheel\\PartBody\\Plane.3\\Offset";
+			length6 = (Length)CatiaCompat.GetParameter(parameters44, ref iIndex);
+			Relations relations31 = relations5;
+			iFormulaBody = "Formula.38";
+			iMagnitude = "";
+			Length iOutputParameter29 = length6;
+			iName = "WheelThickness /2";
+			formula5 = CatiaCompat.CreateFormula(relations31, ref iFormulaBody, ref iMagnitude, iOutputParameter29, ref iName);
+			Formula formula31 = formula5;
+			iFormulaBody = "Formula.38";
+			formula31.Rename(ref iFormulaBody);
+			iIndex = "Translate.1";
+			hybridShapeTranslate = (HybridShapeTranslate)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeTranslate);
+			iIndex = "Helix.2";
+			hybridShapeHelix = (HybridShapeHelix)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeHelix);
+			HybridShapeSweepExplicit hybridShapeSweepExplicit = hybridShapeFactory.AddNewSweepExplicit(iPtOrigine, iPtExtremite);
+			hybridShapeSweepExplicit.SubType = 1;
+			hybridShapeSweepExplicit.SetAngleRef(1, 0.0);
+			hybridShapeSweepExplicit.SolutionNo = 0;
+			hybridShapeSweepExplicit.SmoothActivity = false;
+			hybridShapeSweepExplicit.GuideDeviationActivity = false;
+			hybridShapeSweepExplicit.SetbackValue = 0.02;
+			hybridShapeSweepExplicit.FillTwistedAreas = 1;
+			try
+			{
+				hybridShapeSweepExplicit.C0VerticesMode = true;
+			}
+			catch (Exception ex13)
+			{
+				ProjectData.SetProjectError(ex13);
+				Exception ex14 = ex13;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeSweepExplicit);
+			CatiaCompat.NormalizeFeature(hybridShapeSweepExplicit, "Sweep");
+			part.InWorkObject = hybridShapeSweepExplicit;
+			iPoint = part.CreateReferenceFromObject(hybridShapeSweepExplicit);
+			iIndex = "Plane.3";
+			hybridShapePlaneOffset = (HybridShapePlaneOffset)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPoint2 = part.CreateReferenceFromObject(hybridShapePlaneOffset);
+			HybridShapeSplit hybridShapeSplit = hybridShapeFactory.AddNewHybridSplit(iPoint, iPoint2, 1);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPoint, 0);
+			try
+			{
+				CatiaCompat.TryLateSet(hybridShapeSplit, "ExtrapolationType", 1);
+			}
+			catch (Exception ex15)
+			{
+				ProjectData.SetProjectError(ex15);
+				Exception ex16 = ex15;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeSplit);
+			CatiaCompat.NormalizeFeature(hybridShapeSplit, "Split");
+			part.InWorkObject = hybridShapeSplit;
+			iPt = part.CreateReferenceFromObject(hybridShapeSplit);
+			iIndex = "Plane.2";
+			hybridShapePlaneOffset2 = (HybridShapePlaneOffset)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iElement = part.CreateReferenceFromObject(hybridShapePlaneOffset2);
+			HybridShapeSplit hybridShapeSplit2 = hybridShapeFactory.AddNewHybridSplit(iPt, iElement, -1);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPt, 0);
+			try
+			{
+				CatiaCompat.TryLateSet(hybridShapeSplit2, "ExtrapolationType", 1);
+			}
+			catch (Exception ex17)
+			{
+				ProjectData.SetProjectError(ex17);
+				Exception ex18 = ex17;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeSplit2);
+			CatiaCompat.NormalizeFeature(hybridShapeSplit2, "Split");
+			part.InWorkObject = hybridShapeSplit2;
+			part.Update();
+			part.Update();
+			Factory shapeFactory = part.ShapeFactory;
+			Part part3 = part;
+			iFormulaBody = "";
+			iAxis = part3.CreateReferenceFromName(ref iFormulaBody);
+			Part part4 = part;
+			iFormulaBody = "";
+			iStartingPoint = part4.CreateReferenceFromName(ref iFormulaBody);
+			iIndex = "Split.2";
+			AnyObject anyObject = CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Factory instance = shapeFactory;
+			object[] array = new object[13]
+			{
+				anyObject, 1, 2, 20.0, 45.0, 1, 1, iAxis, iStartingPoint, true,
+				0.0, true, false
+			};
+			object[] arguments = array;
+			bool[] array2 = new bool[13]
+			{
+				true, false, false, false, false, false, false, true, true, false,
+				false, false, false
+			};
+			object obj = NewLateBinding.LateGet(instance, null, "AddNewSurfacicCircPattern", arguments, null, null, array2);
+			if (array2[0])
+			{
+				anyObject = (AnyObject)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array[0]), typeof(AnyObject));
+			}
+			if (array2[7])
+			{
+				iAxis = (Reference)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array[7]), typeof(Reference));
+			}
+			if (array2[8])
+			{
+				iStartingPoint = (Reference)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array[8]), typeof(Reference));
+			}
+			CircPattern circPattern = (CircPattern)obj;
+			CatiaCompat.NormalizeFeature(circPattern, "CircPattern");
+			circPattern.CircularPatternParameters = CatCircularPatternParameters.catInstancesandAngularSpacing;
+			circPattern.ItemToCopy = hybridShapeSplit2;
+			iIndex = "Line.8";
+			hybridShapeLinePtDir = (HybridShapeLinePtDir)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Reference rotationAxis = part.CreateReferenceFromObject(hybridShapeLinePtDir);
+			circPattern.SetRotationAxis(rotationAxis);
+			circPattern.CircularPatternParameters = CatCircularPatternParameters.catCompleteCrown;
+			AngularRepartition angularRepartition = circPattern.AngularRepartition;
+			angle = angularRepartition.AngularSpacing;
+			angle.Value = 360.0 / MeowFoundations.ParseDouble(MyProject.Forms.SPF1.TextBoxWheelZ.Text);
+			AngularRepartition angularRepartition2 = circPattern.AngularRepartition;
+			intParam = angularRepartition2.InstancesCount;
+			intParam.Value = 2;
+			relations = part.Relations;
+			Relations relations32 = relations;
+			iFormulaBody = "Formula.41";
+			iMagnitude = "";
+			IntParam iOutputParameter30 = intParam;
+			iName = "WheelZ ";
+			formula = CatiaCompat.CreateFormula(relations32, ref iFormulaBody, ref iMagnitude, iOutputParameter30, ref iName);
+			Formula formula32 = formula;
+			iFormulaBody = "Formula.41";
+			formula32.Rename(ref iFormulaBody);
+			iIndex = "Split.2";
+			hybridShapeSplit = (HybridShapeSplit)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeSplit);
+			Shapes shapes = body.Shapes;
+			iIndex = "CircPattern.1";
+			iPtExtremite = (Reference)CatiaCompat.GetShape(shapes, ref iIndex);
+			hybridShapeAssemble = hybridShapeFactory.AddNewJoin(iPtOrigine, iPtExtremite);
+			hybridShapeAssemble.SetConnex(false);
+			hybridShapeAssemble.SetManifold(false);
+			hybridShapeAssemble.SetSimplify(false);
+			hybridShapeAssemble.SetSuppressMode(false);
+			hybridShapeAssemble.SetDeviation(0.001);
+			hybridShapeAssemble.SetAngularToleranceMode(false);
+			hybridShapeAssemble.SetAngularTolerance(0.5);
+			hybridShapeAssemble.SetFederationPropagation(0);
+			body.InsertHybridShape(hybridShapeAssemble);
+			CatiaCompat.NormalizeFeature(hybridShapeAssemble, "Join");
+			part.InWorkObject = hybridShapeAssemble;
+			hybridShapeTranslate = hybridShapeFactory.AddNewEmptyTranslate();
+			iIndex = "Point.1";
+			hybridShapePointCoord = (HybridShapePointCoord)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPoint = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeTranslate.ElemToTranslate = iPoint;
+			hybridShapeTranslate.VectorType = 2;
+			hybridShapeTranslate.CoordXValue = 0.01;
+			hybridShapeTranslate.CoordYValue = 0.0;
+			hybridShapeTranslate.CoordZValue = 0.01;
+			hybridShapeTranslate.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeTranslate);
+			CatiaCompat.NormalizeFeature(hybridShapeTranslate, "Translate");
+			part.InWorkObject = hybridShapeTranslate;
+			part.Update();
+			relations = part.Relations;
+			parameters = part.Parameters;
+			try
+			{
+				Parameters parameters45 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.4\\X";
+				length = (Length)CatiaCompat.GetParameter(parameters45, ref iIndex);
+			}
+			catch (Exception ex19)
+			{
+				ProjectData.SetProjectError(ex19);
+				Exception ex20 = ex19;
+				Parameters parameters46 = parameters;
+				iIndex = "Wheel\\PartBody\\Translate.4\\CoordX";
+				length = (Length)CatiaCompat.GetParameter(parameters46, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations33 = relations;
+			iFormulaBody = "Formula.41";
+			iMagnitude = "";
+			Length iOutputParameter31 = length;
+			iName = "m ";
+			formula = CatiaCompat.CreateFormula(relations33, ref iFormulaBody, ref iMagnitude, iOutputParameter31, ref iName);
+			Formula formula33 = formula;
+			iFormulaBody = "Formula.41";
+			formula33.Rename(ref iFormulaBody);
+			part.Update();
+			relations5 = part.Relations;
+			parameters5 = part.Parameters;
+			try
+			{
+				Parameters parameters47 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.4\\Z";
+				length6 = (Length)CatiaCompat.GetParameter(parameters47, ref iIndex);
+			}
+			catch (Exception ex21)
+			{
+				ProjectData.SetProjectError(ex21);
+				Exception ex22 = ex21;
+				Parameters parameters48 = parameters5;
+				iIndex = "Wheel\\PartBody\\Translate.4\\CoordZ";
+				length6 = (Length)CatiaCompat.GetParameter(parameters48, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			Relations relations34 = relations5;
+			iFormulaBody = "Formula.43";
+			iMagnitude = "";
+			Length iOutputParameter32 = length6;
+			iName = "L/2+P/4-P";
+			formula5 = CatiaCompat.CreateFormula(relations34, ref iFormulaBody, ref iMagnitude, iOutputParameter32, ref iName);
+			Formula formula34 = formula5;
+			iFormulaBody = "Formula.43";
+			formula34.Rename(ref iFormulaBody);
+			hybridShapeTranslate2 = hybridShapeFactory.AddNewEmptyTranslate();
+			iPoint2 = part.CreateReferenceFromObject(hybridShapePointCoord);
+			hybridShapeTranslate2.ElemToTranslate = iPoint2;
+			hybridShapeTranslate2.VectorType = 2;
+			hybridShapeTranslate2.CoordXValue = 0.01;
+			hybridShapeTranslate2.CoordYValue = 0.0;
+			hybridShapeTranslate2.CoordZValue = 0.01;
+			hybridShapeTranslate2.VolumeResult = false;
+			body.InsertHybridShape(hybridShapeTranslate2);
+			CatiaCompat.NormalizeFeature(hybridShapeTranslate2, "Translate");
+			part.InWorkObject = hybridShapeTranslate2;
+			part.Update();
+			Relations relations35 = part.Relations;
+			parameters8 = part.Parameters;
+			Parameter parameter;
+			try
+			{
+				Parameters parameters49 = parameters8;
+				iIndex = "Wheel\\PartBody\\Translate.5\\X";
+				parameter = CatiaCompat.GetParameter(parameters49, ref iIndex);
+			}
+			catch (Exception ex23)
+			{
+				ProjectData.SetProjectError(ex23);
+				Exception ex24 = ex23;
+				Parameters parameters50 = parameters8;
+				iIndex = "Wheel\\PartBody\\Translate.5\\CoordX";
+				parameter = CatiaCompat.GetParameter(parameters50, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			iFormulaBody = "Formula.44";
+			iMagnitude = "";
+			Parameter iOutputParameter33 = parameter;
+			iName = "-D /2";
+			Formula formula35 = CatiaCompat.CreateFormula(relations35, ref iFormulaBody, ref iMagnitude, iOutputParameter33, ref iName);
+			iFormulaBody = "Formula.44";
+			formula35.Rename(ref iFormulaBody);
+			part.Update();
+			Relations relations36 = part.Relations;
+			parameters11 = part.Parameters;
+			Parameter parameter2;
+			try
+			{
+				Parameters parameters51 = parameters11;
+				iIndex = "Wheel\\PartBody\\Translate.5\\Z";
+				parameter2 = CatiaCompat.GetParameter(parameters51, ref iIndex);
+			}
+			catch (Exception ex25)
+			{
+				ProjectData.SetProjectError(ex25);
+				Exception ex26 = ex25;
+				Parameters parameters52 = parameters11;
+				iIndex = "Wheel\\PartBody\\Translate.5\\CoordZ";
+				parameter2 = CatiaCompat.GetParameter(parameters52, ref iIndex);
+				ProjectData.ClearProjectError();
+			}
+			iFormulaBody = "Formula.45";
+			iMagnitude = "";
+			Parameter iOutputParameter34 = parameter2;
+			iName = "L /2+P/4-P";
+			Formula formula36 = CatiaCompat.CreateFormula(relations36, ref iFormulaBody, ref iMagnitude, iOutputParameter34, ref iName);
+			iFormulaBody = "Formula.45";
+			formula36.Rename(ref iFormulaBody);
+			iObject = (HybridShapePlaneExplicit)originElements.PlaneXY;
+			iPtOrigine = part.CreateReferenceFromObject(iObject);
+			iIndex = "Translate.5";
+			hybridShapeTranslate = (HybridShapeTranslate)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeTranslate);
+			HybridShapePlaneOffsetPt hybridShapePlaneOffsetPt = hybridShapeFactory.AddNewPlaneOffsetPt(iPtOrigine, iPtExtremite);
+			body.InsertHybridShape(hybridShapePlaneOffsetPt);
+			CatiaCompat.NormalizeFeature(hybridShapePlaneOffsetPt, "Plane");
+			part.InWorkObject = hybridShapePlaneOffsetPt;
+			iPoint = part.CreateReferenceFromObject(hybridShapeTranslate);
+			iIndex = "Translate.4";
+			hybridShapeTranslate2 = (HybridShapeTranslate)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPoint2 = part.CreateReferenceFromObject(hybridShapeTranslate2);
+			iPt = part.CreateReferenceFromObject(hybridShapePlaneOffsetPt);
+			hybridShapeCircleCtrPt = hybridShapeFactory.AddNewCircleCtrPtWithAngles(iPoint, iPoint2, iPt, false, -90.0, 90.0);
+			CatiaCompat.SetLimitation(hybridShapeCircleCtrPt, 0);
+			body.InsertHybridShape(hybridShapeCircleCtrPt);
+			CatiaCompat.NormalizeFeature(hybridShapeCircleCtrPt, "Circle");
+			part.InWorkObject = hybridShapeCircleCtrPt;
+			iElement = part.CreateReferenceFromObject(hybridShapeCircleCtrPt);
+			iIndex = "Line.8";
+			hybridShapeLinePtDir = (HybridShapeLinePtDir)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iAxis = part.CreateReferenceFromObject(hybridShapeLinePtDir);
+			HybridShapeRevol hybridShapeRevol = hybridShapeFactory.AddNewRevol(iElement, 360.0, 0.0, iAxis);
+			body.InsertHybridShape(hybridShapeRevol);
+			CatiaCompat.NormalizeFeature(hybridShapeRevol, "Revol");
+			part.InWorkObject = hybridShapeRevol;
+			iStartingPoint = part.CreateReferenceFromObject(hybridShapeRevol);
+			iIndex = "Plane.2";
+			hybridShapePlaneOffset = (HybridShapePlaneOffset)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			rotationAxis = part.CreateReferenceFromObject(hybridShapePlaneOffset);
+			hybridShapeSplit = hybridShapeFactory.AddNewHybridSplit(iStartingPoint, rotationAxis, -1);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iStartingPoint, 0);
+			try
+			{
+				CatiaCompat.TryLateSet(hybridShapeSplit, "ExtrapolationType", 1);
+			}
+			catch (Exception ex27)
+			{
+				ProjectData.SetProjectError(ex27);
+				Exception ex28 = ex27;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeSplit);
+			CatiaCompat.NormalizeFeature(hybridShapeSplit, "Split");
+			part.InWorkObject = hybridShapeSplit;
+			Reference reference = part.CreateReferenceFromObject(hybridShapeSplit);
+			iIndex = "Plane.3";
+			hybridShapePlaneOffset2 = (HybridShapePlaneOffset)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			Reference iElement2 = part.CreateReferenceFromObject(hybridShapePlaneOffset2);
+			hybridShapeSplit2 = hybridShapeFactory.AddNewHybridSplit(reference, iElement2, 1);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, reference, 0);
+			try
+			{
+				CatiaCompat.TryLateSet(hybridShapeSplit2, "ExtrapolationType", 1);
+			}
+			catch (Exception ex29)
+			{
+				ProjectData.SetProjectError(ex29);
+				Exception ex30 = ex29;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeSplit2);
+			CatiaCompat.NormalizeFeature(hybridShapeSplit2, "Split");
+			part.InWorkObject = hybridShapeSplit2;
+			part.Update();
+			part.Update();
+			iIndex = "Split.4";
+			hybridShapeSplit = (HybridShapeSplit)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeSplit);
+			iIndex = "Join.2";
+			hybridShapeAssemble = (HybridShapeAssemble)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeAssemble);
+			HybridShapeTrim hybridShapeTrim = hybridShapeFactory.AddNewHybridTrim(iPtOrigine, -1, iPtExtremite, -1);
+			hybridShapeTrim.Mode = 1;
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPtOrigine, 0);
+			CatiaCompat.GSMVisibility(hybridShapeFactory, iPtExtremite, 0);
+			body.InsertHybridShape(hybridShapeTrim);
+			CatiaCompat.NormalizeFeature(hybridShapeTrim, "Trim");
+			part.InWorkObject = hybridShapeTrim;
+			part.Update();
+			CatiaCompat.GSMVisibility(hybridShapeFactory, (Reference)hybridShapeTrim, 1);
+			iIndex = "Trim.1";
+			hybridShapeTrim = (HybridShapeTrim)CatiaCompat.GetHybridShape(hybridShapes, ref iIndex);
+			iPtOrigine = part.CreateReferenceFromObject(hybridShapeTrim);
+			HybridShapeBoundary hybridShapeBoundary = hybridShapeFactory.AddNewBoundaryOfSurface(iPtOrigine);
+			body.InsertHybridShape(hybridShapeBoundary);
+			CatiaCompat.NormalizeFeature(hybridShapeBoundary, "Boundary");
+			part.InWorkObject = hybridShapeBoundary;
+			part.Update();
+			part.Update();
+			HybridShapeFill hybridShapeFill = hybridShapeFactory.AddNewFill();
+			iPtExtremite = part.CreateReferenceFromObject(hybridShapeBoundary);
+			CatiaCompat.FillAddBound(hybridShapeFill, iPtExtremite);
+			CatiaCompat.SetFillContinuity(hybridShapeFill, 1);
+			try
+			{
+				CatiaCompat.TryLateSet(hybridShapeFill, "Detection", 2);
+				CatiaCompat.TryLateSet(hybridShapeFill, "AdvancedTolerantMode", 2);
+			}
+			catch (Exception ex31)
+			{
+				ProjectData.SetProjectError(ex31);
+				Exception ex32 = ex31;
+				ProjectData.ClearProjectError();
+			}
+			body.InsertHybridShape(hybridShapeFill);
+			CatiaCompat.NormalizeFeature(hybridShapeFill, "Fill");
+			part.InWorkObject = hybridShapeFill;
+			part.Update();
+			iPoint = part.CreateReferenceFromObject(hybridShapeFill);
+			iPoint2 = part.CreateReferenceFromObject(hybridShapeTrim);
+			hybridShapeAssemble = hybridShapeFactory.AddNewJoin(iPoint, iPoint2);
+			hybridShapeAssemble.SetConnex(true);
+			hybridShapeAssemble.SetManifold(true);
+			hybridShapeAssemble.SetSimplify(false);
+			hybridShapeAssemble.SetSuppressMode(false);
+			hybridShapeAssemble.SetDeviation(0.001);
+			hybridShapeAssemble.SetAngularToleranceMode(false);
+			hybridShapeAssemble.SetAngularTolerance(0.5);
+			hybridShapeAssemble.SetFederationPropagation(0);
+			body.InsertHybridShape(hybridShapeAssemble);
+			CatiaCompat.NormalizeFeature(hybridShapeAssemble, "Join");
+			part.InWorkObject = hybridShapeAssemble;
+			part.Update();
+			part.Update();
+			shapeFactory = part.ShapeFactory;
+			Part part5 = part;
+			iFormulaBody = "";
+			iPt = part5.CreateReferenceFromName(ref iFormulaBody);
+			Factory instance2 = shapeFactory;
+			object[] array3 = new object[1] { iPt };
+			object[] arguments2 = array3;
+			array2 = new bool[1] { true };
+			object obj2 = NewLateBinding.LateGet(instance2, null, "AddNewCloseSurface", arguments2, null, null, array2);
+			if (array2[0])
+			{
+				iPt = (Reference)Conversions.ChangeType(RuntimeHelpers.GetObjectValue(array3[0]), typeof(Reference));
+			}
+			CloseSurface closeSurface = (CloseSurface)obj2;
+			CatiaCompat.NormalizeFeature(closeSurface, "CloseSurface");
+			iElement = part.CreateReferenceFromObject(hybridShapeAssemble);
+			closeSurface.Surface = iElement;
+		}
+	}
+}

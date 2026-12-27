@@ -1,0 +1,28 @@
+# Binaries & build outputs
+*.exe
+*.dll
+*.pdb
+*.obj
+*.cache
+obj/
+work/obj/
+
+# Runtime logs, test outputs, screenshots, and local backups
+work/analysis/
+work/shots/
+work/evidence/
+work/backups/
+**/catia_compat_log*.txt
+**/catia_env_report_*.txt
+
+# Local AI / editor state
+.opencode/
+opencode.jsonc
+
+# OS noise
+Thumbs.db
+Desktop.ini
+*.tmp
+
+work/release/
+

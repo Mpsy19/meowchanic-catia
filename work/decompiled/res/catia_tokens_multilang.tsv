@@ -1,0 +1,3232 @@
+fr	Courbe	Curve
+fr	Activité	Activity
+fr	Droite angle	Line angle
+fr	Ligne de reflet	Reflect line
+fr	Direction de la boussole	CompassDirection
+fr	Loi	Law
+fr	Longueur de corde	Chord Length
+fr	Ajustage	Healing
+fr	Inversion	Inverse
+fr	Projection	Project
+fr	Angle limite de vivicité	Sharpness angle
+fr	Révolutions	Revolutions
+fr	Courbe lissée	Curve smooth
+fr	Plan décalé	Plane offset
+fr	Tension 1	Tension1
+fr	Supports de travail	Working supports
+fr	Premier support T2	First support T2
+fr	Seuil angulaire	Angular threshold
+fr	Rayon	Radius
+fr	Droite point-point	Line point-point
+fr	Angle 2	Angle2
+fr	PositionX	Position X
+fr	Découpe assemblée	Transfered point
+fr	Angle de référence	Reference angle
+fr	Définition du profil	Profile definition
+fr	Axe	Axis
+fr	Angle de positionnement	Position angle
+fr	Plan par 2droites	Plane through 2lines
+fr	Armature	Spine
+fr	Facteur d'échelle	Scaling
+fr	Point plié	Folded point
+fr	Seuil de courbure	Curvature threshold
+fr	Intersection de sections	Section intersect
+fr	Plan normal	Plane normal
+fr	Précision	Precision
+fr	Volume multi-sections	Multi-sections Volume
+fr	Deuxième support T1	Second support T1
+fr	Répétition de points	Points Repetition
+fr	Masque	Mask
+fr	Sections dessinées	Section container
+fr	Décalage	Offset
+fr	Point sur plan	Point on plane
+fr	Lim 1	Lim1
+fr	Esquisse	Sketch
+fr	Spirale	Spiral
+fr	Plan équation	Plane equation
+fr	Extrusion volumique	Volume Extrude
+fr	Ratio de courbure au sommet	Center curvature ratio
+fr	Conique	Conic
+fr	Axe X	X Axis
+fr	Surface multi-sections	Multi-sections Surface
+fr	Plan par 1droite-1point	Plane through 1point-1line
+fr	PositionY	Position Y
+fr	Extraction	Extract
+fr	Déviation maximum de la distance limite	Maximum boundary distance deviation
+fr	Plan angle	Plane angle
+fr	Congé bitangent	Fillet bitangent
+fr	Paramètre de conique	Conic parameter
+fr	Hauteur	Height
+fr	Pas 2	Pitch2
+fr	Masques	Masks
+fr	Cercle	Circle
+fr	Surface d'axe	SurfaceAxis
+fr	Extrémité du rayon	Radius End
+fr	Support de travail	Working support
+fr	Balayage linéaire	Sweep segment
+fr	Droite point-direction	Line point-direction
+fr	Support de travail 3D	Working support 3D
+fr	Cercle centre-rayon	Circle center-radius
+fr	Lim 2	Lim2
+fr	Groupe	Group
+fr	Epaisseur	Thickness
+fr	Remplissage	Fill
+fr	Solide multi-sections	Multi-sections Solid
+fr	Sphère	Sphere
+fr	Déviation maximale	Maximum deviation
+fr	Droite	Line
+fr	Déviation	Deviation
+fr	Système de plans - sous-ensemble	Plane system - subset
+fr	Axe Y	Y Axis
+fr	Surface de raccord	Blend
+fr	Rayon de coin par défaut	Default corner radius
+fr	Droite normale	Line normal
+fr	Axe Z	Z Axis
+fr	Bombage	Bump
+fr	Polydroite avec coin	Polyline
+fr	Simplification de surface	Surface Simplification
+fr	Plan parallèle par un point	Plane offset through point
+fr	Objectif de continuité angulaire	Tangency objective
+fr	Elément multi-sections	Multi-sections element
+fr	Déviation maximum de la tangence limite	Maximum boundary tangency deviation
+fr	Le plus éloigné de	Far
+fr	Deuxième support T2	Second support T2
+fr	Décalage 2	Offset2
+fr	Plan par 3points	Plane through 3points
+fr	Plan par courbe plane	Plane through planar curve
+fr	Balayage volumique	Volume Sweep
+fr	Point milieu	Midpoint
+fr	Balayage	Sweep unspec
+fr	Eléments de découpe	Cut elements
+fr	Déviation maximum de la distance interne	Maximum inner distance deviation
+fr	Rayon fin	Ending radius
+fr	Point extrémité	Endpoint
+fr	Courbe pliée	Folded curve
+fr	Balayage circulaire	Sweep circle
+fr	Epaisseur de vue 2D	2D-view thickness
+fr	Largeur	Width
+fr	Extraction multiple	Multiple Extract
+fr	Décalage variable	Variable Offset
+fr	Cercle bitangent-point	Circle bitangent-point
+fr	Développée	Develop
+fr	Coin arrondi	Blend Corner
+fr	Rayon des coins 3D	3D Corner radius
+fr	Plan	Plane
+fr	Angle 4	Angle4
+fr	Angle de dépouille	Draft Angle
+fr	Longueur d'extrapolation	Extrapolation Length
+fr	Intersection	Intersect
+fr	Point sur courbe	Point on curve
+fr	Balayage conique	Sweep conic
+fr	Décalage 1	Offset1
+fr	Extrémum	Extremum
+fr	Seuil de distance	Distance threshold
+fr	Cercle centre-point	Circle center-point
+fr	Objectif de continuité en point	Distance objective
+fr	Transformation	Transfo
+fr	Cercle centre tangent	Circle center tangent
+fr	Cercle centre-axe	Circle center-axis
+fr	Droite bissectrice	Line bisecting
+fr	Plan tangent	Plane tangent
+fr	Système de plans - plan	Plane system - plane
+fr	Courbe dépliée	Unfolded curve
+fr	Congé de raccordement	Fillet
+fr	Tension 2	Tension2
+fr	Rayon début	Starting radius
+fr	Frontière	Boundary
+fr	Transformation d'axes à axes	Axis to axis transformation
+fr	Déformation par surfaces	Wrap surface
+fr	Plan moyen	Plane mean
+fr	Premier support T1	First support T1
+fr	Longueur 2	Length2
+fr	Symétrie	Symmetry
+fr	Distance de confusion	Merging distance
+fr	Courbe parallèle 3D	3D curve offset
+fr	Affinité	Affinity
+fr	Sous-	Sub-
+fr	Droite bitangente	Line bitangent
+fr	Cercle 2points-rayon	Circle 2points-radius
+fr	Translation	Translate
+fr	Début	Start
+fr	Cercle tritangent	Circle tritangent
+fr	Déformation de formes	Shape Morphing
+fr	Déviation en courbure	Curvature deviation
+fr	Coin	Corner
+fr	Déformation par courbes	Wrap curve
+fr	Révolution volumique	Volume Revolve
+fr	Relimitation	Trim
+fr	Assembler	Join
+fr	Cercle bitangent-rayon	Circle bitangent-radius
+fr	Sous-éléments erronés	Erroneous sub-elements
+fr	Système de plans	Plane system
+fr	Extrémum polaire	Polar extremum
+fr	Point sur surface	Point on surface
+fr	Grille pour systèmes de plans	Plane System Grid
+fr	Point entre 2 points	Point between
+fr	Point déplié	Unfolded point
+fr	Parallèle	Parallel
+fr	Balayage adaptatif	Adaptive sweep
+fr	Hélice	Helix
+fr	Décalage bille	Rolling offset
+fr	Point coordonnées	Point coordinates
+fr	Angle 1	Angle1
+fr	Découpe	Split
+fr	Le plus près de	Near
+fr	Extrusion	Extrude
+fr	Section de vue 2D	2D-view section
+fr	Fraction	Ratio
+fr	Transformation des sections	Section transformation
+fr	Courbé transférée	Transfered curve
+fr	Tension des coins 3D	3D Corner tension
+fr	Extrapolation	Extrapol
+fr	Distance	Length
+fr	Multi résultat	Multi Output
+fr	Pas	Pitch
+fr	Fin	End
+fr	Angle 3	Angle3
+fr	Rotation	Rotate
+fr	Raccord	Connect
+fr	Seuil de tangence	Tangency threshold
+fr	Assemblage des sections	Section join
+fr	Cylindre	Cylinder
+fr	Longueur 1	Length1
+fr	Jonction	Junction
+fr	Droite tangente	Line tangent
+fr	Diamètre	Diameter
+fr	Cercle 3points	Circle 3points
+fr	Surface dépliée	Unfold
+fr	Distance de déformation	Deformation Distance
+fr	Révolution	Revolute
+fr	AngleLissage	SmoothAngle
+fr	Angle de tangence	Tangency angle
+de	Punkttangente	Point tangent
+de	Kurve	Curve
+de	Richtung	Direction
+de	Aktivität	Activity
+de	Linienwinkel	Line angle
+de	Reflexionslinie	Reflect line
+de	Kompassrichtung	CompassDirection
+de	Regel	Law
+de	Sehnenlänge	Chord Length
+de	Reparatur	Healing
+de	Umkehren	Inverse
+de	Projizieren	Project
+de	Schärfewinkel	Sharpness angle
+de	Umdrehungen	Revolutions
+de	Kurvenglättung	Curve smooth
+de	Ebene - Offset	Plane offset
+de	Spannung1	Tension1
+de	Stützelemente für die Bearbeitung	Working supports
+de	Erstes Stützelement T2	First support T2
+de	Schwellenwert für Winkel	Angular threshold
+de	Linie zwischen zwei Punkten	Line point-point
+de	Winkel2	Angle2
+de	Punkt2 Z	Point2 Z
+de	Übertragener Punkt	Transfered point
+de	Referenzwinkel	Reference angle
+de	Mittelpunkt	Point centre
+de	Profildefinition	Profile definition
+de	Achse	Axis
+de	Kontur	Contour
+de	Positionswinkel	Position angle
+de	Punkt	Point
+de	Ebene durch zwei Linien	Plane through 2lines
+de	Leitkurve	Spine
+de	Skalieren	Scaling
+de	Gefalteter Punkt	Folded point
+de	Schwellenwert der Krümmung	Curvature threshold
+de	Verschneidung von Schnitten	Section intersect
+de	Ebene - Normale	Plane normal
+de	Spannung	Tension
+de	Genauigkeit	Precision
+de	Volumen mit Mehrfachschnitten	Multi-sections Volume
+de	Zweites Stützelement T1	Second support T1
+de	Punktewiederholung	Points Repetition
+de	Maske	Mask
+de	Behälter mit Schnitten	Section container
+de	Schnitt	Section
+de	Punkt auf Ebene	Point on plane
+de	Begr1	Lim1
+de	Skizze	Sketch
+de	Spirale	Spiral
+de	Ebene - Gleichung	Plane equation
+de	Volumenextrusion	Volume Extrude
+de	Krümmungsfaktor am Mittelpunkt	Center curvature ratio
+de	Kegelschnitt	Conic
+de	X-Achse:	X Axis
+de	Fläche mit Mehrfachschnitten	Multi-sections Surface
+de	Ebene durch einen Punkt und 2 Linien	Plane through 1point-1line
+de	Ableiten	Extract
+de	Maximale Abweichung Begrenzungsabstand	Maximum boundary distance deviation
+de	Ebene - Winkel	Plane angle
+de	bitangentiale Verrundung	Fillet bitangent
+de	Kegelschnittparameter	Conic parameter
+de	Höhe	Height
+de	2. Steigung	Pitch2
+de	Masken	Masks
+de	Kreis	Circle
+de	Punkt2 Y	Point2 Y
+de	Flächenachse	SurfaceAxis
+de	Radius Ende	Radius End
+de	Stützelement für die Bearbeitung	Working support
+de	Translationssegment	Sweep segment
+de	Linie in Punktrichtung	Line point-direction
+de	Arbeiten an 3D-Stützelement	Working support 3D
+de	Kreis mit Mittelpunkt und Radius	Circle center-radius
+de	Begr2	Lim2
+de	Gruppe	Group
+de	Volumen	Volume
+de	Aufmaß	Thickness
+de	Füllen	Fill
+de	Volumenkörper mit Mehrfachschnitten	Multi-sections Solid
+de	Kugel	Sphere
+de	Maximale Abweichung	Maximum deviation
+de	Linie	Line
+de	Abweichung	Deviation
+de	Ebenensystem - Untergruppe	Plane system - subset
+de	Y-Achse	Y Axis
+de	Übergang	Blend
+de	Standardwert für Eckenradius	Default corner radius
+de	Liniennormale	Line normal
+de	Z-Achse:	Z Axis
+de	Beule	Bump
+de	Polylinie	Polyline
+de	Flächenvereinfachung	Surface Simplification
+de	Ebene - Offset durch Punkt	Plane offset through point
+de	Objektive Tangentenstetigkeit	Tangency objective
+de	Gleichmäßiger Schwellenwert für Winkel	Smooth Angle Threshold
+de	Element mit Mehrfachschnitten	Multi-sections element
+de	Maximale Abweichung Begrenzungstangente	Maximum boundary tangency deviation
+de	Fern	Far
+de	Zweites Stützelement T2	Second support T2
+de	Ebene durch drei Punkte	Plane through 3points
+de	Ebene durch ebene Kurve	Plane through planar curve
+de	Volumentranslation	Volume Sweep
+de	Translation unspez.	Sweep unspec
+de	Elemente schneiden	Cut elements
+de	Maximale Abweichung innerer Abstand	Maximum inner distance deviation
+de	Endradius	Ending radius
+de	Endpunkt	Endpoint
+de	Gefaltete Kurve	Folded curve
+de	Translationskreis	Sweep circle
+de	2D-Aufmaß	2D-view thickness
+de	Breite	Width
+de	Mehrfachableitung	Multiple Extract
+de	Variables Offset	Variable Offset
+de	Kreis mit bitangentialem Punkt	Circle bitangent-point
+de	Abwickeln	Develop
+de	Übergangsecke	Blend Corner
+de	3D-Eckenradius	3D Corner radius
+de	Ebene	Plane
+de	Punkt1 Y	Point1 Y
+de	Winkel4	Angle4
+de	Winkel der Auszugsschräge	Draft Angle
+de	Extrapolationslänge	Extrapolation Length
+de	Verschneiden	Intersect
+de	Punkt auf Kurve	Point on curve
+de	Translationskegel	Sweep conic
+de	Äußerster Punkt	Extremum
+de	Abstandsschwellenwert	Distance threshold
+de	Kreis mit Mittelpunkt	Circle center-point
+de	Objektiver Abstand	Distance objective
+de	Umwandeln	Transfo
+de	Kreis mit Mittelpunkt und Tangente	Circle center tangent
+de	Kreismittelachse	Circle center-axis
+de	Halbierende Linie	Line bisecting
+de	Ebene Tangente	Plane tangent
+de	Ebenensystem - Ebene	Plane system - plane
+de	Abgewickelte Kurve	Unfolded curve
+de	Verrundung	Fillet
+de	Spannung2	Tension2
+de	Startradius	Starting radius
+de	Begrenzung	Boundary
+de	Verschiebung von Achse zu Achse	Axis to axis transformation
+de	Verformung über Flächen	Wrap surface
+de	Ebene - Durchschnitt	Plane mean
+de	Erstes Stützelement T1	First support T1
+de	Länge2	Length2
+de	Symmetrie	Symmetry
+de	Abstand bei der Zusammenführung	Merging distance
+de	3D-Kurvenoffset	3D curve offset
+de	Affinität	Affinity
+de	Unter-	Sub-
+de	Bitangentiale Linie	Line bitangent
+de	Fläche	Surface
+de	Kreis mit 2 Punkten und Radius	Circle 2points-radius
+de	Verschieben	Translate
+de	Kreis mit drei Tangenten	Circle tritangent
+de	Gestaltveränderung	Shape Morphing
+de	Krümmungsabweichung	Curvature deviation
+de	Ecke	Corner
+de	Verformung über Kurven	Wrap curve
+de	Volumendrehung	Volume Revolve
+de	Trimmen	Trim
+de	Verbindung	Join
+de	Punkt1 X	Point1 X
+de	Kreis mit bitangentialem Radius	Circle bitangent-radius
+de	Fehlerhafte Unterelemente	Erroneous sub-elements
+de	Ebenensystem	Plane system
+de	Äußerster Punkt in Polarkoordinaten	Polar extremum
+de	Punkt auf Fläche	Point on surface
+de	Ebenensystemgitter	Plane System Grid
+de	Punkt zwischen	Point between
+de	Abgewickelter Punkt	Unfolded point
+de	Anpassungsfähige Translation	Adaptive sweep
+de	Punkt2 X	Point2 X
+de	Winkel	Angle
+de	Rolloffset	Rolling offset
+de	Punktkoordinaten	Point coordinates
+de	Winkel1	Angle1
+de	Trennen	Split
+de	Nahe	Near
+de	Extrudieren	Extrude
+de	Punkt1 Z	Point1 Z
+de	2D-Schnitt	2D-view section
+de	Gleichmäßige Abweichung	Smooth Deviation
+de	Faktor	Ratio
+de	Umwandlung von Schnitten	Section transformation
+de	Übertragene Kurve	Transfered curve
+de	3D-Eckenspannung	3D Corner tension
+de	Länge	Length
+de	Mehrfachausgabe	Multi Output
+de	Steigung	Pitch
+de	Ende	End
+de	Winkel3	Angle3
+de	Drehen	Rotate
+de	Verbinden	Connect
+de	Schwellenwert der Tangentenstetigkeit	Tangency threshold
+de	Verbindung von Schnitten	Section join
+de	Translation	Sweep
+de	Zylinder	Cylinder
+de	Länge1	Length1
+de	Zusammenführung	Junction
+de	Linientangente	Line tangent
+de	Durchmesser	Diameter
+de	Kreis mit drei Punkten	Circle 3points
+de	Verformungsabstand	Deformation Distance
+de	Kombinieren	Combine
+de	Rotieren	Revolute
+de	Gleichmäßiger Winkel	SmoothAngle
+de	Tangentenstetigkeitswinkel	Tangency angle
+it	Punto tangente	Point tangent
+it	Curva	Curve
+it	Direzione	Direction
+it	Attività	Activity
+it	Linea angolo	Line angle
+it	Linea riflessa	Reflect line
+it	Direzione del manipolatore	CompassDirection
+it	Legge	Law
+it	Lunghezza cordale	Chord Length
+it	Composizione	Healing
+it	Inversione	Inverse
+it	Proietta	Project
+it	Angolo per spigoli vivi	Sharpness angle
+it	Giri	Revolutions
+it	Lisciatura di curva	Curve smooth
+it	Offset del piano	Plane offset
+it	Tensione1	Tension1
+it	Riferimenti di lavoro	Working supports
+it	Prima maschera T2	First support T2
+it	Soglia angolare	Angular threshold
+it	Raggio	Radius
+it	Linea punto-punto	Line point-point
+it	Angolo2	Angle2
+it	Punto2 Z	Point2 Z
+it	Posizione X	Position X
+it	Punto trasferito	Transfered point
+it	Angolo di riferimento	Reference angle
+it	Punto del centro	Point centre
+it	Definizione di profilo	Profile definition
+it	Asse	Axis
+it	Contorno	Contour
+it	Angolo di posizione	Position angle
+it	Punto	Point
+it	Piano attraverso 2 linee	Plane through 2lines
+it	Dorsale	Spine
+it	Scala	Scaling
+it	Punto piegato	Folded point
+it	Soglia di curvatura	Curvature threshold
+it	Intersezione di sezione	Section intersect
+it	Normale del piano	Plane normal
+it	Tensione	Tension
+it	Precisione	Precision
+it	Volume multi-sezione	Multi-sections Volume
+it	Seconda maschera T1	Second support T1
+it	Ripetizione di punti	Points Repetition
+it	Maschera	Mask
+it	Contenitore sezione	Section container
+it	Sezione	Section
+it	Punto sul piano	Point on plane
+it	Schizzo	Sketch
+it	Spirale	Spiral
+it	Equazione del piano	Plane equation
+it	Volume di estrusione	Volume Extrude
+it	Rapporto di curvatura centrale	Center curvature ratio
+it	Conica	Conic
+it	Asse X	X Axis
+it	Superficie multi-sezione	Multi-sections Surface
+it	Piano attraverso 1 punto-1 linea	Plane through 1point-1line
+it	Posizione Y	Position Y
+it	Estrazione	Extract
+it	Deviazione distanza bordo massima	Maximum boundary distance deviation
+it	Angolo del piano	Plane angle
+it	Raccordo bitangente	Fillet bitangent
+it	Parametro della conica	Conic parameter
+it	Altezza	Height
+it	Passo 2	Pitch2
+it	Maschere	Masks
+it	Cerchio	Circle
+it	Punto2 Y	Point2 Y
+it	AsseSuperficie	SurfaceAxis
+it	Sede a incasso	Diabolo
+it	Fine del raggio	Radius End
+it	Riferimento di lavoro	Working support
+it	Segmento di sweep	Sweep segment
+it	Linea punto-direzione	Line point-direction
+it	Riferimento di lavoro 3D	Working support 3D
+it	Cerchio centro-raggio	Circle center-radius
+it	Gruppo	Group
+it	Spessore	Thickness
+it	Riempimento	Fill
+it	Solido multi-sezione	Multi-sections Solid
+it	Sfera	Sphere
+it	Deviazione massima	Maximum deviation
+it	Linea	Line
+it	Deviazione	Deviation
+it	Fascio di piani - sottoinsieme	Plane system - subset
+it	Asse Y	Y Axis
+it	Connessione	Blend
+it	Raggio del raccordo predefinito	Default corner radius
+it	Linea normale	Line normal
+it	Asse Z	Z Axis
+it	Imbozzatura	Bump
+it	Poli-linea	Polyline
+it	Semplificazione superficie	Surface Simplification
+it	Offset del piano attraverso un punto	Plane offset through point
+it	Tangenza obiettivo	Tangency objective
+it	Soglia angolo liscio	Smooth Angle Threshold
+it	Elemento multi-sezione	Multi-sections element
+it	Deviazione tangenza bordo massima	Maximum boundary tangency deviation
+it	Lontano	Far
+it	Seconda maschera T2	Second support T2
+it	Piano attraverso 3 punti	Plane through 3points
+it	Piano attraverso una curva piana	Plane through planar curve
+it	Punto centrale	Midpoint
+it	Sweep non specificato	Sweep unspec
+it	Elementi di taglio	Cut elements
+it	Deviazione distanza interna massima	Maximum inner distance deviation
+it	Raggio finale	Ending radius
+it	Estremo	Endpoint
+it	Curva piegata	Folded curve
+it	Cerchio di sweep	Sweep circle
+it	Spessore della vista 2D	2D-view thickness
+it	Larghezza	Width
+it	Estrazione multipla	Multiple Extract
+it	Offset variabile	Variable Offset
+it	Cerchio bitangente-punto	Circle bitangent-point
+it	Sviluppo	Develop
+it	Raccordo su connessione	Blend Corner
+it	Raggio del raccordo 3D	3D Corner radius
+it	Piano	Plane
+it	Punto1 Y	Point1 Y
+it	Angolo4	Angle4
+it	Angolo di sformo	Draft Angle
+it	Lunghezza estrapolazione	Extrapolation Length
+it	Intersezione	Intersect
+it	Punto sulla curva	Point on curve
+it	Conica di sweep	Sweep conic
+it	Soglia della distanza	Distance threshold
+it	Cerchio centro-punto	Circle center-point
+it	Distanza obiettivo	Distance objective
+it	Trasformazione	Transfo
+it	Tangente centro del cerchio	Circle center tangent
+it	Cerchio centro-asse	Circle center-axis
+it	Linea bisecante	Line bisecting
+it	Tangente del piano	Plane tangent
+it	Fascio di piani - piano	Plane system - plane
+it	Curva sviluppata in piano	Unfolded curve
+it	Raccordo	Fillet
+it	Tensione2	Tension2
+it	Raggio iniziale	Starting radius
+it	Bordo	Boundary
+it	Trasformazione da asse a asse	Axis to axis transformation
+it	Media del piano	Plane mean
+it	Prima maschera T1	First support T1
+it	Lunghezza 2	Length2
+it	Simmetria	Symmetry
+it	Apertura massima gestita	Merging distance
+it	Offset di curva 3D	3D curve offset
+it	Affinità	Affinity
+it	Linea bitangente	Line bitangent
+it	Superficie	Surface
+it	Cerchio 2 punti-raggio	Circle 2points-radius
+it	Trasla	Translate
+it	Inizio	Start
+it	Cerchio tritangente	Circle tritangent
+it	Isomorfismo	Shape Morphing
+it	Deviazione di curvatura	Curvature deviation
+it	Volume di rivoluzione	Volume Revolve
+it	Relimitazione	Trim
+it	Unione	Join
+it	Punto1 X	Point1 X
+it	Cerchio bitangente-raggio	Circle bitangent-radius
+it	Elementi secondari errati	Erroneous sub-elements
+it	Fascio di piani	Plane system
+it	Estremo polare	Polar extremum
+it	Punto sulla superficie	Point on surface
+it	Fascio di piani - griglia	Plane System Grid
+it	Punto tra	Point between
+it	Punto sviluppato in piano	Unfolded point
+it	Parallela	Parallel
+it	Sweep adattativo	Adaptive sweep
+it	Punto2 X	Point2 X
+it	Elica	Helix
+it	Angolo	Angle
+it	Offset di scorrimento	Rolling offset
+it	Sagoma	Silhouette
+it	Coordinate del punto	Point coordinates
+it	Angolo1	Angle1
+it	Spezza	Split
+it	Vicino	Near
+it	Estrusione	Extrude
+it	Punto1 Z	Point1 Z
+it	Sezione della vista 2D	2D-view section
+it	Deviazione liscia	Smooth Deviation
+it	Rapporto	Ratio
+it	Trasformazione di sezione	Section transformation
+it	Curva trasferita	Transfered curve
+it	Tensione del raccordo 3D	3D Corner tension
+it	Estrapola	Extrapol
+it	Lunghezza	Length
+it	Risultato multiplo	Multi Output
+it	Passo	Pitch
+it	Fine	End
+it	Angolo3	Angle3
+it	Rotazione	Rotate
+it	Collegamento	Connect
+it	Soglia di tangenza	Tangency threshold
+it	Unione di sezione	Section join
+it	Cilindro	Cylinder
+it	Lunghezza 1	Length1
+it	Linea tangente	Line tangent
+it	Diametro	Diameter
+it	Cerchio per 3 punti	Circle 3points
+it	Sviluppa in piano	Unfold
+it	Distanza di deformazione	Deformation Distance
+it	Combina	Combine
+it	Angolo di lisciatura	SmoothAngle
+it	Angolo di tangenza	Tangency angle
+ja	接点	Point tangent
+ja	曲線	Curve
+ja	方向	Direction
+ja	ｱｸﾃｨﾋﾞﾃｨ	Activity
+ja	直線 角度	Line angle
+ja	ﾘﾌﾚｸﾄ ﾗｲﾝ	Reflect line
+ja	ｺﾝﾊﾟｽの方向	CompassDirection
+ja	ﾛｰ	Law
+ja	弦長	Chord Length
+ja	修復	Healing
+ja	反転	Inverse
+ja	投影	Project
+ja	ｼｬｰﾌﾟ角度	Sharpness angle
+ja	回転	Revolutions
+ja	平滑曲線	Curve smooth
+ja	平面 ｵﾌｾｯﾄ	Plane offset
+ja	張力1	Tension1
+ja	作業ｻﾎﾟｰﾄ	Working supports
+ja	最初のｻﾎﾟｰﾄ T2	First support T2
+ja	角度のしきい値	Angular threshold
+ja	半径	Radius
+ja	直線 点-点	Line point-point
+ja	角度2	Angle2
+ja	点2 Z	Point2 Z
+ja	位置X	Position X
+ja	転送された点	Transfered point
+ja	基準角度	Reference angle
+ja	中間点	Point centre
+ja	ﾌﾟﾛﾌｧｲﾙを定義	Profile definition
+ja	軸	Axis
+ja	輪郭	Contour
+ja	位置の角度	Position angle
+ja	点	Point
+ja	ｽﾌﾟﾗｲﾝ	Spline
+ja	2直線を通る平面	Plane through 2lines
+ja	ｽﾊﾟｲﾝ	Spine
+ja	ｽｹｰﾘﾝｸﾞ	Scaling
+ja	折り曲げた点	Folded point
+ja	曲率のしきい値	Curvature threshold
+ja	ｾｸｼｮﾝの交差	Section intersect
+ja	平面 法線	Plane normal
+ja	張力	Tension
+ja	精度	Precision
+ja	複数ｾｸｼｮﾝ ﾎﾞﾘｭｰﾑ	Multi-sections Volume
+ja	2番目のｻﾎﾟｰﾄ T1	Second support T1
+ja	複数点	Points Repetition
+ja	ﾏｽｸ	Mask
+ja	ｾｸｼｮﾝ ｺﾝﾃﾅ	Section container
+ja	ｵﾌｾｯﾄ	Offset
+ja	ｾｸｼｮﾝ	Section
+ja	平面上の点	Point on plane
+ja	境界1	Lim1
+ja	ｽｹｯﾁ	Sketch
+ja	ｽﾊﾟｲﾗﾙ	Spiral
+ja	平面 方程式	Plane equation
+ja	押し出しﾎﾞﾘｭｰﾑ	Volume Extrude
+ja	中心曲率比率	Center curvature ratio
+ja	円錐曲線	Conic
+ja	X軸	X Axis
+ja	複数ｾｸｼｮﾝ ｻｰﾌｪｽ	Multi-sections Surface
+ja	1点-1直線を通る平面	Plane through 1point-1line
+ja	位置Y	Position Y
+ja	抽出	Extract
+ja	境界距離の最大偏差	Maximum boundary distance deviation
+ja	平面 角度	Plane angle
+ja	ﾌｨﾚｯﾄ 2接	Fillet bitangent
+ja	円錐曲線ﾊﾟﾗﾒｰﾀ	Conic parameter
+ja	高さ	Height
+ja	ﾋﾟｯﾁ 2	Pitch2
+ja	円	Circle
+ja	点2 Y	Point2 Y
+ja	ｻｰﾌｪｽ軸座標	SurfaceAxis
+ja	ﾃﾞｨｱﾎﾞﾛ	Diabolo
+ja	半径終端	Radius End
+ja	ｽｲｰﾌﾟ線分	Sweep segment
+ja	直線 点-方向	Line point-direction
+ja	作業ｻﾎﾟｰﾄ3D	Working support 3D
+ja	円 中心-半径	Circle center-radius
+ja	境界2	Lim2
+ja	ｸﾞﾙｰﾌﾟ	Group
+ja	ﾎﾞﾘｭｰﾑ	Volume
+ja	厚み	Thickness
+ja	ﾌｨﾙ	Fill
+ja	複数ｾｸｼｮﾝ ｿﾘｯﾄﾞ	Multi-sections Solid
+ja	球	Sphere
+ja	最大偏差	Maximum deviation
+ja	直線	Line
+ja	偏差	Deviation
+ja	平面ｼｽﾃﾑ - ｻﾌﾞｾｯﾄ	Plane system - subset
+ja	Y軸	Y Axis
+ja	ﾌﾞﾚﾝﾄﾞ	Blend
+ja	ﾃﾞﾌｫﾙﾄ ｺｰﾅｰ半径	Default corner radius
+ja	直線 法線	Line normal
+ja	Z軸	Z Axis
+ja	突起	Bump
+ja	折れ線	Polyline
+ja	ｻｰﾌｪｽを単純化	Surface Simplification
+ja	平面 点を通ってｵﾌｾｯﾄ	Plane offset through point
+ja	接線目標	Tangency objective
+ja	ｽﾑｰｽﾞ角度のしきい値	Smooth Angle Threshold
+ja	複数ｾｸｼｮﾝ ｴﾚﾒﾝﾄ	Multi-sections element
+ja	境界接線の最大偏差	Maximum boundary tangency deviation
+ja	遠方	Far
+ja	2番目のｻﾎﾟｰﾄ T2	Second support T2
+ja	ｵﾌｾｯﾄ2	Offset2
+ja	3点を通る平面	Plane through 3points
+ja	平面曲線を通る平面	Plane through planar curve
+ja	ｽｲｰﾌﾟ ﾎﾞﾘｭｰﾑ	Volume Sweep
+ja	ｽｲｰﾌﾟ任意	Sweep unspec
+ja	ｶｯﾄ ｴﾚﾒﾝﾄ	Cut elements
+ja	内部距離の最大偏差	Maximum inner distance deviation
+ja	終了値	Ending radius
+ja	終点	Endpoint
+ja	折り曲げた曲線	Folded curve
+ja	ｽｲｰﾌﾟ円	Sweep circle
+ja	2Dﾋﾞｭｰの厚み	2D-view thickness
+ja	幅	Width
+ja	複数抽出	Multiple Extract
+ja	徐変ｵﾌｾｯﾄ	Variable Offset
+ja	円 2接点	Circle bitangent-point
+ja	ﾃﾞｨﾍﾞﾛｯﾌﾟ	Develop
+ja	ﾌﾞﾚﾝﾄﾞ ｺｰﾅｰ	Blend Corner
+ja	3Dｺｰﾅｰ半径	3D Corner radius
+ja	平面	Plane
+ja	点1 Y	Point1 Y
+ja	角度4	Angle4
+ja	ﾄﾞﾗﾌﾄ角度	Draft Angle
+ja	外挿の長さ	Extrapolation Length
+ja	交差	Intersect
+ja	曲線上の点	Point on curve
+ja	ｽｲｰﾌﾟ円錐曲線	Sweep conic
+ja	ｵﾌｾｯﾄ1	Offset1
+ja	極値	Extremum
+ja	距離のしきい値	Distance threshold
+ja	円 中心点	Circle center-point
+ja	距離目標	Distance objective
+ja	変換	Transfo
+ja	円 中心 接線	Circle center tangent
+ja	円中心軸	Circle center-axis
+ja	直線 二等分線	Line bisecting
+ja	平面 接線	Plane tangent
+ja	平面ｼｽﾃﾑ - 平面	Plane system - plane
+ja	展開した曲線	Unfolded curve
+ja	ﾌｨﾚｯﾄ	Fillet
+ja	張力2	Tension2
+ja	開始値	Starting radius
+ja	境界	Boundary
+ja	座標変換	Axis to axis transformation
+ja	ﾗｯﾌﾟ ｻｰﾌｪｽ	Wrap surface
+ja	平面 平均	Plane mean
+ja	最初のｻﾎﾟｰﾄ T1	First support T1
+ja	長さ2	Length2
+ja	対称移動	Symmetry
+ja	ﾏｰｼﾞ距離	Merging distance
+ja	3D曲線ｵﾌｾｯﾄ	3D curve offset
+ja	ｱﾌｨﾝ変換	Affinity
+ja	直線 2接	Line bitangent
+ja	ｻｰﾌｪｽ	Surface
+ja	円 2点-半径	Circle 2points-radius
+ja	平行移動	Translate
+ja	開始	Start
+ja	円 3接	Circle tritangent
+ja	ｼｪｲﾌﾟ ﾓｰﾌｨﾝｸﾞ	Shape Morphing
+ja	曲率偏差	Curvature deviation
+ja	ｺｰﾅｰ	Corner
+ja	ﾗｯﾌﾟ曲線	Wrap curve
+ja	回転ﾎﾞﾘｭｰﾑ	Volume Revolve
+ja	ﾄﾘﾑ	Trim
+ja	接合	Join
+ja	点1 X	Point1 X
+ja	円 2接半径	Circle bitangent-radius
+ja	ｴﾗｰ ｻﾌﾞｴﾚﾒﾝﾄ	Erroneous sub-elements
+ja	平面ｼｽﾃﾑ	Plane system
+ja	極座標上の極値	Polar extremum
+ja	ｻｰﾌｪｽ上の点	Point on surface
+ja	平面ｼｽﾃﾑ ｸﾞﾘｯﾄﾞ	Plane System Grid
+ja	間の点	Point between
+ja	展開した点	Unfolded point
+ja	平行	Parallel
+ja	適応ｽｲｰﾌﾟ	Adaptive sweep
+ja	点2 X	Point2 X
+ja	らせん	Helix
+ja	角度	Angle
+ja	回転ｵﾌｾｯﾄ	Rolling offset
+ja	ｼﾙｴｯﾄ	Silhouette
+ja	点の座標	Point coordinates
+ja	角度1	Angle1
+ja	分割	Split
+ja	近傍	Near
+ja	押し出し	Extrude
+ja	点1 Z	Point1 Z
+ja	2Dﾋﾞｭｰ ｾｸｼｮﾝ	2D-view section
+ja	ｽﾑｰｽﾞ偏差	Smooth Deviation
+ja	比率	Ratio
+ja	ｾｸｼｮﾝの変換	Section transformation
+ja	転送された曲線	Transfered curve
+ja	3Dｺｰﾅｰ張力	3D Corner tension
+ja	外挿	Extrapol
+ja	長さ	Length
+ja	複数出力	Multi Output
+ja	ﾋﾟｯﾁ	Pitch
+ja	終了	End
+ja	角度3	Angle3
+ja	回転移動	Rotate
+ja	結合	Connect
+ja	接線のしきい値	Tangency threshold
+ja	ｾｸｼｮﾝの接合	Section join
+ja	ｽｲｰﾌﾟ	Sweep
+ja	ｼﾘﾝﾀﾞ	Cylinder
+ja	長さ1	Length1
+ja	ｼﾞｬﾝｸｼｮﾝ	Junction
+ja	直線 接線	Line tangent
+ja	直径	Diameter
+ja	円 3点	Circle 3points
+ja	展開	Unfold
+ja	変形距離	Deformation Distance
+ja	合成	Combine
+ja	角度を平滑化	SmoothAngle
+ja	接線角度	Tangency angle
+ko	접점	Point tangent
+ko	커브	Curve
+ko	방향	Direction
+ko	액티비티	Activity
+ko	선 각도	Line angle
+ko	선 반영	Reflect line
+ko	법칙	Law
+ko	현 길이	Chord Length
+ko	메우기	Healing
+ko	역	Inverse
+ko	프로젝트	Project
+ko	선명도 각도	Sharpness angle
+ko	회전	Revolutions
+ko	매끄러운 커브	Curve smooth
+ko	평면 오프셋	Plane offset
+ko	작업 기준	Working supports
+ko	첫 번째 기준 T2	First support T2
+ko	각도 임계값	Angular threshold
+ko	반지름	Radius
+ko	선 점대점	Line point-point
+ko	위치 X	Position X
+ko	이동점	Transfered point
+ko	레퍼런스 각도	Reference angle
+ko	중심점	Point centre
+ko	프로파일 정의	Profile definition
+ko	축	Axis
+ko	윤곽선	Contour
+ko	위치 각도	Position angle
+ko	점	Point
+ko	스플라인	Spline
+ko	평면(2선)	Plane through 2lines
+ko	축척	Scaling
+ko	중첩점	Folded point
+ko	곡률 임계값	Curvature threshold
+ko	섹션 교차	Section intersect
+ko	평면 방향	Plane normal
+ko	장력	Tension
+ko	정밀도	Precision
+ko	다중 단면 볼륨	Multi-sections Volume
+ko	두 번째 기준 T1	Second support T1
+ko	점 반복	Points Repetition
+ko	마스크	Mask
+ko	단면 컨테이너	Section container
+ko	오프셋	Offset
+ko	섹션	Section
+ko	평면점	Point on plane
+ko	스케치	Sketch
+ko	나선	Spiral
+ko	평면 방정식	Plane equation
+ko	볼륨 압출	Volume Extrude
+ko	중심 곡률	Center curvature ratio
+ko	원추	Conic
+ko	X축	X Axis
+ko	다중 단면 서피스	Multi-sections Surface
+ko	평면(1점 대 1선)	Plane through 1point-1line
+ko	위치 Y	Position Y
+ko	추출	Extract
+ko	최대 경계 거리 편차	Maximum boundary distance deviation
+ko	평면각	Plane angle
+ko	필렛 두접점	Fillet bitangent
+ko	원추 매개변수	Conic parameter
+ko	높이	Height
+ko	원	Circle
+ko	디아볼로	Diabolo
+ko	반지름 끝	Radius End
+ko	Sweep 선분	Sweep segment
+ko	선 점 방향	Line point-direction
+ko	작업 기준 3D	Working support 3D
+ko	원 중심 반지름	Circle center-radius
+ko	그룹	Group
+ko	볼륨	Volume
+ko	두께	Thickness
+ko	채우기	Fill
+ko	다중 단면 솔리드	Multi-sections Solid
+ko	구	Sphere
+ko	최대 편차	Maximum deviation
+ko	선	Line
+ko	편차	Deviation
+ko	평면 시스템 - 서브세트	Plane system - subset
+ko	Y 축	Y Axis
+ko	블렌드	Blend
+ko	기본 코너 반지름	Default corner radius
+ko	선 일반	Line normal
+ko	Z축	Z Axis
+ko	범프	Bump
+ko	폴리라인	Polyline
+ko	서피스 단순화	Surface Simplification
+ko	평면 오프셋(점)	Plane offset through point
+ko	접점 대상	Tangency objective
+ko	매끄러운 각도 임계값	Smooth Angle Threshold
+ko	다중 단면 요소	Multi-sections element
+ko	최대 경계 접점 편차	Maximum boundary tangency deviation
+ko	후방	Far
+ko	두 번째 기준 T2	Second support T2
+ko	평면(세 점)	Plane through 3points
+ko	평면(평면 커브)	Plane through planar curve
+ko	볼륨 Sweep	Volume Sweep
+ko	요소 잘라내기	Cut elements
+ko	최대 내부 거리 편차	Maximum inner distance deviation
+ko	끝 반지름	Ending radius
+ko	끝점	Endpoint
+ko	중첩 커브	Folded curve
+ko	Sweep 원	Sweep circle
+ko	2D 뷰 두께	2D-view thickness
+ko	폭	Width
+ko	다중 추출	Multiple Extract
+ko	변수 오프셋	Variable Offset
+ko	원 두접점 점	Circle bitangent-point
+ko	개발	Develop
+ko	블렌드 코너	Blend Corner
+ko	3D 코너 반지름	3D Corner radius
+ko	면	Plane
+ko	도면 각도	Draft Angle
+ko	외삽 길이	Extrapolation Length
+ko	교차	Intersect
+ko	커브상의 점	Point on curve
+ko	극값	Extremum
+ko	거리 임계값	Distance threshold
+ko	원 중심점	Circle center-point
+ko	거리 대상	Distance objective
+ko	원 중심 접점	Circle center tangent
+ko	원 중심축	Circle center-axis
+ko	선 이등분	Line bisecting
+ko	평면 접점	Plane tangent
+ko	평면 시스템 - 평면	Plane system - plane
+ko	전개 커브	Unfolded curve
+ko	필렛	Fillet
+ko	시작 반지름	Starting radius
+ko	경계	Boundary
+ko	축 변환	Axis to axis transformation
+ko	랩 서피스	Wrap surface
+ko	평면 평균	Plane mean
+ko	첫 번째 기준 T1	First support T1
+ko	대칭	Symmetry
+ko	거리 병합	Merging distance
+ko	3D 커브 오프셋	3D curve offset
+ko	유사성	Affinity
+ko	서브	Sub-
+ko	선 두접점	Line bitangent
+ko	서피스	Surface
+ko	원 2점 반지름	Circle 2points-radius
+ko	이동	Translate
+ko	시작	Start
+ko	원 세접점	Circle tritangent
+ko	형상 변형	Shape Morphing
+ko	곡률 편차	Curvature deviation
+ko	코너	Corner
+ko	랩 커브	Wrap curve
+ko	볼륨 리볼브	Volume Revolve
+ko	자르기	Trim
+ko	결합	Join
+ko	원 두접점 반지름	Circle bitangent-radius
+ko	잘못된 하위 요소	Erroneous sub-elements
+ko	평면 시스템	Plane system
+ko	반대 극값	Polar extremum
+ko	서피스점	Point on surface
+ko	평면 시스템 격자	Plane System Grid
+ko	사이점	Point between
+ko	전개점	Unfolded point
+ko	평행	Parallel
+ko	각도	Angle
+ko	룰링 오프셋	Rolling offset
+ko	실루엣	Silhouette
+ko	좌표점	Point coordinates
+ko	분할	Split
+ko	전방	Near
+ko	압출	Extrude
+ko	2D 뷰 섹션	2D-view section
+ko	매끄러운 편차	Smooth Deviation
+ko	비율	Ratio
+ko	섹션 변형	Section transformation
+ko	이동 커브	Transfered curve
+ko	3D 코너 장력	3D Corner tension
+ko	엑스트라폴	Extrapol
+ko	길이	Length
+ko	다중 출력	Multi Output
+ko	피치	Pitch
+ko	끝	End
+ko	연결	Connect
+ko	접점 임계값	Tangency threshold
+ko	섹션 결합	Section join
+ko	실린더	Cylinder
+ko	접합	Junction
+ko	선 접점	Line tangent
+ko	지름	Diameter
+ko	원 세 점	Circle 3points
+ko	펼침	Unfold
+ko	변형 거리	Deformation Distance
+ko	레볼루트	Revolute
+ko	스무드 각도	SmoothAngle
+ko	접점 각도	Tangency angle
+ru	Точка касания	Point tangent
+ru	Кривая	Curve
+ru	Направление	Direction
+ru	Операция	Activity
+ru	Линия по углу	Line angle
+ru	Линия отражения	Reflect line
+ru	Направление компаса	CompassDirection
+ru	Закон	Law
+ru	Длина хорды	Chord Length
+ru	Исправление	Healing
+ru	Инверсия	Inverse
+ru	Проекция	Project
+ru	Острый угол	Sharpness angle
+ru	Обороты	Revolutions
+ru	Сглаживание кривой	Curve smooth
+ru	Смещенная плоскость	Plane offset
+ru	Натяжение1	Tension1
+ru	Рабочие поддерживающие элементы	Working supports
+ru	Первый поддерживающий элемент T2	First support T2
+ru	Пороговое значение для угла	Angular threshold
+ru	Радиус	Radius
+ru	Линия по двум точкам	Line point-point
+ru	Угол 2	Angle2
+ru	Координата Z точки 2	Point2 Z
+ru	Положение X	Position X
+ru	А	A
+ru	Перенесенная точка	Transfered point
+ru	Опорный угол	Reference angle
+ru	Точка в центре	Point centre
+ru	Определение профиля	Profile definition
+ru	Ось	Axis
+ru	Контур	Contour
+ru	Положение угла	Position angle
+ru	Точка	Point
+ru	Сплайн	Spline
+ru	Плоскость через две линии	Plane through 2lines
+ru	Спайн	Spine
+ru	Масштабирование	Scaling
+ru	Свернутая точка	Folded point
+ru	Пороговое значение для кривизны	Curvature threshold
+ru	Пересечение сечений	Section intersect
+ru	Плоскость по перпендикуляру	Plane normal
+ru	Натяжение	Tension
+ru	Точность	Precision
+ru	Объем лофта	Multi-sections Volume
+ru	Второй поддерживающий элемент T1	Second support T1
+ru	Повторение точек	Points Repetition
+ru	Маска	Mask
+ru	Контейнер сечения	Section container
+ru	Смещение	Offset
+ru	Сечение	Section
+ru	Точка на плоскости	Point on plane
+ru	Предел 1	Lim1
+ru	Эскиз	Sketch
+ru	Спираль	Spiral
+ru	Плоскость по уравнению	Plane equation
+ru	Объем выдавливания	Volume Extrude
+ru	Коэффициент кривизны в центре	Center curvature ratio
+ru	Коническая кривая	Conic
+ru	Ось X	X Axis
+ru	Поверхность лофта	Multi-sections Surface
+ru	Плоскость через точку и линию	Plane through 1point-1line
+ru	Положение Y	Position Y
+ru	Извлечение	Extract
+ru	Плоскость по углу	Plane angle
+ru	Скругление по двум касательным	Fillet bitangent
+ru	Конический параметр	Conic parameter
+ru	Высота	Height
+ru	Шаг 2	Pitch2
+ru	В	V
+ru	Маски	Masks
+ru	Окружность	Circle
+ru	Координата Y точки 2	Point2 Y
+ru	Ось поверхности	SurfaceAxis
+ru	Конец радиуса	Radius End
+ru	Рабочий поддерживающий элемент	Working support
+ru	Сдвиг по сегменту	Sweep segment
+ru	Линия по точке и направлению	Line point-direction
+ru	Рабочий поддерживающий элемент 3D	Working support 3D
+ru	Окружность по центру и радиусу	Circle center-radius
+ru	Предел 2	Lim2
+ru	Группа	Group
+ru	Объем	Volume
+ru	Толщина	Thickness
+ru	Заполнение	Fill
+ru	Твердотельный лофт	Multi-sections Solid
+ru	Сфера	Sphere
+ru	Максимальное отклонение	Maximum deviation
+ru	Линия	Line
+ru	Отклонение	Deviation
+ru	Система плоскостей – подмножество	Plane system - subset
+ru	Ось Y	Y Axis
+ru	Сопряжение	Blend
+ru	Радиус угла по умолчанию	Default corner radius
+ru	Линия по перпендикуляру	Line normal
+ru	Ось Z	Z Axis
+ru	Рельефность	Bump
+ru	Полилиния	Polyline
+ru	Упрощение поверхности	Surface Simplification
+ru	Смещенная плоскость через точку	Plane offset through point
+ru	Целевая касательная	Tangency objective
+ru	Элемент лофта	Multi-sections element
+ru	Дальний	Far
+ru	Второй поддерживающий элемент T2	Second support T2
+ru	Смещение 2	Offset2
+ru	Плоскость через три точки	Plane through 3points
+ru	Плоскость через плоскую кривую	Plane through planar curve
+ru	Объем сдвига	Volume Sweep
+ru	Средняя точка	Midpoint
+ru	Вид сдвига не указан	Sweep unspec
+ru	Разрезаемые элементы	Cut elements
+ru	Конечный радиус	Ending radius
+ru	Конечная точка	Endpoint
+ru	Свернутая кривая	Folded curve
+ru	Сдвиг по окружности	Sweep circle
+ru	Толщина вида 2D	2D-view thickness
+ru	Ширина	Width
+ru	Извлечение нескольких элементов	Multiple Extract
+ru	Смещение на переменную величину	Variable Offset
+ru	Окружность по двум касательным и точке	Circle bitangent-point
+ru	Развертывание	Develop
+ru	Сопряжение угла	Blend Corner
+ru	Радиус угла 3D	3D Corner radius
+ru	Плоскость	Plane
+ru	Координата Y точки 1	Point1 Y
+ru	Угол 4	Angle4
+ru	Угол уклона	Draft Angle
+ru	Интервал экстраполяции	Extrapolation Length
+ru	Пересечение	Intersect
+ru	Точка на кривой	Point on curve
+ru	Сдвиг по конической кривой	Sweep conic
+ru	Смещение 1	Offset1
+ru	Экстремум	Extremum
+ru	Пороговое значение для расстояния	Distance threshold
+ru	Окружность по центру и точке	Circle center-point
+ru	Целевое расстояние	Distance objective
+ru	Преобразование	Transfo
+ru	Окружность по центру и касательной	Circle center tangent
+ru	Окружность по центру и оси	Circle center-axis
+ru	Линия по биссектрисе	Line bisecting
+ru	Касательная плоскость	Plane tangent
+ru	Система плоскостей – плоскость	Plane system - plane
+ru	Развернутая кривая	Unfolded curve
+ru	Скругление	Fillet
+ru	Натяжение2	Tension2
+ru	Начальный радиус	Starting radius
+ru	Граница	Boundary
+ru	Преобразование осей	Axis to axis transformation
+ru	Поверхность свертки	Wrap surface
+ru	Срединная плоскость	Plane mean
+ru	Первый поддерживающий элемент T1	First support T1
+ru	Длина 2	Length2
+ru	Симметрия	Symmetry
+ru	Расстояние соединения	Merging distance
+ru	Смещение кривой 3D	3D curve offset
+ru	Аффинное преобразование	Affinity
+ru	Подчиненный	Sub-
+ru	Линия по двум касаниям	Line bitangent
+ru	Поверхность	Surface
+ru	Окружность по двум точкам и радиусу	Circle 2points-radius
+ru	Перенос	Translate
+ru	Пуск	Start
+ru	Окружность по трем касательным	Circle tritangent
+ru	Трансформация формы	Shape Morphing
+ru	Отклонение для кривизны	Curvature deviation
+ru	Угол	Corner
+ru	Кривая свертки	Wrap curve
+ru	Объем вращения	Volume Revolve
+ru	Обрезка	Trim
+ru	Объединение	Join
+ru	Координата X точки 1	Point1 X
+ru	Окружность по двум касательным и радиусу	Circle bitangent-radius
+ru	Ошибочные подэлементы	Erroneous sub-elements
+ru	Система плоскостей	Plane system
+ru	Полярный экстремум	Polar extremum
+ru	Точка на поверхности	Point on surface
+ru	Сетка системы плоскостей	Plane System Grid
+ru	Точка между	Point between
+ru	Развернутая точка	Unfolded point
+ru	Параллельный	Parallel
+ru	Г	H
+ru	Адаптивный сдвиг	Adaptive sweep
+ru	Координата X точки 2	Point2 X
+ru	Винтовая линия	Helix
+ru	Смещение с поворотом	Rolling offset
+ru	Силуэт	Silhouette
+ru	Точка по координатам	Point coordinates
+ru	Угол 1	Angle1
+ru	Рассечение	Split
+ru	Ближайший	Near
+ru	Выдавливание	Extrude
+ru	Координата Z точки 1	Point1 Z
+ru	Сечение вида 2D	2D-view section
+ru	Отклонение для сглаживания	Smooth Deviation
+ru	Коэффициент	Ratio
+ru	Преобразование сечения	Section transformation
+ru	Перенесенная кривая	Transfered curve
+ru	Натяжение угла 3D	3D Corner tension
+ru	Экстраполяция	Extrapol
+ru	Длина	Length
+ru	Множественный результат	Multi Output
+ru	Шаг	Pitch
+ru	Конец	End
+ru	Угол 3	Angle3
+ru	Поворот	Rotate
+ru	Соединение	Connect
+ru	Объединение сечения	Section join
+ru	Сдвиг	Sweep
+ru	Цилиндр	Cylinder
+ru	Длина 1	Length1
+ru	Касательная линия	Line tangent
+ru	Диаметр	Diameter
+ru	Окружность по трем точкам	Circle 3points
+ru	Расстояние деформации	Deformation Distance
+ru	Комбинирование	Combine
+ru	Вращение	Revolute
+ru	Сглаживание угла	SmoothAngle
+ru	Угол касания	Tangency angle
+zh	切点	Point tangent
+zh	曲线	Curve
+zh	方向	Direction
+zh	活动	Activity
+zh	角度线	Line angle
+zh	反射线	Reflect line
+zh	指南针方向	CompassDirection
+zh	法则曲线	Law
+zh	弦长度	Chord Length
+zh	修复	Healing
+zh	反转	Inverse
+zh	项目	Project
+zh	锐角	Sharpness angle
+zh	转数	Revolutions
+zh	曲线光顺	Curve smooth
+zh	偏移平面	Plane offset
+zh	张度 1	Tension1
+zh	工作支持面	Working supports
+zh	第一支持面 T2	First support T2
+zh	角阈值	Angular threshold
+zh	半径	Radius
+zh	点-点线	Line point-point
+zh	角度 2	Angle2
+zh	点 2 Z	Point2 Z
+zh	位置 X	Position X
+zh	转移的点	Transfered point
+zh	参考角度	Reference angle
+zh	中心点	Point centre
+zh	轮廓定义	Profile definition
+zh	轴	Axis
+zh	轮廓	Contour
+zh	位置角	Position angle
+zh	点	Point
+zh	样条线	Spline
+zh	经过两条直线的平面	Plane through 2lines
+zh	脊线	Spine
+zh	缩放	Scaling
+zh	折叠点	Folded point
+zh	曲率阈值	Curvature threshold
+zh	截面相交	Section intersect
+zh	垂直平面	Plane normal
+zh	张度	Tension
+zh	精度	Precision
+zh	多截面包络体	Multi-sections Volume
+zh	第二支持面 T1	Second support T1
+zh	点复制	Points Repetition
+zh	遮罩	Mask
+zh	截面容器	Section container
+zh	偏移	Offset
+zh	截面	Section
+zh	平面上的点	Point on plane
+zh	限制 1	Lim1
+zh	草图	Sketch
+zh	螺线	Spiral
+zh	平面方程式	Plane equation
+zh	包络体拉伸	Volume Extrude
+zh	中心曲率比率	Center curvature ratio
+zh	二次曲线	Conic
+zh	X 轴	X Axis
+zh	多截面曲面	Multi-sections Surface
+zh	经过一个点和一条直线的平面	Plane through 1point-1line
+zh	位置 Y	Position Y
+zh	提取	Extract
+zh	最大边界距离偏差	Maximum boundary distance deviation
+zh	平面角	Plane angle
+zh	圆角双切线	Fillet bitangent
+zh	二次曲线参数	Conic parameter
+zh	高度	Height
+zh	螺距 2	Pitch2
+zh	掩码	Masks
+zh	圆	Circle
+zh	点 2 Y	Point2 Y
+zh	曲面轴	SurfaceAxis
+zh	拔模凹面	Diabolo
+zh	终止半径	Radius End
+zh	扫掠线段	Sweep segment
+zh	点-方向线	Line point-direction
+zh	3D 工作支持面	Working support 3D
+zh	圆的中心半径	Circle center-radius
+zh	限制 2	Lim2
+zh	组	Group
+zh	包络体	Volume
+zh	厚度	Thickness
+zh	填充	Fill
+zh	多截面实体	Multi-sections Solid
+zh	球面	Sphere
+zh	最大偏差	Maximum deviation
+zh	直线	Line
+zh	偏差	Deviation
+zh	平面系 - 子集	Plane system - subset
+zh	Y 轴	Y Axis
+zh	桥接曲面	Blend
+zh	默认圆角半径	Default corner radius
+zh	法线	Line normal
+zh	Z 轴	Z Axis
+zh	凹凸	Bump
+zh	折线	Polyline
+zh	曲面简化	Surface Simplification
+zh	经过点的偏移平面	Plane offset through point
+zh	相切目标	Tangency objective
+zh	光顺角阀值	Smooth Angle Threshold
+zh	多截面元素	Multi-sections element
+zh	最大边界相切偏差	Maximum boundary tangency deviation
+zh	远	Far
+zh	第二支持面 T2	Second support T2
+zh	偏移 2	Offset2
+zh	经过三个点的平面	Plane through 3points
+zh	经过平面曲线的平面	Plane through planar curve
+zh	扫掠包络体	Volume Sweep
+zh	中点	Midpoint
+zh	不确定扫掠	Sweep unspec
+zh	切除元素	Cut elements
+zh	最大内部距离偏差	Maximum inner distance deviation
+zh	端点	Endpoint
+zh	折叠曲线	Folded curve
+zh	扫掠圆	Sweep circle
+zh	2D 视图厚度	2D-view thickness
+zh	宽度	Width
+zh	多重提取	Multiple Extract
+zh	可变偏移	Variable Offset
+zh	圆的双切点	Circle bitangent-point
+zh	展开	Develop
+zh	桥接圆角	Blend Corner
+zh	3D 圆角半径	3D Corner radius
+zh	平面	Plane
+zh	点 1 Y	Point1 Y
+zh	角度 4	Angle4
+zh	拔模斜度	Draft Angle
+zh	外插延伸长度	Extrapolation Length
+zh	相交	Intersect
+zh	曲线上的点	Point on curve
+zh	扫掠二次曲线	Sweep conic
+zh	偏移 1	Offset1
+zh	距离阈值	Distance threshold
+zh	圆的中心点	Circle center-point
+zh	距离目标	Distance objective
+zh	变换	Transfo
+zh	圆的中心切线	Circle center tangent
+zh	圆中心轴	Circle center-axis
+zh	角平分线	Line bisecting
+zh	切线平面	Plane tangent
+zh	平面系 - 平面	Plane system - plane
+zh	展开曲线	Unfolded curve
+zh	圆角	Fillet
+zh	张度 2	Tension2
+zh	起始半径	Starting radius
+zh	边界	Boundary
+zh	定位变换	Axis to axis transformation
+zh	包裹曲面	Wrap surface
+zh	平均平面	Plane mean
+zh	第一支持面 T1	First support T1
+zh	长度 2	Length2
+zh	对称	Symmetry
+zh	合并距离	Merging distance
+zh	3D 曲线偏移	3D curve offset
+zh	仿射	Affinity
+zh	子-	Sub-
+zh	双切线	Line bitangent
+zh	曲面	Surface
+zh	圆的两点半径	Circle 2points-radius
+zh	平移	Translate
+zh	开始	Start
+zh	圆的三切线	Circle tritangent
+zh	外形渐变	Shape Morphing
+zh	曲率偏差	Curvature deviation
+zh	包裹曲线	Wrap curve
+zh	包络体旋转	Volume Revolve
+zh	修剪	Trim
+zh	接合	Join
+zh	点 1 X	Point1 X
+zh	圆的双切半径	Circle bitangent-radius
+zh	错误的子元素	Erroneous sub-elements
+zh	平面系	Plane system
+zh	极坐标极值	Polar extremum
+zh	曲面上的点	Point on surface
+zh	平面系网格	Plane System Grid
+zh	之间点	Point between
+zh	展开点	Unfolded point
+zh	平行	Parallel
+zh	适应性扫掠	Adaptive sweep
+zh	点 2 X	Point2 X
+zh	螺旋	Helix
+zh	角度	Angle
+zh	旋转偏移	Rolling offset
+zh	点坐标	Point coordinates
+zh	角度 1	Angle1
+zh	分割	Split
+zh	近接	Near
+zh	拉伸	Extrude
+zh	点 1 Z	Point1 Z
+zh	2D 视图截面	2D-view section
+zh	光顺偏差	Smooth Deviation
+zh	比率	Ratio
+zh	截面变换	Section transformation
+zh	转移的曲线	Transfered curve
+zh	3D 圆角张度	3D Corner tension
+zh	外插延伸	Extrapol
+zh	长度	Length
+zh	多重输出	Multi Output
+zh	螺距	Pitch
+zh	结束	End
+zh	角度 3	Angle3
+zh	旋转	Rotate
+zh	连接	Connect
+zh	相切阀值	Tangency threshold
+zh	截面接合	Section join
+zh	扫掠	Sweep
+zh	圆柱面	Cylinder
+zh	长度 1	Length1
+zh	交接点	Junction
+zh	切线	Line tangent
+zh	直径	Diameter
+zh	圆的三点	Circle 3points
+zh	变形距离	Deformation Distance
+zh	混合	Combine
+zh	旋转曲面	Revolute
+zh	光顺角度	SmoothAngle
+zh	相切角度	Tangency angle
+fr	Répétition	Pattern
+fr	Nombre dir1	NumberInDir1
+fr	Première limite	FirstLimit
+fr	Première longueur	First Length
+fr	Nombre angulaire	AngularNumber
+fr	Face limitée	LimitedFace
+fr	Rayon de congé	Fillet Radius
+fr	Distance de retrait	Setback Distance
+fr	Couture	SewSurface
+fr	Angle rotation	RotationAngle
+fr	Coque	Shell
+fr	Domaine d'extrusion	Extrusion domain
+fr	Répétition circulaire	CircPattern
+fr	Taraudage	Thread
+fr	Coupe	Split
+fr	Lamé	Counterbored
+fr	Sens du taraudage	Tap side
+fr	Ajouter	Add
+fr	Référence de taraudage	Thread Description
+fr	Trou lamé	Counterbored hole
+fr	Trou	Hole
+fr	Espacement1	Spacing1
+fr	Rainure	Slot
+fr	Trou lamé chanfreiné	Counterdrilled hole
+fr	Ecart maximum	Max_Deviation
+fr	Géométrie extraite	Extracted Geometry
+fr	Seconde limite	SecondLimit
+fr	Ruban arête	EdgeRibbon
+fr	Angle de fin	StartAngle
+fr	Rangée dir2	RowInDir2
+fr	Remplacement de face	ReplaceFace
+fr	Profondeur de lamage	Counterbore depth
+fr	Extrémités relimitées	MergeEnd
+fr	Ratio conique	Conic_Ratio
+fr	Positions	LocationElement
+fr	Assemblage	Assemble
+fr	Rayon max	MaxRadius
+fr	Sens de taraudage	Thread side
+fr	Taraudé	Threaded
+fr	Angle du chanfrein	Countersink angle
+fr	Congé constant	ConstantEdgeFillet
+fr	Espacement angulaire	AngularSpacing
+fr	Limite trou	HoleLimit
+fr	Rayon courbure	Curvature Radius
+fr	Relimitation partielle	Trim
+fr	Raidisseur	Stiffener
+fr	Angle départ	EndAngle
+fr	Congé arête	EdgeFillet
+fr	Profil épaissi	Thick profile
+fr	Multi-poches	Multipocket
+fr	Congé tritangent	TritangentFillet
+fr	Solide	Solid
+fr	Retrait de face	RemoveFace
+fr	Congé d'arête variable	VariableEdgeFillet
+fr	Répétition personnalisée	UserPattern
+fr	Dépouille variable	VariableDraft
+fr	Espacement2	Spacing2
+fr	Fibre neutre	NeutralFiber
+fr	Fond en V	V-Bottom
+fr	Rangée cercle	RowInRadialDir
+fr	Trou conique	Tapered hole
+fr	Première épaisseur	First Offset
+fr	Profondeur de taraudage	Tap depth
+fr	Profondeur du chanfrein	Countersink depth
+fr	Lamé chanfreiné	Counterdrilled
+fr	Epaisseur1	Thickness1
+fr	Diamètre interne	Internal Diameter
+fr	Réseau	From top
+fr	Congé face	FaceFillet
+fr	Métrique à pas fin	Metric Thin Pitch
+fr	Dépouille	Draft
+fr	Congé de raccordement auto	AutoFillet
+fr	Décalage surface	Surface offset
+fr	Dessin auto	AutoDraft
+fr	Métrique à pas épais	Metric Thick Pitch
+fr	Mode épaissi	ThinMode
+fr	Type de fond	Bottom type
+fr	Pas à gauche	Left-Threaded
+fr	Type standard	Standard Type
+fr	Valeur de l'épaisseur	Thickness_Value
+fr	Diamètre de lamage	Counterdrill diameter
+fr	Sens de la rotation	Rotation Side
+fr	Jusqu'au dernier	Up To Last
+fr	EpaisFin1	ThickThin1
+fr	Diamètre du chanfrein	Countersink diameter
+fr	Jusqu'à la surface	Up To Surface
+fr	Ruban chanfrein	ChamferRibbon
+fr	Epaisseur2	Thickness2
+fr	Pas de profil épaissi	No thick profile
+fr	Multi-extrusions	Multipad
+fr	Pas de standard	No Standard
+fr	Nombre cercle	CircleNumber
+fr	Chanfreiné	Countersunk
+fr	Combinaison	Combine
+fr	Congé variable	VariableFillet
+fr	Angle du cône	Tapered angle
+fr	Type de trou	Hole type
+fr	Nombre dir2	NumberInDir2
+fr	Limité	Trimmed
+fr	Limite	Limit
+fr	Jusqu'au plan	Up To Plane
+fr	Epaisseur interne	Internal thickness
+fr	Longueur2	Length2
+fr	Extrémités non relimitées	No merge end
+fr	Sous-domaine de dépouille	DraftSubDomain
+fr	Congé	Fillet
+fr	Gorge	Groove
+fr	Rayon min	MinRadius
+fr	Rayon d'arrondi	Round Radius
+fr	Nervure	Rib
+fr	Poche	Pocket
+fr	Profondeur	Depth
+fr	Angle de fond	Bottom angle
+fr	Epaisseur intérieure	InsideThickness
+fr	Type de raidisseur	StiffenerMode
+fr	Epaisseur extérieure	OutsideThickness
+fr	Plat	Flat
+fr	Deuxième épaisseur	Second Offset
+fr	Seconde longueur	Second Length
+fr	Pas à droite	Right-Threaded
+fr	Trou simple	Simple hole
+fr	Chanfrein	Chamfer
+fr	Borgne	Blind
+fr	Enlever	Remove
+fr	Epaisseur externe	External thickness
+fr	Longueur	Length
+fr	Espacement cercle	CircleSpacing
+fr	Rangée dir1	RowInDir1
+fr	Jusqu'au suivant	Up To Next
+fr	Rangée angulaire	RowInAngularDir
+fr	Simple	From side
+fr	Longueur1	Length1
+fr	Type de limite	Limit type
+fr	Surface épaisse	ThickSurface
+fr	Répétition rectangulaire	RectPattern
+fr	Trou chanfreiné	Countersunk hole
+fr	Angle de lamage	Counterdrill angle
+fr	Pas de fibre neutre	No neutral fiber
+fr	Diamètre de taraudage	Tap diameter
+fr	EpaisFin2	ThickThin2
+de	Muster	Pattern
+de	Anzahl in Richt1	NumberInDir1
+de	Begrenzung1	FirstLimit
+de	Erste Länge	First Length
+de	Winkelnummer	AngularNumber
+de	Begrenzte Teilfläche	LimitedFace
+de	Normal	Simple
+de	Radius der Verrundung	Fillet Radius
+de	Abstand zurücksetzen	Setback Distance
+de	Fläche integrieren	SewSurface
+de	Rotationswinkel	RotationAngle
+de	Schalenelement	Shell
+de	Extrusionsdomäne	Extrusion domain
+de	Kreismuster	CircPattern
+de	Gewinde	Thread
+de	Planeingesenkt	Counterbored
+de	Gewindebohrseite	Tap side
+de	Hinzufügen	Add
+de	Gewindebeschreibung	Thread Description
+de	Planeinsenkbohrung	Counterbored hole
+de	Bohrung	Hole
+de	Abstand1	Spacing1
+de	Rille	Slot
+de	Formsenkbohrung	Counterdrilled hole
+de	Abgeleitete Geometrie	Extracted Geometry
+de	Begrenzung2	SecondLimit
+de	Kantenband	EdgeRibbon
+de	Startwinkel	StartAngle
+de	Zeile in Richt2	RowInDir2
+de	Teilfläche ersetzen	ReplaceFace
+de	Planeinsenktiefe	Counterbore depth
+de	Zusammengefügtes_Ende	MergeEnd
+de	Konisch	Tapered
+de	Kegelschnittfaktor	Conic_Ratio
+de	Elementadresse	LocationElement
+de	Zusammenbauen	Assemble
+de	Max. Radius	MaxRadius
+de	Gewindeseite	Thread side
+de	Profilsenkwinkel	Countersink angle
+de	Konstante Kantenverrundung	ConstantEdgeFillet
+de	Winkelabstand	AngularSpacing
+de	Bohrungsbegrenzung	HoleLimit
+de	Krümmungsradius	Curvature Radius
+de	Welle	Shaft
+de	Versteifung	Stiffener
+de	Endwinkel	EndAngle
+de	Kantenverrundung	EdgeFillet
+de	Dickes Profil	Thick profile
+de	Mehrfachtasche	Multipocket
+de	Verrundung aus drei Tangenten	TritangentFillet
+de	Volumenkörper	Solid
+de	Tiefe der Formsenkbohrung	Counterdrill depth
+de	Teilfläche entfernen	RemoveFace
+de	Variable Kantenverrundung	VariableEdgeFillet
+de	Benutzermuster	UserPattern
+de	Variable Auszugsschräge	VariableDraft
+de	Abstand2	Spacing2
+de	Neutrale_Faser	NeutralFiber
+de	Spitz	V-Bottom
+de	Zeile in Radialricht.	RowInRadialDir
+de	Spitz zulaufende Bohrung	Tapered hole
+de	Erster Offset	First Offset
+de	Gewindebohrtiefe	Tap depth
+de	Profilsenktiefe	Countersink depth
+de	Formgesenkt	Counterdrilled
+de	Aufmaß1	Thickness1
+de	Interner Durchmesser	Internal Diameter
+de	Von oben	From top
+de	Flächenverrundung	FaceFillet
+de	Feingewinde	Metric Thin Pitch
+de	Fläche schließen	CloseSurface
+de	Auszugsschräge	Draft
+de	Automatische Verrundung	AutoFillet
+de	Flächen-Offset	Surface offset
+de	Automatische Auszugsschräge	AutoDraft
+de	Standardgewinde	Metric Thick Pitch
+de	Schmaler_Modus	ThinMode
+de	Bodentyp	Bottom type
+de	Linksgewinde	Left-Threaded
+de	Standardtyp	Standard Type
+de	Aufmaßwert	Thickness_Value
+de	Durchmesser der Formsenkbohrung	Counterdrill diameter
+de	Drehrichtung	Rotation Side
+de	Bis zum letzten	Up To Last
+de	Profilsenkdurchmesser	Countersink diameter
+de	Bis Fläche	Up To Surface
+de	Fasenband	ChamferRibbon
+de	Aufmaß2	Thickness2
+de	Kein dickes Profil	No thick profile
+de	Mehrfachblock	Multipad
+de	Kein Standard	No Standard
+de	Kreisnummer	CircleNumber
+de	Profilgesenkt	Countersunk
+de	Variable Verrundung	VariableFillet
+de	Spitz zulaufender Winkel	Tapered angle
+de	Bohrungstyp	Hole type
+de	Anzahl in Richt2	NumberInDir2
+de	Getrimmt	Trimmed
+de	Bis Ebene	Up To Plane
+de	Aufmaß innen	Internal thickness
+de	Kein zusammengefügtes Ende	No merge end
+de	Spiegelung	Mirror
+de	Auszugsschräge - Subdomäne	DraftSubDomain
+de	Nut	Groove
+de	Min. Radius	MinRadius
+de	Rundungsradius	Round Radius
+de	Rippe	Rib
+de	Zusammengefügtes Ende	Merge end
+de	Tasche	Pocket
+de	Tiefe	Depth
+de	Bodenwinkel	Bottom angle
+de	Inneres Aufmaß	InsideThickness
+de	Versteifungsmodus	StiffenerMode
+de	Äußeres Aufmaß	OutsideThickness
+de	Flach	Flat
+de	Neutrale Faser	Neutral fiber
+de	Zweiter Offset	Second Offset
+de	Zweite Länge	Second Length
+de	Rechtsgewinde	Right-Threaded
+de	Einfache Bohrung	Simple hole
+de	Fase	Chamfer
+de	Sackloch	Blind
+de	Entfernen	Remove
+de	Aufmaß außen	External thickness
+de	Kreisabstand	CircleSpacing
+de	Zeile in Richt1	RowInDir1
+de	Bis zum nächsten	Up To Next
+de	Planeinsenkdurchmesser	Counterbore diameter
+de	Zeile in Winkelricht.	RowInAngularDir
+de	Von der Seite	From side
+de	Abstandslänge	ChordalLength
+de	Block	Pad
+de	Begrenzungstyp	Limit type
+de	Aufmaßfläche	ThickSurface
+de	Rechteckmuster	RectPattern
+de	Profilsenkbohrung	Countersunk hole
+de	Winkel der Formsenkbohrung	Counterdrill angle
+de	Keine neutrale Faser	No neutral fiber
+de	Gewindebohrdurchmesser	Tap diameter
+it	Matrice	Pattern
+it	Numero in dir. 1	NumberInDir1
+it	Primo limite	FirstLimit
+it	Prima lunghezza	First Length
+it	Numero angolare	AngularNumber
+it	Faccia limitata	LimitedFace
+it	Semplice	Simple
+it	Raggio del raccordo	Fillet Radius
+it	Zona di influenza	Setback Distance
+it	Superficie di cucitura	SewSurface
+it	Angolo rotazione	RotationAngle
+it	Guscio	Shell
+it	Dominio di estrusione	Extrusion domain
+it	Matrice circolare	CircPattern
+it	Interseca	Intersect
+it	Filettatura	Thread
+it	Taglio	Split
+it	A sede allargata	Counterbored
+it	Lato del maschio per filettare	Tap side
+it	Aggiungi	Add
+it	Descrizione della filettatura	Thread Description
+it	Foro a sede allargata	Counterbored hole
+it	Foro	Hole
+it	Distanza 1	Spacing1
+it	Scanalatura	Slot
+it	Foro a sede svasata allargata	Counterdrilled hole
+it	Deviazione_Max	Max_Deviation
+it	Geometria estratta	Extracted Geometry
+it	Secondo limite	SecondLimit
+it	Lembo su spigolo	EdgeRibbon
+it	Angolo iniziale	StartAngle
+it	In direzione 2	RowInDir2
+it	Sostituisci faccia	ReplaceFace
+it	Profondità a sede allargata	Counterbore depth
+it	Unisci estremità	MergeEnd
+it	Conico	Tapered
+it	Rapporto Conico	Conic_Ratio
+it	Elemento posizione	LocationElement
+it	Assembla	Assemble
+it	Raggio massimo	MaxRadius
+it	Lato filettatura	Thread side
+it	Filettato	Threaded
+it	Angolo a sede svasata	Countersink angle
+it	Raccordo con spigolo costante	ConstantEdgeFillet
+it	Distanza angolare	AngularSpacing
+it	Limite del foro	HoleLimit
+it	Raggio di curvatura	Curvature Radius
+it	Relimita	Trim
+it	Albero	Shaft
+it	Nervatura	Stiffener
+it	Angolo finale	EndAngle
+it	Raccordo su spigolo	EdgeFillet
+it	Profilo a spessore	Thick profile
+it	Tasca multipla	Multipocket
+it	Raccordo tritangente	TritangentFillet
+it	Solido	Solid
+it	Profondità a sede svasata allargata	Counterdrill depth
+it	Rimuovi faccia	RemoveFace
+it	Raccordo variabile su spigolo	VariableEdgeFillet
+it	Matrice personalizzata	UserPattern
+it	Sformo variabile	VariableDraft
+it	Distanza 2	Spacing2
+it	Fibra neutra	NeutralFiber
+it	Fondo a V	V-Bottom
+it	In direzione radiale	RowInRadialDir
+it	Foro conico	Tapered hole
+it	Primo offset	First Offset
+it	Profondità del maschio per filettare	Tap depth
+it	Profondità a sede svasata	Countersink depth
+it	A sede svasata allargata	Counterdrilled
+it	Spessore 1	Thickness1
+it	Diametro interno	Internal Diameter
+it	Dalla parte superiore	From top
+it	Raccordo su faccia	FaceFillet
+it	Metrico passo fine	Metric Thin Pitch
+it	Superficie di chiusura	CloseSurface
+it	Sformo	Draft
+it	Raccordo automatico	AutoFillet
+it	Offset di superficie	Surface offset
+it	SformoAutomatico	AutoDraft
+it	Metrico passo grosso	Metric Thick Pitch
+it	Modalità sottile	ThinMode
+it	Tipo di fondo	Bottom type
+it	Filettatura sinistrorsa	Left-Threaded
+it	Tipo standard	Standard Type
+it	Valore_Spessore	Thickness_Value
+it	Diametro a sede svasata allargata	Counterdrill diameter
+it	Lato di rotazione	Rotation Side
+it	Fino all'ultimo elemento	Up To Last
+it	Diametro della sede svasata	Countersink diameter
+it	Fino alla superficie	Up To Surface
+it	Lembo smussato	ChamferRibbon
+it	Spessore 2	Thickness2
+it	Nessun profilo a spessore	No thick profile
+it	Prisma multiplo	Multipad
+it	Nessuno standard	No Standard
+it	Numero circolare	CircleNumber
+it	A sede svasata	Countersunk
+it	Raccordo variabile	VariableFillet
+it	Angolo conico	Tapered angle
+it	Tipo di foro	Hole type
+it	Numero in dir. 2	NumberInDir2
+it	Relimitato	Trimmed
+it	Limite	Limit
+it	Fino al piano	Up To Plane
+it	Spessore interno	Internal thickness
+it	Nessuna unione di estremità	No merge end
+it	Specchio	Mirror
+it	Dominio secondario dello sformo	DraftSubDomain
+it	Linguetta	Groove
+it	Raggio minimo	MinRadius
+it	Raggio arrotondato	Round Radius
+it	Costa	Rib
+it	Tasca	Pocket
+it	Profondità	Depth
+it	Angolo inferiore	Bottom angle
+it	Modalità nervatura	StiffenerMode
+it	Spessore esterno	OutsideThickness
+it	Piatto	Flat
+it	Secondo offset	Second Offset
+it	Seconda lunghezza	Second Length
+it	Filettatura destrorsa	Right-Threaded
+it	Foro semplice	Simple hole
+it	Smusso	Chamfer
+it	Cieco	Blind
+it	Rimuovi	Remove
+it	Distanza circolare	CircleSpacing
+it	In direzione 1	RowInDir1
+it	Fino al prossimo elemento	Up To Next
+it	Diametro a sede allargata	Counterbore diameter
+it	In direzione angolare	RowInAngularDir
+it	Dal lato	From side
+it	Prisma	Pad
+it	Tipo di limite	Limit type
+it	Superficie con spessore	ThickSurface
+it	Matrice rettangolare	RectPattern
+it	Foro a sede svasata	Countersunk hole
+it	Angolo a sede svasata allargata	Counterdrill angle
+it	Nessuna fibra neutra	No neutral fiber
+it	Diametro del maschio per filettare	Tap diameter
+ja	ﾊﾟﾀｰﾝ	Pattern
+ja	方向1の数	NumberInDir1
+ja	最初の境界	FirstLimit
+ja	最初の長さ	First Length
+ja	角度番号	AngularNumber
+ja	境界ﾌｪｰｽ	LimitedFace
+ja	単純	Simple
+ja	ﾌｨﾚｯﾄ半径	Fillet Radius
+ja	ｾｯﾄﾊﾞｯｸ距離	Setback Distance
+ja	ｿｰ ｻｰﾌｪｽ	SewSurface
+ja	回転角度	RotationAngle
+ja	ｼｪﾙ	Shell
+ja	押し出しﾄﾞﾒｲﾝ	Extrusion domain
+ja	円形ﾊﾟﾀｰﾝ	CircPattern
+ja	積	Intersect
+ja	ねじ切り	Thread
+ja	座ぐり	Counterbored
+ja	ﾀｯﾌﾟ側面	Tap side
+ja	和	Add
+ja	ねじの呼び	Thread Description
+ja	座ぐり穴	Counterbored hole
+ja	穴	Hole
+ja	間隔1	Spacing1
+ja	ｽﾛｯﾄ	Slot
+ja	皿もみ(ﾄﾞﾘﾙ)穴	Counterdrilled hole
+ja	最大変位	Max_Deviation
+ja	抽出形状	Extracted Geometry
+ja	第2の境界	SecondLimit
+ja	ｴｯｼﾞ ﾘﾎﾞﾝ	EdgeRibbon
+ja	開始角度	StartAngle
+ja	方向2の列	RowInDir2
+ja	ﾌｪｰｽの置き換え	ReplaceFace
+ja	座ぐり深さ	Counterbore depth
+ja	ﾏｰｼﾞ終了	MergeEnd
+ja	ﾃｰﾊﾟ	Tapered
+ja	円錐の比率	Conic_Ratio
+ja	ｱｾﾝﾌﾞﾙ	Assemble
+ja	最大半径	MaxRadius
+ja	ねじ切り側面	Thread side
+ja	皿穴角度	Countersink angle
+ja	一定ｴｯｼﾞ ﾌｨﾚｯﾄ	ConstantEdgeFillet
+ja	角度間隔	AngularSpacing
+ja	穴の境界	HoleLimit
+ja	曲率半径	Curvature Radius
+ja	ｼｬﾌﾄ	Shaft
+ja	補強材	Stiffener
+ja	終了角度	EndAngle
+ja	ｴｯｼﾞ ﾌｨﾚｯﾄ	EdgeFillet
+ja	厚みﾌﾟﾛﾌｧｲﾙ	Thick profile
+ja	ﾏﾙﾁﾎﾟｹｯﾄ	Multipocket
+ja	3接ﾌｨﾚｯﾄ	TritangentFillet
+ja	ｿﾘｯﾄﾞ	Solid
+ja	皿もみ(ﾄﾞﾘﾙ)深さ	Counterdrill depth
+ja	ﾌｪｰｽの除去	RemoveFace
+ja	徐変ｴｯｼﾞ ﾌｨﾚｯﾄ	VariableEdgeFillet
+ja	ﾕｰｻﾞｰ ﾊﾟﾀｰﾝ	UserPattern
+ja	徐変ﾄﾞﾗﾌﾄ	VariableDraft
+ja	間隔2	Spacing2
+ja	基準ﾌｧｲﾊﾞ	NeutralFiber
+ja	V字形ﾎﾞﾄﾑ	V-Bottom
+ja	半径方向の列	RowInRadialDir
+ja	ﾃｰﾊﾟ穴	Tapered hole
+ja	最初のｵﾌｾｯﾄ	First Offset
+ja	ﾀｯﾌﾟ深さ	Tap depth
+ja	皿穴深さ	Countersink depth
+ja	皿もみ(ﾄﾞﾘﾙ)	Counterdrilled
+ja	厚み1	Thickness1
+ja	内部直径	Internal Diameter
+ja	ﾄｯﾌﾟから	From top
+ja	ﾌｪｰｽ ﾌｨﾚｯﾄ	FaceFillet
+ja	ﾒｰﾄﾙ細目ねじ	Metric Thin Pitch
+ja	ｸﾛｰｽﾞ ｻｰﾌｪｽ	CloseSurface
+ja	ﾄﾞﾗﾌﾄ	Draft
+ja	自動ﾌｨﾚｯﾄ	AutoFillet
+ja	ｻｰﾌｪｽ ｵﾌｾｯﾄ	Surface offset
+ja	自動ﾄﾞﾗﾌﾄ	AutoDraft
+ja	ﾒｰﾄﾙ並目ねじ	Metric Thick Pitch
+ja	ﾎﾞﾄﾑ ﾀｲﾌﾟ	Bottom type
+ja	左ねじ切り	Left-Threaded
+ja	標準ﾀｲﾌﾟ	Standard Type
+ja	厚みの値	Thickness_Value
+ja	皿もみ(ﾄﾞﾘﾙ)直径	Counterdrill diameter
+ja	回転ｻｲﾄﾞ	Rotation Side
+ja	最後まで	Up To Last
+ja	皿穴直径	Countersink diameter
+ja	ｻｰﾌｪｽまで	Up To Surface
+ja	面取りﾘﾎﾞﾝ	ChamferRibbon
+ja	厚み2	Thickness2
+ja	厚みﾌﾟﾛﾌｧｲﾙなし	No thick profile
+ja	ﾏﾙﾁﾊﾟｯﾄﾞ	Multipad
+ja	標準なし	No Standard
+ja	円番号	CircleNumber
+ja	皿穴	Countersunk
+ja	徐変ﾌｨﾚｯﾄ	VariableFillet
+ja	ﾃｰﾊﾟ角度	Tapered angle
+ja	穴ﾀｲﾌﾟ	Hole type
+ja	方向2の数	NumberInDir2
+ja	平面まで	Up To Plane
+ja	内部残し代	Internal thickness
+ja	ﾏｰｼﾞ終了なし	No merge end
+ja	ﾐﾗｰﾘﾝｸﾞ	Mirror
+ja	ﾄﾞﾗﾌﾄ ｻﾌﾞﾄﾞﾒｲﾝ	DraftSubDomain
+ja	溝	Groove
+ja	最小半径	MinRadius
+ja	ﾗｳﾝﾄﾞ半径	Round Radius
+ja	ﾘﾌﾞ	Rib
+ja	ﾎﾟｹｯﾄ	Pocket
+ja	深さ	Depth
+ja	ﾎﾞﾄﾑ角度	Bottom angle
+ja	内側の厚み	InsideThickness
+ja	外側の厚み	OutsideThickness
+ja	平ら	Flat
+ja	2番目のｵﾌｾｯﾄ	Second Offset
+ja	2番目の長さ	Second Length
+ja	右ねじ切り	Right-Threaded
+ja	単純穴	Simple hole
+ja	面取り	Chamfer
+ja	ﾌﾞﾗｲﾝﾄﾞ	Blind
+ja	差	Remove
+ja	外部残し代	External thickness
+ja	円間隔	CircleSpacing
+ja	方向1の列	RowInDir1
+ja	次まで	Up To Next
+ja	座ぐり直径	Counterbore diameter
+ja	角度方向の列	RowInAngularDir
+ja	側面から	From side
+ja	弦の長さ	ChordalLength
+ja	ﾊﾟｯﾄﾞ	Pad
+ja	境界ﾀｲﾌﾟ	Limit type
+ja	厚みｻｰﾌｪｽ	ThickSurface
+ja	長方形ﾊﾟﾀｰﾝ	RectPattern
+ja	皿もみ(ﾄﾞﾘﾙ)角度	Counterdrill angle
+ja	基準ﾌｧｲﾊﾞなし	No neutral fiber
+ja	ﾀｯﾌﾟ直径	Tap diameter
+ko	패턴	Pattern
+ko	첫 번째 길이	First Length
+ko	단순	Simple
+ko	필렛 반지름	Fillet Radius
+ko	세트백 거리	Setback Distance
+ko	쉘	Shell
+ko	돌출 도메인	Extrusion domain
+ko	스레드	Thread
+ko	탭측	Tap side
+ko	추가	Add
+ko	스레드 설명	Thread Description
+ko	Counterbored 홀(Hole)	Counterbored hole
+ko	홀(Hole)	Hole
+ko	슬롯	Slot
+ko	Counterdrilled 홀(Hole)	Counterdrilled hole
+ko	추출 지오메트리	Extracted Geometry
+ko	Counterbore 깊이	Counterbore depth
+ko	어셈블	Assemble
+ko	스레드 측	Thread side
+ko	Countersink 각도	Countersink angle
+ko	곡률 반지름	Curvature Radius
+ko	샤프트	Shaft
+ko	두꺼운 프로파일	Thick profile
+ko	멀티포켓	Multipocket
+ko	솔리드	Solid
+ko	Counterdrill 깊이	Counterdrill depth
+ko	V-밑면	V-Bottom
+ko	Tapered 홀(Hole)	Tapered hole
+ko	첫 번째 오프셋	First Offset
+ko	탭 깊이	Tap depth
+ko	Countersink 깊이	Countersink depth
+ko	내부 지름	Internal Diameter
+ko	상단으로부터	From top
+ko	미터법 얇은 피치	Metric Thin Pitch
+ko	도면	Draft
+ko	자동 필렛	AutoFillet
+ko	서피스 오프셋	Surface offset
+ko	자동 도면	AutoDraft
+ko	미터법 두꺼운 피치	Metric Thick Pitch
+ko	밑면 유형	Bottom type
+ko	왼쪽 스레드	Left-Threaded
+ko	표준 유형	Standard Type
+ko	Counterdrill 지름	Counterdrill diameter
+ko	회전 측면	Rotation Side
+ko	마지막까지	Up To Last
+ko	Countersink 지름	Countersink diameter
+ko	서피스까지	Up To Surface
+ko	두꺼운 프로파일 없음	No thick profile
+ko	멀티패드	Multipad
+ko	표준 없음	No Standard
+ko	Tapered 각도	Tapered angle
+ko	홀(Hole) 유형	Hole type
+ko	잘림	Trimmed
+ko	한계	Limit
+ko	평면까지	Up To Plane
+ko	내부 두께	Internal thickness
+ko	끝 병합 없음	No merge end
+ko	미러	Mirror
+ko	홈	Groove
+ko	반올림 반지름	Round Radius
+ko	립	Rib
+ko	끝 병합	Merge end
+ko	포켓	Pocket
+ko	깊이	Depth
+ko	밑면 각도	Bottom angle
+ko	평면	Flat
+ko	두 번째 오프셋	Second Offset
+ko	두 번째 길이	Second Length
+ko	오른쪽 스레드	Right-Threaded
+ko	단순 홀(Hole)	Simple hole
+ko	챔퍼	Chamfer
+ko	블라인드	Blind
+ko	제거	Remove
+ko	외부 두께	External thickness
+ko	다음까지	Up To Next
+ko	Counterbore 지름	Counterbore diameter
+ko	측면으로부터	From side
+ko	패드	Pad
+ko	한계 유형	Limit type
+ko	Countersunk 홀(Hole)	Countersunk hole
+ko	Counterdrill 각도	Counterdrill angle
+ko	Neutral fiber 없음	No neutral fiber
+ko	탭 지름	Tap diameter
+ru	Шаблон	Pattern
+ru	Нумерация в первом направлении	NumberInDir1
+ru	Первый предел	FirstLimit
+ru	Первая длина	First Length
+ru	Номер угла	AngularNumber
+ru	Ограниченная грань	LimitedFace
+ru	Простое	Simple
+ru	Радиус скругления	Fillet Radius
+ru	Расстояние отступа	Setback Distance
+ru	Поверхность вшивания	SewSurface
+ru	Угол поворота	RotationAngle
+ru	Оболочка	Shell
+ru	Область выдавливания	Extrusion domain
+ru	Круговой шаблон	CircPattern
+ru	Резьба	Thread
+ru	Ценкованное	Counterbored
+ru	Сторона резьбы	Tap side
+ru	Добавление	Add
+ru	Определение наружной резьбы	Thread Description
+ru	Цекованное отверстие	Counterbored hole
+ru	Отверстие	Hole
+ru	Интервал 1	Spacing1
+ru	Паз	Slot
+ru	Рассверленное отверстие	Counterdrilled hole
+ru	Извлеченная геометрия	Extracted Geometry
+ru	Второй предел	SecondLimit
+ru	Лента кромки	EdgeRibbon
+ru	Начальный угол	StartAngle
+ru	Ряд во втором направлении	RowInDir2
+ru	Замена грани	ReplaceFace
+ru	Глубина цековки	Counterbore depth
+ru	Соединить концы	MergeEnd
+ru	Коническое	Tapered
+ru	Элемент положения	LocationElement
+ru	Сборка	Assemble
+ru	Максимальный радиус	MaxRadius
+ru	С резьбой	Threaded
+ru	Угол зенковки	Countersink angle
+ru	Постоянное скругление кромки	ConstantEdgeFillet
+ru	Угловой интервал	AngularSpacing
+ru	Предел отверстия	HoleLimit
+ru	Радиус кривизны	Curvature Radius
+ru	Тело вращения	Shaft
+ru	Элемент жесткости	Stiffener
+ru	Конечный угол	EndAngle
+ru	Скругление кромки	EdgeFillet
+ru	Увеличение толщины профиля	Thick profile
+ru	Несколько полостей	Multipocket
+ru	Скругление с тройным касанием	TritangentFillet
+ru	Твердотельный элемент	Solid
+ru	Глубина рассверливания	Counterdrill depth
+ru	Удаление грани	RemoveFace
+ru	Переменное скругление кромки	VariableEdgeFillet
+ru	Пользовательский шаблон	UserPattern
+ru	Переменный уклон	VariableDraft
+ru	Интервал 2	Spacing2
+ru	Нейтральный слой	NeutralFiber
+ru	V-образное	V-Bottom
+ru	Ряд в радиальном направлении	RowInRadialDir
+ru	Коническое отверстие	Tapered hole
+ru	Первое смещение	First Offset
+ru	Глубина резьбы	Tap depth
+ru	Глубина зенковки	Countersink depth
+ru	Рассверленное	Counterdrilled
+ru	Толщина 1	Thickness1
+ru	Внутренний диаметр	Internal Diameter
+ru	От верха	From top
+ru	Скругление грани	FaceFillet
+ru	Метрический шаг тонкой резьбы	Metric Thin Pitch
+ru	Замкнутая поверхность	CloseSurface
+ru	Уклон	Draft
+ru	Автоматическое скругление	AutoFillet
+ru	Смещение поверхности	Surface offset
+ru	Автоматический уклон	AutoDraft
+ru	Метрический шаг крупной резьбы	Metric Thick Pitch
+ru	Тонкий режим	ThinMode
+ru	Тип дна	Bottom type
+ru	С левой резьбой	Left-Threaded
+ru	Тип стандарта	Standard Type
+ru	Диаметр рассверливания	Counterdrill diameter
+ru	Сторона вращения	Rotation Side
+ru	До последнего	Up To Last
+ru	Тонкая толщина1	ThickThin1
+ru	Диаметр зенковки	Countersink diameter
+ru	До поверхности	Up To Surface
+ru	Лента фаски	ChamferRibbon
+ru	Толщина 2	Thickness2
+ru	Без увеличения толщины профиля	No thick profile
+ru	Несколько призм	Multipad
+ru	Без стандарта	No Standard
+ru	Номер окружности	CircleNumber
+ru	Зенкованное	Countersunk
+ru	Переменное скругление	VariableFillet
+ru	Угол конуса	Tapered angle
+ru	Тип отверстия	Hole type
+ru	Нумерация во втором направлении	NumberInDir2
+ru	Обрезанное	Trimmed
+ru	Предел	Limit
+ru	До плоскости	Up To Plane
+ru	Толщина во внутреннем направлении	Internal thickness
+ru	Без соединения концов	No merge end
+ru	Зеркало	Mirror
+ru	Подобласть уклона	DraftSubDomain
+ru	Проточка	Groove
+ru	Минимальный радиус	MinRadius
+ru	Радиус круга	Round Radius
+ru	Ребро	Rib
+ru	Соединение концов	Merge end
+ru	Полость	Pocket
+ru	Глубина	Depth
+ru	Угол дна	Bottom angle
+ru	Внутренняя толщина	InsideThickness
+ru	Режим элемента жесткости	StiffenerMode
+ru	Наружняя толщина	OutsideThickness
+ru	Плоское	Flat
+ru	Второе смещение	Second Offset
+ru	Вторая длина	Second Length
+ru	С правой резьбой	Right-Threaded
+ru	Простое отверстие	Simple hole
+ru	Фаска	Chamfer
+ru	Глухое	Blind
+ru	Удаление	Remove
+ru	Толщина в наружном направлении	External thickness
+ru	Расстояние окружности	CircleSpacing
+ru	Ряд в первом направлении	RowInDir1
+ru	До следующего	Up To Next
+ru	Диаметр цековки	Counterbore diameter
+ru	Ряд в угловом направлении	RowInAngularDir
+ru	От стороны	From side
+ru	Призма	Pad
+ru	Тип предела	Limit type
+ru	Придание толщины поверхности	ThickSurface
+ru	Прямоугольный шаблон	RectPattern
+ru	Зенкованное отверстие	Countersunk hole
+ru	Угол рассверливания	Counterdrill angle
+ru	Без нейтрального слоя	No neutral fiber
+ru	Диаметр резьбы	Tap diameter
+ru	Тонкая толщина2	ThickThin2
+zh	阵列	Pattern
+zh	目录数字 1	NumberInDir1
+zh	第一限制	FirstLimit
+zh	第一长度	First Length
+zh	角编号	AngularNumber
+zh	限制面	LimitedFace
+zh	简单	Simple
+zh	圆角半径	Fillet Radius
+zh	后退距离	Setback Distance
+zh	缝合曲面	SewSurface
+zh	旋转角度	RotationAngle
+zh	盒体	Shell
+zh	拉伸域	Extrusion domain
+zh	圆形阵列	CircPattern
+zh	螺纹	Thread
+zh	沉头孔	Counterbored
+zh	内螺纹面	Tap side
+zh	添加	Add
+zh	外螺纹描述	Thread Description
+zh	孔	Hole
+zh	间距 1	Spacing1
+zh	开槽	Slot
+zh	倒钻孔	Counterdrilled hole
+zh	最大_偏差	Max_Deviation
+zh	已提取的几何图形	Extracted Geometry
+zh	第二限制	SecondLimit
+zh	边筋	EdgeRibbon
+zh	起始角度	StartAngle
+zh	目录行 2	RowInDir2
+zh	替换面	ReplaceFace
+zh	沉头孔深度	Counterbore depth
+zh	合并末端	MergeEnd
+zh	锥形孔	Tapered
+zh	二次曲线曲率	Conic_Ratio
+zh	位置元素	LocationElement
+zh	装配	Assemble
+zh	最大半径	MaxRadius
+zh	螺纹面	Thread side
+zh	螺纹孔	Threaded
+zh	埋头孔角度	Countersink angle
+zh	固定倒圆角	ConstantEdgeFillet
+zh	角度间距	AngularSpacing
+zh	孔限制	HoleLimit
+zh	曲率半径	Curvature Radius
+zh	旋转体	Shaft
+zh	加强肋	Stiffener
+zh	终止角度	EndAngle
+zh	倒圆角	EdgeFillet
+zh	厚轮廓	Thick profile
+zh	多凹槽	Multipocket
+zh	三切线内圆角	TritangentFillet
+zh	实体	Solid
+zh	倒钻孔深度	Counterdrill depth
+zh	移除面	RemoveFace
+zh	可用边线内圆角	VariableEdgeFillet
+zh	用户阵列	UserPattern
+zh	可变拔模	VariableDraft
+zh	间距 2	Spacing2
+zh	中性边界	NeutralFiber
+zh	V 形底	V-Bottom
+zh	半径目录行	RowInRadialDir
+zh	第一偏移	First Offset
+zh	内螺纹深度	Tap depth
+zh	埋头孔深度	Countersink depth
+zh	厚度 1	Thickness1
+zh	内径	Internal Diameter
+zh	自顶部	From top
+zh	平面圆角	FaceFillet
+zh	公制细牙螺纹	Metric Thin Pitch
+zh	封闭曲面	CloseSurface
+zh	拔模	Draft
+zh	自动圆角	AutoFillet
+zh	曲面偏移	Surface offset
+zh	自动拔模	AutoDraft
+zh	公制粗牙螺纹	Metric Thick Pitch
+zh	薄模式	ThinMode
+zh	底部类型	Bottom type
+zh	左旋螺纹	Left-Threaded
+zh	标准类型	Standard Type
+zh	厚度值	Thickness_Value
+zh	倒钻孔直径	Counterdrill diameter
+zh	旋转侧面	Rotation Side
+zh	直到最后	Up To Last
+zh	厚薄 1	ThickThin1
+zh	埋头孔直径	Countersink diameter
+zh	直到曲面	Up To Surface
+zh	倒角色带	ChamferRibbon
+zh	厚度 2	Thickness2
+zh	非厚轮廓	No thick profile
+zh	多凸台	Multipad
+zh	非标准螺纹	No Standard
+zh	圆编号	CircleNumber
+zh	埋头孔	Countersunk
+zh	可变圆角	VariableFillet
+zh	锥形孔角度	Tapered angle
+zh	孔类型	Hole type
+zh	目录数字 2	NumberInDir2
+zh	已修剪	Trimmed
+zh	限制	Limit
+zh	直到平面	Up To Plane
+zh	内部厚度	Internal thickness
+zh	非合并末端	No merge end
+zh	镜像	Mirror
+zh	拔模子域	DraftSubDomain
+zh	旋转槽	Groove
+zh	最小半径	MinRadius
+zh	圆半径	Round Radius
+zh	肋	Rib
+zh	凹槽	Pocket
+zh	深度	Depth
+zh	底部角度	Bottom angle
+zh	加强肋模式	StiffenerMode
+zh	外部厚度	OutsideThickness
+zh	公寓	Flat
+zh	第二偏移	Second Offset
+zh	第二长度	Second Length
+zh	右旋螺纹	Right-Threaded
+zh	简单孔	Simple hole
+zh	倒角	Chamfer
+zh	盲孔	Blind
+zh	移除	Remove
+zh	圆间距	CircleSpacing
+zh	目录行 1	RowInDir1
+zh	直到下一个	Up To Next
+zh	沉头孔直径	Counterbore diameter
+zh	角度目录行	RowInAngularDir
+zh	自侧面	From side
+zh	弦长	ChordalLength
+zh	凸台	Pad
+zh	限制类型	Limit type
+zh	加厚曲面	ThickSurface
+zh	矩形阵列	RectPattern
+zh	倒钻孔角度	Counterdrill angle
+zh	非中性边界	No neutral fiber
+zh	内螺纹直径	Tap diameter
+zh	厚薄 2	ThickThin2
+fr	Plan XY	XY Plane
+fr	Repère absolu	Absolute Axis System
+fr	Plan YZ	YZ Plane
+fr	Repère non orthogonal	Not orthogonal axis system
+fr	Origine	Origin
+fr	Plan ZX	ZX Plane
+fr	Repère	Axis System
+de	XY-Ebene	XY Plane
+de	Absolutes Achsensystem	Absolute Axis System
+de	YZ-Ebene	YZ Plane
+de	Kein rechtwinkliges Achsensystem	Not orthogonal axis system
+de	Ursprung	Origin
+de	ZX-Ebene	ZX Plane
+de	Achsensystem	Axis System
+it	Piano XY	XY Plane
+it	Sistema di assi assoluto	Absolute Axis System
+it	Piano YZ	YZ Plane
+it	Sistema di assi non ortogonale	Not orthogonal axis system
+it	Origine	Origin
+it	Piano ZX	ZX Plane
+it	Sistema di assi	Axis System
+ja	XY平面	XY Plane
+ja	絶対座標系	Absolute Axis System
+ja	YZ平面	YZ Plane
+ja	非直交座標系	Not orthogonal axis system
+ja	原点	Origin
+ja	ZX平面	ZX Plane
+ja	座標系	Axis System
+ko	XY면	XY Plane
+ko	절대 좌표계	Absolute Axis System
+ko	YZ면	YZ Plane
+ko	직교 좌표계가 아님	Not orthogonal axis system
+ko	Y축	Y Axis
+ko	원점	Origin
+ko	ZX면	ZX Plane
+ko	좌표계	Axis System
+ru	Плоскость XY	XY Plane
+ru	Абсолютная система координат	Absolute Axis System
+ru	Плоскость YZ	YZ Plane
+ru	Неортогональная система координат	Not orthogonal axis system
+ru	Начало координат	Origin
+ru	Плоскость ZX	ZX Plane
+ru	Система координат	Axis System
+zh	XY 平面	XY Plane
+zh	绝对轴系	Absolute Axis System
+zh	YZ 平面	YZ Plane
+zh	不是正交轴系	Not orthogonal axis system
+zh	原点	Origin
+zh	ZX 平面	ZX Plane
+zh	轴系	Axis System
+fr	Vitesse de convergence	Convergence Speed
+fr	Commentaire sur le but	Comment Upon Goal
+fr	Changement relatif de l'objectif	Relative Objective Change
+fr	Relevé des calculs	Optimization log
+fr	Gradient sans contrainte	Gradient Algorithm Without Constraint
+fr	Paramètre libre	Optimization Free Parameter
+fr	Algorithme	Algorithm
+fr	Limite supérieure	Upper Bound
+fr	Liste des paramètres libres	List of free parameters
+fr	Est satisfaite	Is Satisfied
+fr	Incrément	Step
+fr	Changement relatif des contraintes	Relative Constraint Change
+fr	Priorité	Priority
+fr	Changement absolu de l'objectif	Absolute Objective Change
+fr	Ensemble de composants optimisation	Set Of Optimization Components
+fr	Liste des contraintes	List Of Constraints
+fr	Composant optimisation quelconque	Optimization Component
+fr	Algorithme de plan d'expériences	DOE Algorithm
+fr	Liste des composants optimisation	List Of Optimization Components
+fr	Gradient avec contrainte(s)	Gradient Algorithm With Constraint(s)
+fr	Valeur cible	Target Value
+fr	Paramètre	Parameter
+fr	Satisfaction de contraintes	Constraints Satisfaction
+fr	But d'optimisation	Optimization Goal
+fr	Fenetre de calcul des changements	Stop Window Change
+fr	Gestion des calculs	Computations Management
+fr	Commentaire sur le problème	Comment Upon Problem
+fr	Optimisation	Optimization
+fr	Contrainte d'optimisation	Optimization Constraint
+fr	Nombre maximum de mises à jour	Maximum number of updates
+fr	Liste des buts	List Of Goals
+fr	Problème d'optimisation	Optimization Problem
+fr	Recuit Simulé	Simulated Annealing Algorithm
+fr	Limite inférieure	Lower Bound
+fr	Critère d'arrêt	Stopping Criterion
+fr	Plan Complet	Full Design Of Experiments
+fr	Algorithme de PEO	PEO Algorithm
+fr	Problème	Problem
+fr	Algorithme d'optimisation	Optimization Algorithm
+fr	Durée maximale	Maximum Time
+fr	Valeur	Value
+fr	Changement absolu des contraintes	Absolute Constraint Change
+fr	Changement des variables	Absolute Variable Change
+de	Konvergenzgeschwindigkeit	Convergence Speed
+de	Kommentar zum Ziel	Comment Upon Goal
+de	Relative objektive Änderung	Relative Objective Change
+de	Optimierungsprotokoll	Optimization log
+de	Typ	Type
+de	Liste der Parameterstufen	List of parameters levels
+de	Optimierung - freier Parameter	Optimization Free Parameter
+de	Algorithmus	Algorithm
+de	Obergrenze	Upper Bound
+de	Liste der freien Parameter	List of free parameters
+de	Ist erfüllt	Is Satisfied
+de	Schritt	Step
+de	Relative Bedingungsänderung	Relative Constraint Change
+de	Priorität	Priority
+de	Absolute objektive Änderung	Absolute Objective Change
+de	Set mit Optimierungskomponenten	Set Of Optimization Components
+de	Liste der Bedingungen	List Of Constraints
+de	Optimierungskomponente	Optimization Component
+de	DOE-Algorithmus	DOE Algorithm
+de	Liste der Optimierungskomponenten	List Of Optimization Components
+de	Zielwert	Target Value
+de	Bedingungserfüllung	Constraints Satisfaction
+de	Optimierungsziel	Optimization Goal
+de	Fensteränderung stoppen	Stop Window Change
+de	Berechnungsverwaltung	Computations Management
+de	Kommentar zum Problem	Comment Upon Problem
+de	Optimierung	Optimization
+de	Optimierungsbedingung	Optimization Constraint
+de	Maximale Anzahl Aktualisierungen	Maximum number of updates
+de	Liste der Ziele	List Of Goals
+de	Optimierungsproblem	Optimization Problem
+de	Visualisierungsmarkierung aktualisieren	Update visualization flag
+de	Abstand	Distance
+de	Algorithmus für simuliertes Ausglühen	Simulated Annealing Algorithm
+de	Untergrenze	Lower Bound
+de	Stoppbedingung	Stopping Criterion
+de	Vollständige Erstellung von Experimenten	Full Design Of Experiments
+de	PEO-Algorithmus	PEO Algorithm
+de	Optimierungsalgorithmus	Optimization Algorithm
+de	Maximale Zeit	Maximum Time
+de	Wert	Value
+de	Absolute Bedingungsänderung	Absolute Constraint Change
+de	Absolute variable Änderung	Absolute Variable Change
+it	Velocità di convergenza	Convergence Speed
+it	Commento	Comment Upon Goal
+it	Modifica obiettivo relativa	Relative Objective Change
+it	Registrazione dell'ottimizzazione	Optimization log
+it	Algoritmo gradiente senza vincolo	Gradient Algorithm Without Constraint
+it	Tipo	Type
+it	Elenco dei livelli di parametri	List of parameters levels
+it	Parametro libero di ottimizzazione	Optimization Free Parameter
+it	Algoritmo	Algorithm
+it	Limite superiore	Upper Bound
+it	Elenco dei parametri liberi	List of free parameters
+it	Soddisfatto	Is Satisfied
+it	Modifica vincolo relativa	Relative Constraint Change
+it	Priorità	Priority
+it	Modifica obiettivo assoluta	Absolute Objective Change
+it	Gruppo di componenti di ottimizzazione	Set Of Optimization Components
+it	Elenco di vincoli	List Of Constraints
+it	Componente di ottimizzazione	Optimization Component
+it	Algoritmo DOE	DOE Algorithm
+it	Elenco di componenti di ottimizzazione	List Of Optimization Components
+it	Algoritmo gradiente con vincoli	Gradient Algorithm With Constraint(s)
+it	Valore di destinazione	Target Value
+it	Parametro	Parameter
+it	Vincoli soddisfatti	Constraints Satisfaction
+it	Scopo dell'ottimizzazione	Optimization Goal
+it	Interrompi modifica finestra	Stop Window Change
+it	Gestione dei calcoli	Computations Management
+it	Ottimizzazione	Optimization
+it	Vincolo di ottimizzazione	Optimization Constraint
+it	Numero massimo di aggiornamenti	Maximum number of updates
+it	Elenco di scopi	List Of Goals
+it	Problema di ottimizzazione	Optimization Problem
+it	Aggiorna flag di visualizzazione	Update visualization flag
+it	Distanza	Distance
+it	Algoritmo di annealing simulato	Simulated Annealing Algorithm
+it	Limite inferiore	Lower Bound
+it	Criterio di arresto	Stopping Criterion
+it	DOE (Design Of Experiments) completo	Full Design Of Experiments
+it	Algoritmo PEO	PEO Algorithm
+it	Problema	Problem
+it	Algoritmo di ottimizzazione	Optimization Algorithm
+it	Tempo massimo	Maximum Time
+it	Valore	Value
+it	Modifica vincolo assoluta	Absolute Constraint Change
+it	Modifica variabile assoluta	Absolute Variable Change
+ja	収束速度	Convergence Speed
+ja	目標のｺﾒﾝﾄ	Comment Upon Goal
+ja	相対目標を変更	Relative Objective Change
+ja	最適化ﾛｸﾞ	Optimization log
+ja	拘束のない勾配ｱﾙｺﾞﾘｽﾞﾑ	Gradient Algorithm Without Constraint
+ja	ﾀｲﾌﾟ	Type
+ja	ﾊﾟﾗﾒｰﾀのﾘｽﾄのﾚﾍﾞﾙ	List of parameters levels
+ja	最適化の任意ﾊﾟﾗﾒｰﾀ	Optimization Free Parameter
+ja	ｱﾙｺﾞﾘｽﾞﾑ	Algorithm
+ja	上限	Upper Bound
+ja	任意ﾊﾟﾗﾒｰﾀのﾘｽﾄ	List of free parameters
+ja	満足する	Is Satisfied
+ja	ｽﾃｯﾌﾟ	Step
+ja	相対拘束を変更	Relative Constraint Change
+ja	優先度	Priority
+ja	絶対目標を変更	Absolute Objective Change
+ja	最適化構成要素のｾｯﾄ	Set Of Optimization Components
+ja	拘束のﾘｽﾄ	List Of Constraints
+ja	最適化構成要素	Optimization Component
+ja	DOE ｱﾙｺﾞﾘｽﾞﾑ	DOE Algorithm
+ja	最適化構成要素のﾘｽﾄ	List Of Optimization Components
+ja	拘束のある勾配ｱﾙｺﾞﾘｽﾞﾑ	Gradient Algorithm With Constraint(s)
+ja	目標値	Target Value
+ja	ﾊﾟﾗﾒｰﾀ	Parameter
+ja	拘束条件適合	Constraints Satisfaction
+ja	最適化目標	Optimization Goal
+ja	ｳｨﾝﾄﾞｳの変更を停止	Stop Window Change
+ja	計算管理	Computations Management
+ja	問題のｺﾒﾝﾄ	Comment Upon Problem
+ja	最適化	Optimization
+ja	最適化拘束	Optimization Constraint
+ja	更新の最大数	Maximum number of updates
+ja	目標のﾘｽﾄ	List Of Goals
+ja	最適化問題	Optimization Problem
+ja	表示ﾌﾗｸﾞを更新	Update visualization flag
+ja	距離	Distance
+ja	ｼﾐｭﾚｰﾃｯﾄﾞ ｱﾆｰﾘﾝｸﾞ ｱﾙｺﾞﾘｽﾞﾑ	Simulated Annealing Algorithm
+ja	下限	Lower Bound
+ja	停止条件	Stopping Criterion
+ja	実験のﾌﾙ設計	Full Design Of Experiments
+ja	PEO ｱﾙｺﾞﾘｽﾞﾑ	PEO Algorithm
+ja	問題	Problem
+ja	最適化ｱﾙｺﾞﾘｽﾞﾑ	Optimization Algorithm
+ja	最大時間	Maximum Time
+ja	値	Value
+ja	絶対拘束を変更	Absolute Constraint Change
+ja	絶対変数を変更	Absolute Variable Change
+ko	수렴 속도	Convergence Speed
+ko	목표 주석 달기	Comment Upon Goal
+ko	상대적 목표 변경	Relative Objective Change
+ko	최적화 로그	Optimization log
+ko	제약조건이 없는 경사도 알고리즘	Gradient Algorithm Without Constraint
+ko	유형	Type
+ko	매개변수 레벨 목록	List of parameters levels
+ko	최적화 자유 매개변수	Optimization Free Parameter
+ko	알고리즘	Algorithm
+ko	위 경계	Upper Bound
+ko	자유 매개변수 목록	List of free parameters
+ko	충족 여부	Is Satisfied
+ko	단계	Step
+ko	상대적 제약조건 변경	Relative Constraint Change
+ko	우선순위	Priority
+ko	절대적 목표 변경	Absolute Objective Change
+ko	최적화 컴포넌트 설정	Set Of Optimization Components
+ko	제약조건 목록	List Of Constraints
+ko	최적화 컴포넌트	Optimization Component
+ko	DOE 알고리즘	DOE Algorithm
+ko	최적화 컴포넌트 목록	List Of Optimization Components
+ko	제약조건이 있는 경사도 알고리즘	Gradient Algorithm With Constraint(s)
+ko	목표 값	Target Value
+ko	매개변수	Parameter
+ko	제약조건 충족	Constraints Satisfaction
+ko	최적화 목표	Optimization Goal
+ko	중지 창 변경	Stop Window Change
+ko	계산 관리	Computations Management
+ko	문제점 주석 달기	Comment Upon Problem
+ko	최적화	Optimization
+ko	최적화 제약조건	Optimization Constraint
+ko	최대 갱신 수	Maximum number of updates
+ko	목표 목록	List Of Goals
+ko	최적화 문제점	Optimization Problem
+ko	시각화 플래그 갱신	Update visualization flag
+ko	거리	Distance
+ko	시뮬레이티드 어닐링(Simulated Annealing) 알고리즘	Simulated Annealing Algorithm
+ko	아래 경계	Lower Bound
+ko	중지 기준	Stopping Criterion
+ko	전체적인 실험 디자인	Full Design Of Experiments
+ko	PEO 알고리즘	PEO Algorithm
+ko	문제	Problem
+ko	최적화 알고리즘	Optimization Algorithm
+ko	최대 시간	Maximum Time
+ko	값	Value
+ko	절대적 제약조건 변경	Absolute Constraint Change
+ko	절대적 변수 변경	Absolute Variable Change
+ru	Скорость схождения	Convergence Speed
+ru	Комментарии относительно цели	Comment Upon Goal
+ru	Относительное изменение цели	Relative Objective Change
+ru	Журнал оптимизации	Optimization log
+ru	Алгоритм градиента без ограничения	Gradient Algorithm Without Constraint
+ru	Тип	Type
+ru	Список уровней параметров	List of parameters levels
+ru	Свободный параметр оптимизации	Optimization Free Parameter
+ru	Алгоритм	Algorithm
+ru	Верхняя граница	Upper Bound
+ru	Список свободных параметров	List of free parameters
+ru	Выполнено	Is Satisfied
+ru	Относительное изменение ограничения	Relative Constraint Change
+ru	Приоритет	Priority
+ru	Абсолютное изменение цели	Absolute Objective Change
+ru	Набор компонентов оптимизации	Set Of Optimization Components
+ru	Список ограничений	List Of Constraints
+ru	Компонент оптимизации	Optimization Component
+ru	Алгоритм DOE	DOE Algorithm
+ru	Список компонентов оптимизации	List Of Optimization Components
+ru	Алгоритм градиента с ограничениями	Gradient Algorithm With Constraint(s)
+ru	Заданное значение	Target Value
+ru	Параметр	Parameter
+ru	Выполнение ограничений	Constraints Satisfaction
+ru	Цель оптимизации	Optimization Goal
+ru	Останов изменения окна	Stop Window Change
+ru	Управление расчетами	Computations Management
+ru	Комментарий относительно неполадки	Comment Upon Problem
+ru	Оптимизация	Optimization
+ru	Ограничение оптимизации	Optimization Constraint
+ru	Максимальное количество обновлений	Maximum number of updates
+ru	Список целей	List Of Goals
+ru	Неполадка оптимизации	Optimization Problem
+ru	Обновить флаг отображения	Update visualization flag
+ru	Расстояние	Distance
+ru	Алгоритм модельной закалки	Simulated Annealing Algorithm
+ru	Нижняя граница	Lower Bound
+ru	Критерий остановки	Stopping Criterion
+ru	Полный проект эксперимента	Full Design Of Experiments
+ru	Алгоритм PEO	PEO Algorithm
+ru	Неполадка	Problem
+ru	Алгоритм оптимизации	Optimization Algorithm
+ru	Максимальное время	Maximum Time
+ru	Значение	Value
+ru	Абсолютное изменение ограничения	Absolute Constraint Change
+ru	Абсолютное изменение переменной	Absolute Variable Change
+zh	收敛速度	Convergence Speed
+zh	目标说明	Comment Upon Goal
+zh	更改相对目标	Relative Objective Change
+zh	优化日志	Optimization log
+zh	无约束梯度算法	Gradient Algorithm Without Constraint
+zh	类型	Type
+zh	参数级别列表	List of parameters levels
+zh	优化自由参数	Optimization Free Parameter
+zh	运算法则	Algorithm
+zh	上限	Upper Bound
+zh	自由参数列表	List of free parameters
+zh	符合	Is Satisfied
+zh	步骤	Step
+zh	更改相对约束	Relative Constraint Change
+zh	优先级	Priority
+zh	更改绝对目标	Absolute Objective Change
+zh	优化部件集	Set Of Optimization Components
+zh	约束列表	List Of Constraints
+zh	优化部件	Optimization Component
+zh	DOE 运算法则	DOE Algorithm
+zh	优化部件列表	List Of Optimization Components
+zh	含约束的梯度算法	Gradient Algorithm With Constraint(s)
+zh	目标值	Target Value
+zh	参数	Parameter
+zh	符合约束	Constraints Satisfaction
+zh	优化目标	Optimization Goal
+zh	停止窗口更改	Stop Window Change
+zh	计算管理	Computations Management
+zh	问题说明	Comment Upon Problem
+zh	优化	Optimization
+zh	优化约束	Optimization Constraint
+zh	最大更新数目	Maximum number of updates
+zh	目标列表	List Of Goals
+zh	优化问题	Optimization Problem
+zh	更新可视化标识	Update visualization flag
+zh	距离	Distance
+zh	模拟退火算法	Simulated Annealing Algorithm
+zh	下限	Lower Bound
+zh	停止标准	Stopping Criterion
+zh	试验品的完整设计	Full Design Of Experiments
+zh	PEO 运算法则	PEO Algorithm
+zh	问题	Problem
+zh	优化运算法则	Optimization Algorithm
+zh	最长时间	Maximum Time
+zh	值	Value
+zh	更改绝对约束	Absolute Constraint Change
+zh	更改绝对变量	Absolute Variable Change
+fr	Mini sans grugeage	Mini No Relief
+fr	Formule rayon pli	BendRadiusFormula
+fr	Mini sans grugeage et limite linéaire	MiniNoRelief and LimitedLinear
+fr	Grugeage triangulaire	TriangularCornerRelief
+fr	Reconnaissance de plaques	Walls Recognition
+fr	Repliage	Bend From Flat
+fr	Facteur perte au pli	KFactor
+fr	Rayon de repliage	Flat Bend Radius
+fr	Limite linéaire	Limited Linear
+fr	Longueur extrusion 1	Extrusion Length 1
+fr	Rayon de connexion d'embouti	Stamp Radius Connection
+fr	Longueur extrusion 2	Extrusion Length 2
+fr	Angle du pli conique	Conic Bend Angle
+fr	Formule norme DIN	DINNormaFormula
+fr	Plié	Fold
+fr	Motif	Pattern
+fr	Déplié	UnFold
+fr	Trou extrudé	Extruded Hole
+fr	Mini sans grugeage et limite courbe	MiniNoRelief and LimitedCurved
+fr	Pli automatique	Automatic Bend
+fr	Mini sans grugeage et maxi	MiniNoRelief and Maxi
+fr	Bord tombé spécifique	User Defined Flange
+fr	Pli	Bend
+fr	Mini avec grugeage rond et limite courbe	MiniRoundRelief and LimitedCurved
+fr	Grille rectangulaire	Rectangular Pattern
+fr	Limite courbe et limité par une face	LimitedCurved and LimitedFace
+fr	Plaque sur arête	Wall On Edge
+fr	Grugeage en coin	Corner Relief
+fr	Types d'extrémités de plis	Bend Extremities Types
+fr	Angle de pli	Bend Angle
+fr	Embouti utilisateur	User Stamp
+fr	Mini sans grugeage et mini sans grugeage	MiniNoRelief and MiniNoRelief
+fr	Base de règles	RuleBase
+fr	Paramètre tôlerie	Sheet Metal Parameter
+fr	Grugeage rectangulaire	RectangularCornerRelief
+fr	Goutte d'eau	Tear Drop
+fr	Limite courbe et maxi	LimitedCurved and Maxi
+fr	Dépliage de courbe	Unfold Curve
+fr	Pliage de courbe	Fold Curve
+fr	Rayon 1 du pli conique	Conic Bend Radius1
+fr	Bord tombé	Flange
+fr	Longueur axiale encoche	ReliefAxialLength
+fr	Plaque	Wall
+fr	Limité par une face	Limited Face
+fr	Limite courbe et limite courbe	LimitedCurved and LimitedCurved
+fr	Angle de repliage	Flat Bend Angle
+fr	Règle des grugeages en coin	CornerReliefRule
+fr	Mini avec grugeage rond	Mini Round Relief
+fr	Embouti	Stamp
+fr	Rayon pli	Bend Radius
+fr	Embouti curviligne	Curve Stamp
+fr	Mini avec grugeage carré et maxi	MiniSquareRelief and Maxi
+fr	Mini avec grugeage rond et maxi	MiniRoundRelief and Maxi
+fr	Mini avec grugeage carré	Mini Square Relief
+fr	Limite linéaire et limite linéaire	LimitedLinear and LimitedLinear
+fr	Grugeage circulaire	CircularCornerRelief
+fr	Lucarne	Louver
+fr	Limite linéaire et maxi	LimitedLinear and Maxi
+fr	Maxi et maxi	Maxi and Maxi
+fr	Limite courbe	Limited Curved
+fr	Maxi et limité par une face	Maxi and LimitedFace
+fr	Pli conique	Conical Bend
+fr	Limite linéaire et Limité par une face	LimitedLinear and LimitedFace
+fr	Limite linéaire et limite courbe	LimitedLinear and LimitedCurved
+fr	Embouti de surface	Surface Stamp
+fr	Grille circulaire	Circular Pattern
+fr	Création et plis	Bending Wizard
+fr	Longueur radiale encoche	ReliefRadialLength
+fr	Ourlet	Hem
+fr	Fait avec un pli	Build With Bend
+fr	Rayon 2 du pli conique	Conic Bend Radius2
+fr	Embouti rond	Point Stamp
+fr	Types d'extrémités du pli conique	Conic Bend Extremities types
+fr	Languette	Bridge
+de	Minimal - Keine Freistellung	Mini No Relief
+de	Formel für Biegeradius	BendRadiusFormula
+de	Dreieckige Eckenfreistellung	TriangularCornerRelief
+de	Wanderkennung	Walls Recognition
+de	Biegung aus Linie	Bend From Flat
+de	K-Faktor	KFactor
+de	Flache Biegung - Radius	Flat Bend Radius
+de	Begrenzt - Linear	Limited Linear
+de	Extrusionslänge 1	Extrusion Length 1
+de	Stempelradius - Verbindung	Stamp Radius Connection
+de	Extrusionslänge 2	Extrusion Length 2
+de	Konische Biegung - Winkel	Conic Bend Angle
+de	Formel für DIN-Standard	DINNormaFormula
+de	Falten	Fold
+de	Extrudiertes Loch	Extruded Hole
+de	Automatische Biegungen	Automatic Bend
+de	Minimum - Keine Kontur - und Maximum	MiniNoRelief and Maxi
+de	Benutzerdefinierter Flansch	User Defined Flange
+de	Biegung	Bend
+de	Begrenzt - Kurve und Begrenzt - Fläche	LimitedCurved and LimitedFace
+de	Wand an Kante	Wall On Edge
+de	Eckenfreistellung	Corner Relief
+de	Extremwerte für die Biegung	Bend Extremities Types
+de	Biegungswinkel	Bend Angle
+de	Benutzerstempel	User Stamp
+de	Maximal	Maxi
+de	Regelbasis	RuleBase
+de	Ecken	Corners
+de	Blechparameter	Sheet Metal Parameter
+de	Rechteckige Eckenfreistellung	RectangularCornerRelief
+de	Tropfen	Tear Drop
+de	Begrenzt - Kurve und Maximum	LimitedCurved and Maxi
+de	Kurve abwickeln	Unfold Curve
+de	Kurve falten	Fold Curve
+de	Konische Biegung - Radius1	Conic Bend Radius1
+de	Flansch	Flange
+de	Begrenzt - Fläche und Begrenzt - Fläche	LimitedFace and LimitedFace
+de	Axiale Länge der Freistellung	ReliefAxialLength
+de	Wand	Wall
+de	Ausschnitt	Cutout
+de	Kurvenzuordnung	CurveMapping
+de	Begrenzt - Teilfläche	Limited Face
+de	Begrenzt - Kurve und Begrenzt - Kurve	LimitedCurved and LimitedCurved
+de	Flache Biegung - Winkel	Flat Bend Angle
+de	Regel für Eckenfreistellung	CornerReliefRule
+de	Minimum - Runde Kontur	Mini Round Relief
+de	Stempel	Stamp
+de	Biegungsradius	Bend Radius
+de	Regelsatz für Eckenfreistellung	CornerReliefRuleSet
+de	Kurvenstempel	Curve Stamp
+de	Versteifende Rippe	Stiffening Rib
+de	Minimum - Runde Kontur und Maximum	MiniRoundRelief and Maxi
+de	Minimum - Quadratische Kontur	Mini Square Relief
+de	Begrenzt - Linear und Begrenzt - Linear	LimitedLinear and LimitedLinear
+de	Kreisförmige Eckenfreistellung	CircularCornerRelief
+de	Luftklappe	Louver
+de	Begrenzt - Linear und Maximum	LimitedLinear and Maxi
+de	Maximum und Maximum	Maxi and Maxi
+de	Begrenzt - Kurve	Limited Curved
+de	Maximum und Begrenzt - Fläche	Maxi and LimitedFace
+de	Konische Biegung	Conical Bend
+de	Begrenzt - Linear und Begrenzt - Fläche	LimitedLinear and LimitedFace
+de	Begrenzt - Linear und Begrenzt - Kurve	LimitedLinear and LimitedCurved
+de	Flächenstempel	Surface Stamp
+de	Assistent für Biegungen	Bending Wizard
+de	Sicherheitsbereich	Clearance
+de	Radiale Länge der Freistellung	ReliefRadialLength
+de	Umschlag	Hem
+de	Manuelle Eckenfreistellung	Manual Corner Relief
+de	Mit Biegung erstellt	Build With Bend
+de	Konische Biegung - Radius2	Conic Bend Radius2
+de	Punktstempel	Point Stamp
+de	Konische Biegung - Extremwerte	Conic Bend Extremities types
+de	Brücke	Bridge
+it	Mini nessun sovrataglio	Mini No Relief
+it	RigaInDir2	RowInDir2
+it	Formula raggio piega	BendRadiusFormula
+it	Raccordo su sovrataglio triangolare	TriangularCornerRelief
+it	Mini sovrataglio tondo e Faccia limitata	MiniRoundRelief and LimitedFace
+it	Riconoscimento di pareti	Walls Recognition
+it	Piega dal piano	Bend From Flat
+it	Parametro_K	KFactor
+it	Raggio della piega piatta	Flat Bend Radius
+it	Lineare limitato	Limited Linear
+it	Lunghezza di estrusione 1	Extrusion Length 1
+it	Connessione del raggio di imbutitura	Stamp Radius Connection
+it	Lunghezza di estrusione 2	Extrusion Length 2
+it	Angolo di piega della conica	Conic Bend Angle
+it	DINNorma Formula	DINNormaFormula
+it	Chiudi	Fold
+it	Apri	UnFold
+it	Foro imbutito	Extruded Hole
+it	Mini nessun sovrataglio e Curvo limitato	MiniNoRelief and LimitedCurved
+it	Piega automatica	Automatic Bend
+it	Mini nessun sovrataglio e Maxi	MiniNoRelief and Maxi
+it	Flangia definita dall'utente	User Defined Flange
+it	Piega	Bend
+it	Mini sovrataglio tondo e Curvo limitato	MiniRoundRelief and LimitedCurved
+it	Curvo limitato e Faccia limitata	LimitedCurved and LimitedFace
+it	Parete su spigolo	Wall On Edge
+it	Raccordo su sovrataglio	Corner Relief
+it	Tipi di estremità della piega	Bend Extremities Types
+it	Angolo di piega	Bend Angle
+it	Imbutitura utente	User Stamp
+it	RigaInDir1	RowInDir1
+it	Formula Parametro K	RuleBase
+it	Spigoli	Corners
+it	Parametro di Sheet Metal	Sheet Metal Parameter
+it	Raccordo su sovrataglio rettangolare	RectangularCornerRelief
+it	Goccia	Tear Drop
+it	Curvo limitato e Maxi	LimitedCurved and Maxi
+it	Apri curva	Unfold Curve
+it	Piega curva	Fold Curve
+it	Raggio1 della piega conica	Conic Bend Radius1
+it	Flangia	Flange
+it	Faccia limitata e Faccia limitata	LimitedFace and LimitedFace
+it	Lunghezza assiale sovrataglio	ReliefAxialLength
+it	Parete	Wall
+it	Sagomatura	Cutout
+it	Mappatura curva	CurveMapping
+it	Curvo limitato e Curvo limitato	LimitedCurved and LimitedCurved
+it	Angolo della piega piatta	Flat Bend Angle
+it	Regola Raccordo su sovrataglio	CornerReliefRule
+it	Mini sovrataglio tondo	Mini Round Relief
+it	Imbutitura	Stamp
+it	Distanza2	Spacing2
+it	Raggio di piega	Bend Radius
+it	Gruppo Raccordo su sovrataglio	CornerReliefRuleSet
+it	Imbutitura su curva	Curve Stamp
+it	Costa di irrigidimento	Stiffening Rib
+it	Mini sovrataglio squadrato e Maxi	MiniSquareRelief and Maxi
+it	Mini sovrataglio tondo e Maxi	MiniRoundRelief and Maxi
+it	Mini sovrataglio squadrato	Mini Square Relief
+it	Lineare limitato e Lineare limitato	LimitedLinear and LimitedLinear
+it	Raccordo su sovrataglio tondo	CircularCornerRelief
+it	AngoloRotazione	RotationAngle
+it	Sfinestratura	Louver
+it	Lineare limitato e Maxi	LimitedLinear and Maxi
+it	Maxi e Maxi	Maxi and Maxi
+it	Curvato limitato	Limited Curved
+it	Maxi e Faccia limitata	Maxi and LimitedFace
+it	Piega conica	Conical Bend
+it	Lineare limitato e Faccia limitata	LimitedLinear and LimitedFace
+it	Lineare limitato e Curvo limitato	LimitedLinear and LimitedCurved
+it	Imbutitura su superficie	Surface Stamp
+it	Piega guidata	Bending Wizard
+it	Luce minima	Clearance
+it	Lunghezza radiante sovrataglio	ReliefRadialLength
+it	Orlo	Hem
+it	Raccordo su sovrataglio manuale	Manual Corner Relief
+it	Creato con piega	Build With Bend
+it	Raggio2 della piega conica	Conic Bend Radius2
+it	Imbutitura su punto	Point Stamp
+it	Tipi di estremità della piega conica	Conic Bend Extremities types
+it	Ponte	Bridge
+it	Distanza1	Spacing1
+it	NumeroInDir2	NumberInDir2
+it	NumeroInDir1	NumberInDir1
+ja	小逃げなし	Mini No Relief
+ja	曲げ半径式	BendRadiusFormula
+ja	[小逃げなし]と[境界付直線]	MiniNoRelief and LimitedLinear
+ja	[小正方形逃げ]と[境界付直線]	MiniSquareRelief and LimitedLinear
+ja	三角形ｺｰﾅｰ逃げ	TriangularCornerRelief
+ja	[小丸逃げ]と[境界ﾌｪｰｽ]	MiniRoundRelief and LimitedFace
+ja	[小正方形逃げ]と[小丸逃げ]	MiniSquareRelief and MiniRoundRelief
+ja	ｼｰﾄ面を設定	Walls Recognition
+ja	ﾌﾗｯﾄからの曲げ	Bend From Flat
+ja	K係数	KFactor
+ja	ﾌﾗｯﾄ曲げ半径	Flat Bend Radius
+ja	境界付直線	Limited Linear
+ja	押し出し長さ1	Extrusion Length 1
+ja	ｽﾀﾝﾌﾟ半径接続	Stamp Radius Connection
+ja	押し出し長さ2	Extrusion Length 2
+ja	円錐曲げ角度	Conic Bend Angle
+ja	DIN規格式	DINNormaFormula
+ja	折り曲げ	Fold
+ja	押し出し穴	Extruded Hole
+ja	[小逃げなし]と[境界付曲線]	MiniNoRelief and LimitedCurved
+ja	自動曲げ	Automatic Bend
+ja	[小逃げなし]と[最大]	MiniNoRelief and Maxi
+ja	ﾕｰｻﾞｰ定義ﾌﾗﾝｼﾞ	User Defined Flange
+ja	曲げ	Bend
+ja	[小丸逃げ]と[境界付曲線]	MiniRoundRelief and LimitedCurved
+ja	[境界付曲線]と[境界ﾌｪｰｽ]	LimitedCurved and LimitedFace
+ja	ｴｯｼﾞのｼｰﾄ面	Wall On Edge
+ja	ｺｰﾅｰ逃げ	Corner Relief
+ja	[小丸逃げ]と[境界付直線]	MiniRoundRelief and LimitedLinear
+ja	曲げ端部ﾀｲﾌﾟ	Bend Extremities Types
+ja	曲げ角度	Bend Angle
+ja	ﾕｰｻﾞｰ ｽﾀﾝﾌﾟ	User Stamp
+ja	[小正方形逃げ]と[境界ﾌｪｰｽ]	MiniSquareRelief and LimitedFace
+ja	最大	Maxi
+ja	[小逃げなし]と[小逃げなし]	MiniNoRelief and MiniNoRelief
+ja	ﾙｰﾙ ﾍﾞｰｽ	RuleBase
+ja	ｼｰﾄﾒﾀﾙ ﾊﾟﾗﾒｰﾀ	Sheet Metal Parameter
+ja	長方形ｺｰﾅｰ逃げ	RectangularCornerRelief
+ja	[小正方形逃げ]と[境界付曲線]	MiniSquareRelief and LimitedCurved
+ja	ﾃｨｱ ﾄﾞﾛｯﾌﾟ	Tear Drop
+ja	[境界付曲線]と[最大]	LimitedCurved and Maxi
+ja	展開曲線	Unfold Curve
+ja	折り曲げ曲線	Fold Curve
+ja	[小正方形逃げ]と[小正方形逃げ]	MiniSquareRelief and MiniSquareRelief
+ja	円錐曲げ半径1	Conic Bend Radius1
+ja	[小逃げなし]と[小正方形逃げ]	MiniNoRelief and MiniSquareRelief
+ja	ﾌﾗﾝｼﾞ	Flange
+ja	[境界ﾌｪｰｽ]と[境界ﾌｪｰｽ]	LimitedFace and LimitedFace
+ja	逃げ軸長さ	ReliefAxialLength
+ja	[小逃げなし]と[小丸逃げ]	MiniNoRelief and MiniRoundRelief
+ja	ｼｰﾄ面	Wall
+ja	ｶｯﾄｱｳﾄ	Cutout
+ja	曲線ﾏｯﾋﾟﾝｸﾞ	CurveMapping
+ja	境界付ﾌｪｰｽ	Limited Face
+ja	[境界付曲線]と[境界付曲線]	LimitedCurved and LimitedCurved
+ja	ﾌﾗｯﾄ曲げ角度	Flat Bend Angle
+ja	ｺｰﾅｰ逃げﾙｰﾙ	CornerReliefRule
+ja	小丸逃げ	Mini Round Relief
+ja	ｽﾀﾝﾌﾟ	Stamp
+ja	曲げ半径	Bend Radius
+ja	ｺｰﾅｰ逃げﾙｰﾙ ｾｯﾄ	CornerReliefRuleSet
+ja	曲線ｽﾀﾝﾌﾟ	Curve Stamp
+ja	補強材ﾘﾌﾞ	Stiffening Rib
+ja	[小正方形逃げ]と[最大]	MiniSquareRelief and Maxi
+ja	[小丸逃げ]と[最大]	MiniRoundRelief and Maxi
+ja	小正方形逃げ	Mini Square Relief
+ja	[境界付直線]と[境界付直線]	LimitedLinear and LimitedLinear
+ja	円形ｺｰﾅｰ逃げ	CircularCornerRelief
+ja	ﾙｰﾊﾞｰ	Louver
+ja	[境界付直線]と[最大]	LimitedLinear and Maxi
+ja	[最大]と[最大]	Maxi and Maxi
+ja	[小逃げなし]と[境界ﾌｪｰｽ]	MiniNoRelief and LimitedFace
+ja	境界付曲線	Limited Curved
+ja	[最大]と[境界ﾌｪｰｽ]	Maxi and LimitedFace
+ja	円錐曲げ	Conical Bend
+ja	[境界付直線]と[境界ﾌｪｰｽ]	LimitedLinear and LimitedFace
+ja	[境界付直線]と[境界付曲線]	LimitedLinear and LimitedCurved
+ja	ｻｰﾌｪｽ ｽﾀﾝﾌﾟ	Surface Stamp
+ja	曲げｳｨｻﾞｰﾄﾞ	Bending Wizard
+ja	[小丸逃げ]と[小丸逃げ]	MiniRoundRelief and MiniRoundRelief
+ja	ｸﾘｱﾗﾝｽ	Clearance
+ja	逃げ半径	ReliefRadialLength
+ja	縁	Hem
+ja	手動ｺｰﾅｰ逃げ	Manual Corner Relief
+ja	曲げによる構築	Build With Bend
+ja	円錐曲げ半径2	Conic Bend Radius2
+ja	点ｽﾀﾝﾌﾟ	Point Stamp
+ja	円錐曲げ端部ﾀｲﾌﾟ	Conic Bend Extremities types
+ja	ﾌﾞﾘｯｼﾞ	Bridge
+ko	미니 No 릴리프	Mini No Relief
+ko	MiniNoRelief 및 LimitedLinear	MiniNoRelief and LimitedLinear
+ko	MiniSquareRelief 및 LimitedLinear	MiniSquareRelief and LimitedLinear
+ko	MiniRoundRelief 및 LimitedFace	MiniRoundRelief and LimitedFace
+ko	MiniSquareRelief 및 MiniRoundRelief	MiniSquareRelief and MiniRoundRelief
+ko	월 인식	Walls Recognition
+ko	평면으로부터의 벤드	Bend From Flat
+ko	플랫 곡률 반경	Flat Bend Radius
+ko	한계 선형	Limited Linear
+ko	압출 길이 1	Extrusion Length 1
+ko	스탬프 반지름 연결	Stamp Radius Connection
+ko	압출 길이 2	Extrusion Length 2
+ko	원추 벤드 각도	Conic Bend Angle
+ko	접기	Fold
+ko	펼치기	UnFold
+ko	압출 홀(Hole)	Extruded Hole
+ko	MiniNoRelief 및 LimitedCurved	MiniNoRelief and LimitedCurved
+ko	자동 벤드	Automatic Bend
+ko	MiniNoRelief 및 Maxi	MiniNoRelief and Maxi
+ko	사용자 정의 테두리	User Defined Flange
+ko	벤드	Bend
+ko	MiniRoundRelief 및 LimitedCurved	MiniRoundRelief and LimitedCurved
+ko	직사각형 패턴	Rectangular Pattern
+ko	LimitedCurved 및 LimitedFace	LimitedCurved and LimitedFace
+ko	모서리의 월	Wall On Edge
+ko	코너 릴리프	Corner Relief
+ko	MiniRoundRelief 및 LimitedLinear	MiniRoundRelief and LimitedLinear
+ko	벤드 말단 유형	Bend Extremities Types
+ko	굴곡 각도	Bend Angle
+ko	사용자 스탬프	User Stamp
+ko	MiniSquareRelief 및 LimitedFace	MiniSquareRelief and LimitedFace
+ko	맥시	Maxi
+ko	MiniNoRelief 및 MiniNoRelief	MiniNoRelief and MiniNoRelief
+ko	SheetMetal 매개변수	Sheet Metal Parameter
+ko	MiniSquareRelief 및 LimitedCurved	MiniSquareRelief and LimitedCurved
+ko	티어 드롭	Tear Drop
+ko	LimitedCurved 및 Maxi	LimitedCurved and Maxi
+ko	커브 펼치기	Unfold Curve
+ko	커브 접기	Fold Curve
+ko	MiniSquareRelief 및 MiniSquareRelief	MiniSquareRelief and MiniSquareRelief
+ko	원추 벤드 Radius1	Conic Bend Radius1
+ko	MiniNoRelief 및 MiniSquareRelief	MiniNoRelief and MiniSquareRelief
+ko	테두리	Flange
+ko	LimitedFace 및 LimitedFace	LimitedFace and LimitedFace
+ko	MiniNoRelief 및 MiniRoundRelief	MiniNoRelief and MiniRoundRelief
+ko	월	Wall
+ko	컷아웃	Cutout
+ko	한계 페이스	Limited Face
+ko	LimitedCurved 및 LimitedCurved	LimitedCurved and LimitedCurved
+ko	플랫 굴곡 각도	Flat Bend Angle
+ko	미니 라운드 릴리프	Mini Round Relief
+ko	스탬프	Stamp
+ko	곡률 반경	Bend Radius
+ko	커브 스탬프	Curve Stamp
+ko	강화 리브	Stiffening Rib
+ko	MiniSquareRelief 및 Maxi	MiniSquareRelief and Maxi
+ko	MiniRoundRelief 및 Maxi	MiniRoundRelief and Maxi
+ko	미니 사각형 릴리프	Mini Square Relief
+ko	LimitedLinear 및 LimitedLinear	LimitedLinear and LimitedLinear
+ko	사용자 패턴	User Pattern
+ko	루버	Louver
+ko	LimitedLinear 및 Maxi	LimitedLinear and Maxi
+ko	Maxi 및 Maxi	Maxi and Maxi
+ko	MiniNoRelief 및 LimitedFace	MiniNoRelief and LimitedFace
+ko	한계 커브	Limited Curved
+ko	Maxi 및 LimitedFace	Maxi and LimitedFace
+ko	원추형 벤드	Conical Bend
+ko	LimitedLinear 및 LimitedFace	LimitedLinear and LimitedFace
+ko	LimitedLinear 및 LimitedCurved	LimitedLinear and LimitedCurved
+ko	서피스 스탬프	Surface Stamp
+ko	순환 패턴	Circular Pattern
+ko	벤드 마법사	Bending Wizard
+ko	MiniRoundRelief 및 MiniRoundRelief	MiniRoundRelief and MiniRoundRelief
+ko	간격	Clearance
+ko	헴	Hem
+ko	매뉴얼 코너 릴리프	Manual Corner Relief
+ko	벤드로 빌드	Build With Bend
+ko	원추 벤드 Radius2	Conic Bend Radius2
+ko	점 스탬프	Point Stamp
+ko	원추 벤드 말단 유형	Conic Bend Extremities types
+ko	브릿지	Bridge
+zh	最小空止裂槽	Mini No Relief
+zh	弯曲半径公式	BendRadiusFormula
+zh	最小空止裂槽和限制直线	MiniNoRelief and LimitedLinear
+zh	最小方形止裂槽和限制直线	MiniSquareRelief and LimitedLinear
+zh	三角形拐角止裂槽	TriangularCornerRelief
+zh	最小圆形止裂槽和限制面	MiniRoundRelief and LimitedFace
+zh	最小方形止裂槽和最小圆形止裂槽	MiniSquareRelief and MiniRoundRelief
+zh	识别墙体	Walls Recognition
+zh	从平面弯曲	Bend From Flat
+zh	K 因子	KFactor
+zh	平面弯曲半径	Flat Bend Radius
+zh	限制直线	Limited Linear
+zh	拉伸长度 1	Extrusion Length 1
+zh	冲压半径连接	Stamp Radius Connection
+zh	拉伸长度 2	Extrusion Length 2
+zh	圆锥弯曲角	Conic Bend Angle
+zh	DIN 一般公式	DINNormaFormula
+zh	折叠	Fold
+zh	拉伸孔	Extruded Hole
+zh	最小空止裂槽和限制曲线	MiniNoRelief and LimitedCurved
+zh	自动弯曲	Automatic Bend
+zh	最小空止裂槽和最大空止裂槽	MiniNoRelief and Maxi
+zh	用户定义的凸缘	User Defined Flange
+zh	角	angle
+zh	弯曲	Bend
+zh	最小圆形止裂槽和限制曲线	MiniRoundRelief and LimitedCurved
+zh	限制曲线和限制面	LimitedCurved and LimitedFace
+zh	边线上的墙体	Wall On Edge
+zh	线宽	Thickness
+zh	拐角止裂槽	Corner Relief
+zh	最小圆形止裂槽和限制直线	MiniRoundRelief and LimitedLinear
+zh	弯曲端点类型	Bend Extremities Types
+zh	弯曲角度	Bend Angle
+zh	用户冲压	User Stamp
+zh	最小方形止裂槽和限制面	MiniSquareRelief and LimitedFace
+zh	最大	Maxi
+zh	最小空止裂槽和最小空止裂槽	MiniNoRelief and MiniNoRelief
+zh	规则库	RuleBase
+zh	钣金参数	Sheet Metal Parameter
+zh	矩形拐角止裂槽	RectangularCornerRelief
+zh	最小方形止裂槽和限制曲线	MiniSquareRelief and LimitedCurved
+zh	表面滴斑	Tear Drop
+zh	限制曲线和最大限制曲线	LimitedCurved and Maxi
+zh	最小方形止裂槽和最小方形止裂槽	MiniSquareRelief and MiniSquareRelief
+zh	圆锥弯曲半径 1	Conic Bend Radius1
+zh	最小空止裂槽和最小方形止裂槽	MiniNoRelief and MiniSquareRelief
+zh	凸缘	Flange
+zh	限制面和限制面	LimitedFace and LimitedFace
+zh	拐角止裂槽轴长度	ReliefAxialLength
+zh	最小空止裂槽和最小圆形止裂槽	MiniNoRelief and MiniRoundRelief
+zh	墙体	Wall
+zh	剪口	Cutout
+zh	曲线映射	CurveMapping
+zh	限制曲线和限制曲线	LimitedCurved and LimitedCurved
+zh	平面弯曲角	Flat Bend Angle
+zh	拐角止裂槽规则	CornerReliefRule
+zh	最小圆形止裂槽	Mini Round Relief
+zh	冲压	Stamp
+zh	弯曲半径	Bend Radius
+zh	拐角止裂槽规则库	CornerReliefRuleSet
+zh	曲线冲压	Curve Stamp
+zh	最小方形止裂槽和最大方形止裂槽	MiniSquareRelief and Maxi
+zh	最小圆形止裂槽和最大圆形止裂槽	MiniRoundRelief and Maxi
+zh	最小方形止裂槽	Mini Square Relief
+zh	限制直线和限制直线	LimitedLinear and LimitedLinear
+zh	圆形拐角止裂槽	CircularCornerRelief
+zh	散热孔	Louver
+zh	限制直线和最大限制直线	LimitedLinear and Maxi
+zh	最大和最大	Maxi and Maxi
+zh	最小空止裂槽和限制面	MiniNoRelief and LimitedFace
+zh	限制曲线	Limited Curved
+zh	最大限制面和限制面	Maxi and LimitedFace
+zh	圆锥弯曲	Conical Bend
+zh	限制直线和限制面	LimitedLinear and LimitedFace
+zh	限制直线和限制曲线	LimitedLinear and LimitedCurved
+zh	曲面冲压	Surface Stamp
+zh	圆弧阵列	Circular Pattern
+zh	弯曲向导	Bending Wizard
+zh	最小圆形止裂槽和最小圆形止裂槽	MiniRoundRelief and MiniRoundRelief
+zh	间隙	Clearance
+zh	拐角止裂槽半径长度	ReliefRadialLength
+zh	边缘	Hem
+zh	人工拐角止裂槽	Manual Corner Relief
+zh	使用弯曲构建	Build With Bend
+zh	圆锥弯曲半径 2	Conic Bend Radius2
+zh	点冲压	Point Stamp
+zh	圆锥弯曲端点类型	Conic Bend Extremities types
+zh	桥接	Bridge
